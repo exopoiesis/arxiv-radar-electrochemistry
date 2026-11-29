@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">849 papers</span>
+  <span class="paper-count">847 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5096,17 +5096,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05296.html">Mapping vacancy and bonding electron distributions around aluminium nanovoids</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Philip N. H. Nakashima et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05296">2512.05296</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03642.html">Evaluation of Foundational Machine Learned Interatomic Potentials for Migration Barrier Predictions</a></div><div class="paper-tags"><a href="chgnet-360d.html">chgnet</a> · <a href="ion-transport-360d.html">ion-transport</a> · <a href="m3gnet-360d.html">m3gnet</a> · <a href="mace-360d.html">mace</a> · <a href="neb-360d.html">neb</a></div></td>
-<td>Achinthya Krishna Bheemaguli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03642">2512.03642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04242.html">Characterizing Defect Dynamics in Silicon Carbide Using Symmetry-Adapted Collective Variables and Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-stability-360d.html">phase-stability</a></div></td>
-<td>Soumajit Dutta et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04242">2512.04242</a></td>
 </tr>
 </tbody></table>

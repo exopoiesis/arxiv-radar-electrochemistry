@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>weathering — 360d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><a href="weathering-7d.html">7d</a> <a href="weathering-30d.html">30d</a> <a href="weathering-90d.html">90d</a> <strong>360d</strong> <a href="weathering-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -56,11 +56,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24538.html">Seafloor Weathering and Stochastic Outgassing Unlikely to Significantly Shorten the Future Lifespan of Earth&#x27;s Terrestrial Biosphere</a></div><div class="paper-tags"><a href="carbonate-silicate-cycle-360d.html">carbonate-silicate-cycle</a></div></td>
 <td>Livia Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2512.24538">2512.24538</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.03904.html">Speciation and hydration forces in sodium carbonate/bicarbonate aqueous solutions nanoconfined between mica sheets</a></div></td>
-<td>Daria Turculet et al.</td>
-<td><a href="http://arxiv.org/abs/2512.03904">2512.03904</a></td>
 </tr>
 </tbody></table>

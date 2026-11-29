@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mace — 30d</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <strong>30d</strong> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -182,17 +182,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09990.html">Peer Memory Changes Who LLM Agents Consult Without a Detected Gain in Answer Accuracy</a></div></td>
 <td>Jeffrey Chu et al.</td>
 <td><a href="http://arxiv.org/abs/2611.09990">2611.09990</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.40338.html">Differentiable Electronic Grand Canonical Learning for Electrochemistry</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="aimd-30d.html">aimd</a> · <a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="electrochemical-interfaces-30d.html">electrochemical-interfaces</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Phillip E. Pope et al.</td>
-<td><a href="http://arxiv.org/abs/2610.40338">2610.40338</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.40445.html">ML-COHP: predicting bond descriptors using latent space of a universal interatomic potentials</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="density-functional-theory-30d.html">density-functional-theory</a></div></td>
-<td>Daniil S. Alekseev et al.</td>
-<td><a href="http://arxiv.org/abs/2610.40445">2610.40445</a></td>
 </tr>
 </tbody></table>
