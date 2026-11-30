@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">566 papers</span>
+  <span class="paper-count">565 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-11-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37630.html">GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="neb-360d.html">neb</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
+<td>Chengrui Xu et al.</td>
+<td><a href="http://arxiv.org/abs/2611.37630">2611.37630</a></td>
+</tr>
+<tr class="paper">
+<td>2026-11-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35976.html">High-Throughput First-Principles Screening of Unexplored $β$-MPnX Monolayers for Photocatalysis and Carrier Transport</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a></div></td>
+<td>Md. Tanvir Ahmed et al.</td>
+<td><a href="http://arxiv.org/abs/2611.35976">2611.35976</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-25</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.34156.html">Foundation interatomic potentials capture structural disorder in metallic glasses</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="mace-360d.html">mace</a></div></td>
@@ -3392,23 +3404,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05818.html">Machine-learning-enabled interpretation of tribological deformation patterns in large-scale MD data</a></div></td>
 <td>Hendrik J. Ehrich et al.</td>
 <td><a href="http://arxiv.org/abs/2512.05818">2512.05818</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04340.html">Collective adsorption of pheromones at the water-air interface</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Ludovic Jami et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04340">2512.04340</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.04664.html">Fate of amine-based selenenyl sulfides during interaction with glutathione reductase: a molecular dynamics perspective</a></div></td>
-<td>Vishnu Rama Chari et al.</td>
-<td><a href="http://arxiv.org/abs/2512.04664">2512.04664</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05166.html">Mechanical Stability of 2D Ti2COx MXenes Under Compression Using Reactive Molecular Dynamics</a></div></td>
-<td>Hossein Darban</td>
-<td><a href="http://arxiv.org/abs/2512.05166">2512.05166</a></td>
 </tr>
 </tbody></table>

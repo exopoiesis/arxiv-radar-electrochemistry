@@ -4701,5 +4701,512 @@
    "Origin of Life and Prebiotic Mineral Catalysis"
   ],
   "updated": "2026-11-25"
+ },
+ "2611.35030": {
+  "abstract": "The origin and nature of life beyond Earth remains one of the grandest open questions in science. While much research on this problem focuses on finding life as we know it - carbon-based, water-dependent, operating within a relatively narrow range of terrestrial conditions - far less attention has been paid to what life as we do not know it might look like. And yet this is one of the most fascinating and perhaps ultimately productive aspects of this core theme of astrobiology. This paper summarizes discussions held at a Telluride Science Workshop dedicated to the latter challenge: exploring the chemical origins of life unconstrained by terrestrial assumptions. Workshop participants, spanning chemistry, physics, planetary science, computation, and philosophy were asked to address seven guiding questions concerning the epistemology of speculative astrobiology, the future role of computation, the transportability of Earth-centric assumptions to alien environments, the prospects for low-temperature life (as on Titan), high-temperature life (as on Io), life under extreme pressure, and the conceptual bridge from prebiotic chemistry to astrobiology.",
+  "authors": [
+   "Martin Rahm",
+   "Carol Cleland",
+   "Valentina Erastova",
+   "Robert Hodyss",
+   "Thanja Lamberts",
+   "Jonathan Lunine",
+   "Ishaan Madan",
+   "Dirk Schulze-Makuch",
+   "Rebecca J. Rapf",
+   "Paul B. Rimmer",
+   "Nita Sahai",
+   "Richard C. Remsing"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "astro-ph.EP",
+   "physics.chem-ph"
+  ],
+  "comment": "23 pages, 3 figures",
+  "first_author": "Martin Rahm",
+  "pdf_url": "http://arxiv.org/pdf/2611.35030",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-11-24",
+  "tags": [
+   "origin-of-life"
+  ],
+  "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-11-24"
+ },
+ "2611.35482": {
+  "abstract": "Thorium-doped fluorides are candidate host materials for solid-state nuclear clocks. Pure BaF$_2$ and $^{232}$Th-doped BaF$_2$ single crystals were grown and characterized by X-ray diffraction, Laue diffraction, Raman spectroscopy and vacuum-ultraviolet (VUV) transmission measurements. Crystal growth involved controlled preservation of an unmelted seed region and slow final cooling to limit macroscopic bubbles and improve crystal uniformity. The diffraction results support retention of the fluorite host structure in the measured samples. ICP results indicate a $^{232}$Th concentration of $2.29 \\times 10^{20}$ cm$^{-3}$, demonstrating the successful incorporation of Th into the BaF$_2$ crystals. Density functional theory (DFT) was employed to calculate charge-compensated Th monomers and 31 neutral dimer defect configurations. PBE0 calculations give band gaps of 9.379 eV for BaF$_2$ and 9.074 eV for the $90^\\circ$ interstitial-fluoride-compensated Th:BaF$_2$ monomer model, corresponding to nominal absorption edges of 132.2 and 136.6 nm, respectively, both shorter than the nuclear transition wavelength of 148.4 nm, supporting further evaluation of BaF$_2$ as a host for solid-state nuclear optical clocks. The pure crystal shows a transmittance of 64.43% at 148.4 nm. These results identify VUV attenuation as the main limitation of Th:BaF$_2$ and provide optimization recommendations regarding raw material processing, crystal growth atmosphere, and in-situ annealing, which are expected to improve VUV transparency.",
+  "authors": [
+   "Lin Li",
+   "Yuxiang Li",
+   "Qiaorui Gong",
+   "Shanming Li",
+   "Mingzhu He",
+   "Shuang Cai",
+   "Peixiong Zhang",
+   "Chengchun Zhao",
+   "Yin Hang",
+   "Longsheng Ma",
+   "Shining Zhu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Lin Li",
+  "pdf_url": "http://arxiv.org/pdf/2611.35482",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Crystal Growth, Defect Structures and Properties of Thorium-Doped BaF$_2$ Single Crystal for Solid-State Nuclear Optical Clocks",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35536": {
+  "abstract": "Discovering the optimal catalytic configuration with global minimal energy is central to catalyst design. Conventionally, this requires computationally expensive theoretical calculations across a large pool of candidates to identify the global minimum, creating a fundamental efficiency bottleneck. Recently, geometric deep learning has emerged as a promising alternative, yet its computational cost in processing complex atomic geometries remains an impediment to large-scale high-throughput screening. By contrast, language models operate directly on compact expert-crafted textual descriptors, offering faster inference but sacrificing prediction accuracy. In this work, we propose a cross-modal transformation framework that distills atomic geometry knowledge into compact textual representations. We formulate this distillation as a coarse-to-fine optimal transport problem: we first establish distribution-level correspondences between the two modalities and then refine instance-level relationships within them. Through this transformation, the framework operates directly on textual descriptors and bypasses expensive processing of atomic geometries during inference, improving efficiency while maintaining prediction accuracy. Experimental results demonstrate that the proposed model achieves a competitive mean absolute error (MAE) of 0.515 eV on the IS2RE task, outperforming both geometry-based and text-only baselines across most training scales. Furthermore, on the OC20Dense screening benchmark, it achieves a Top-1 hit rate of 15.52\\%, with a median energy gap of only 0.10 eV relative to DFT-calculated energies, while maintaining an inference throughput of over 340 samples per second. These results highlight the model's ability to reconcile predictive accuracy with computational efficiency.",
+  "authors": [
+   "Zhenzhong Wang",
+   "Xiaobo Shang",
+   "Xiaojing Liu",
+   "Yiu-ming Cheung",
+   "Min Jiang"
+  ],
+  "categories": [
+   "cs.CE"
+  ],
+  "comment": null,
+  "first_author": "Zhenzhong Wang",
+  "pdf_url": "http://arxiv.org/pdf/2611.35536",
+  "primary_category": "cs.CE",
+  "published": "2026-11-26",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Distilling Geometric Knowledge into Textual Representations via Modality Transformation for Efficient Catalytic Configuration Identification",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35542": {
+  "abstract": "Density functional theory guides materials discovery by predicting reaction energies, including battery voltages. High-throughput calculations now use the r$^2$SCAN functional, to which a Hubbard $U$ can be added for transition metals. Accurate formation and reaction enthalpies of their oxides further require empirical energy corrections. However, such corrections are fitted at a $U$ chosen beforehand, and existing r$^2$SCAN+$U$ fits omit them or cover only 3d metals. Here we infer $U$ and an energy correction for each metal by Bayesian inference from experimental enthalpies and cathode voltages. The data determine $U$ for twelve 3d, 4d and 5d metals, each with its posterior distribution. The correction scheme lowers the mean absolute error of 145 fitted enthalpies from 0.084 to 0.027 eV/atom. For seven cathode voltages outside the fit, it cuts the error fourfold, from 0.48 to 0.11 V. The scheme can thus make high-throughput r$^2$SCAN+$U$ materials discovery more reliable for oxides of these metals.",
+  "authors": [
+   "Chikashi Shinagawa",
+   "Kohei Shinohara",
+   "Jun Oshiki",
+   "Tomoya Shiota",
+   "So Takamoto",
+   "Ju Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "22 pages, 5 figures",
+  "first_author": "Chikashi Shinagawa",
+  "pdf_url": "http://arxiv.org/pdf/2611.35542",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35971": {
+  "abstract": "Rhombohedral graphite hosts topological surface states arising from the realization of the Su-Schrieffer-Heeger model in the out-of-plane direction. Here, we extend this picture from the surface to the bulk by envisioning stacking faults as designer defects for realizing topological interface states. Using density functional theory and non-equilibrium Green's function calculations, we systematically examine all symmetry-inequivalent stacking faults in rhombohedral graphite and their impact on the electronic structure. We demonstrate that these defects induce low-energy topological states localized around the fault in otherwise periodic bulk rhombohedral graphite, which exhibit a weak energy dispersion and strong sublattice polarization. We further show that electron transport is sensitive to the local stacking configuration, thus providing experimentally accessible signatures of individual stacking faults. Overall, our findings establish stacking faults as a novel route to creating topological interface states in the bulk of rhombohedral graphite via defect engineering.",
+  "authors": [
+   "Matteo Moioli",
+   "Marcin Mucha-Kruczyński",
+   "Michele Pizzochero"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Matteo Moioli",
+  "pdf_url": "http://arxiv.org/pdf/2611.35971",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Defect-induced topological interface states in rhombohedral graphite",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.35976": {
+  "abstract": "The $β$-MPnX transition-metal pnictide halides remain a largely unexplored family of two-dimensional materials. Here, high-throughput first-principles calculations are employed to investigate 48 $β$-MPnX monolayers (M = Ti, Zr, Hf; Pn = P, As, Sb, Bi; X = F, Cl, Br, I), systematically assessing their stability, electronic properties, photocatalytic potential, and carrier-transport characteristics. All 48 compounds exhibit negative formation energies and positive cohesive energies. Combined energetic, mechanical, and dynamical stability assessments identify 12 monolayers for further investigation, of which 10 retain their structural integrity during 5 ps ab initio molecular dynamics simulations at 300 K. Hybrid-functional band-structure calculations predict semiconducting behaviour for 11 of the 12 compounds, with band gaps ranging from 0.895 to 1.887 eV, while ZrBiBr remains metallic. Band-edge alignment identifies TiPI, ZrPBr, ZrAsBr, and HfPBr as candidates satisfying the calculated thermodynamic requirements for overall water splitting and the four investigated CO$_2$-reduction pathways. Carrier-transport calculations reveal pronounced compositional and directional dependence, with ZrPCl exhibiting an acoustic-phonon-limited electron mobility of 907.25 cm$^2$ V$^{-1}$ s$^{-1}$ along the $x$-direction and TiAsI showing comparatively high hole mobilities along both in-plane directions. These findings establish composition-property relationships across the $β$-MPnX family and identify candidates for further investigation of photocatalytic and charge-transport properties.",
+  "authors": [
+   "Md. Tanvir Ahmed",
+   "Saleh Hasan Naqib",
+   "Md. Shahajan Ali"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Md. Tanvir Ahmed",
+  "pdf_url": "http://arxiv.org/pdf/2611.35976",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics"
+  ],
+  "title": "High-Throughput First-Principles Screening of Unexplored $β$-MPnX Monolayers for Photocatalysis and Carrier Transport",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36367": {
+  "abstract": "Identifying adsorbate configurations on catalyst surfaces from vibrational spectra is essential for understanding catalytic reaction mechanisms, yet remains challenging because multiple species and binding environments can produce overlapping spectral features. Here, we introduce Spectroscopy-Informed Reasoning for Electrocatalytic Networks (SIREN), a large language model-based agent framework that iteratively infers adsorbate configurations through structural proposals, vibrational calculations and feedback-guided refinement. SIREN employs a machine learning force field to calculate vibrational fingerprints of proposed adsorbate configurations and uses spectral discrepancies to guide subsequent modifications to adsorbate identities, binding sites and spatial arrangements. Across computational benchmarks on four catalyst surfaces, SIREN achieved higher spectral recovery rates than Bayesian optimization alone. Applications to experimental high-resolution electron energy loss spectra of Rh (111) and potential-dependent surface-enhanced Raman spectra of oxide-derived Cu further demonstrated its ability to generate chemically interpretable surface state hypotheses. For CO2 electroreduction, the inferred intermediates were compared with reported product Faradaic efficiencies to explore possible reaction pathways. These results establish SIREN as a framework for translating vibrational spectral evidence into explicit atomistic hypotheses and supporting mechanistic interpretation of catalytic reactions.",
+  "authors": [
+   "Dong Hyeon Mok",
+   "Seungjun Cha",
+   "Jaekyum Kim",
+   "Seoin Back",
+   "Victor Fung",
+   "Guoxiang Hu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Dong Hyeon Mok",
+  "pdf_url": "http://arxiv.org/pdf/2611.36367",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-26",
+  "tags": [
+   "adsorption",
+   "co2-reduction",
+   "electrocatalysis"
+  ],
+  "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra",
+  "topics": [
+   "CO2 Reduction and Formate",
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36383": {
+  "abstract": "Crystal discovery requires a generator to produce stable structures while continuing to sample distinct candidates. We introduce DAMi, a reinforcement learning approach to fine-tuning the pretrained MiAD crystal diffusion model with a stability reward derived from CHGNet energies. We adapt diffusion policy optimization with KL regularization (DPOK) and relative trajectory balance (RTB) to MiAD by evaluating denoising transitions for the lattice, periodic fractional coordinates, and atom types. Because the fraction of stable, unique, and novel (SUN) crystals depends on the generation budget, we evaluate checkpoints at multiple finite budgets rather than a single draw count. RTB fine-tuned MIAD achieves the highest SUN rates in this comparison at 10k and 100k draws, reaching 15.55% and 10.32%, respectively, compared with 15.05% and 7.70% for Chemeleon2-GRPO.",
+  "authors": [
+   "Andrei Nazarov",
+   "Maksim Nakhodnov",
+   "Nikita Morozov",
+   "Karina Kuchma",
+   "Nikita Kazeev",
+   "Andrey Ustyuzhanin",
+   "Mikhail Lazarev",
+   "Dmitry Vetrov",
+   "Andrey Okhotin"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Andrei Nazarov",
+  "pdf_url": "http://arxiv.org/pdf/2611.36383",
+  "primary_category": "cs.LG",
+  "published": "2026-11-26",
+  "tags": [
+   "chgnet"
+  ],
+  "title": "DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-11-26"
+ },
+ "2611.36767": {
+  "abstract": "In an iron-chromium redox flow battery, a better flow field must gain more in electrochemical performance than it costs in pumping power. FlowBD-A1 is an artificial intelligence (AI) agent for interdigitated flow-field design: it fits a Gaussian process (GP) to completed simulations and chooses the next designs by active learning or Bayesian optimization. We tested it by replaying 400 archived simulations, each described by channel depth and carbon-cloth utilization. Grouped five-fold validation gave a GP root-mean-square error of 0.737 percentage points and an $R^2$ of 0.891. Expected improvement and upper confidence bound recovered the highest archived efficiency (78.7748%) in all 40 runs within 120 evaluations, compared with 12 of 40 for random search. Most cases above 78% fell in a narrow utilization band (0.617-0.619), but the highest value lay at the sparsely sampled boundary (1.00). Uncertainty sampling found it within 25 evaluations in all 40 runs. Simulated fields show that this design's deep, wide channels and narrow rib drive the same flow through the electrode as neighboring geometries at the lowest inlet pressure. When simulations are expensive, these results favor exploring sparsely sampled regions early.",
+  "authors": [
+   "Zekun Jiang",
+   "Shengwei Yuan",
+   "Junliang Xiao",
+   "Peihua Wu",
+   "Siao Zhang",
+   "Chunming Xu",
+   "Yingchun Niu",
+   "Tianhang Zhou"
+  ],
+  "categories": [
+   "stat.AP"
+  ],
+  "comment": "22 pages, 5 figures, 2 tables. Submitted to Chemical Engineering Science",
+  "first_author": "Zekun Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2611.36767",
+  "primary_category": "stat.AP",
+  "published": "2026-11-27",
+  "tags": [
+   "active-learning"
+  ],
+  "title": "Flow-Field Design for Iron-Chromium Redox Flow Batteries Using the FlowBD-A1 Agent",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.36938": {
+  "abstract": "Organic ionic pairs offer a promising strategy for achieving thermally activated delayed fluorescence (TADF) by enabling small singlet-triplet energy gaps ((ΔE_{ST})) and tunable charge-transfer (CT) interactions. However, achieving a balance between HOMO-LUMO decoupling and the suppression of nonradiative decay remains challenging. In this work, we investigate acridinium p-nitrobenzoate (AcPNB), an electrostatically bound ionic pair consisting of well-defined donor and acceptor components. Single-crystal analysis reveals slipped (π-π) stacking with an interplanar distance of 3.4 (\\mathring{\\mathrm{A}}) and a slightly twisted donor-acceptor geometry with a dihedral angle of (-11.86^\\circ). Strong (N-H\\cdots O) and (C-H\\cdots O) interactions further stabilize the charge-transfer states. Density functional theory calculations show decoupled frontier molecular orbitals, resulting in a small (ΔE_{S_1T_1}) of 6 meV and a spin-orbit coupling (SOC) constant of 2.4 (\\mathrm{cm}^{-1}). AcPNB exhibits broad photoluminescence emission centered at 578 nm, which is attributed to charge-transfer emission. The prompt and delayed fluorescence lifetimes, measured on the nanosecond and microsecond timescales, respectively, together with temperature-dependent photoluminescence measurements and the broad emission profile, support the involvement of a charge-transfer excited state and are consistent with a TADF mechanism. Cyclic voltammetry measurements experimentally confirm the charge-transfer character, and the resulting redox potential is consistent with the HOMO energy calculated by DFT. AcPNB exhibits a melting transition at 171 (^{\\circ}\\mathrm{C}), indicating strong ionic interactions and good thermal stability.",
+  "authors": [
+   "Veerapandian Vallapandian",
+   "Rajaboopathi Mani",
+   "Sugasri Chinnasamy",
+   "Alagiri Mani"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "9 pages, 5 Figures",
+  "first_author": "Veerapandian Vallapandian",
+  "pdf_url": "http://arxiv.org/pdf/2611.36938",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-11-27",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.36958": {
+  "abstract": "A more accurate starting density can reduce the number of iterations needed to reach self-consistency in a Kohn--Sham density functional theory (DFT) calculation. We test densities from pretrained Materials Learning Algorithms (MALA) models against the usual superposition of atomic densities in Quantum ESPRESSO (QE) calculations for unit cells of aluminum and boron including vacancies. The MALA densities start closer overall to the converged valence densities in every case, but have larger errors near boron vacancies. We use the iteration savings from restarting with the density converged from the atomic guess as a reference. MALA captures 23.08--37.50\\% of those savings in pristine cells and up to 16.67\\% in cells with vacancies. Both starting guesses give nearly the same final free energies. The iteration savings motivate the development of transferable models that predict starting densities for routine use in Kohn--Sham DFT.",
+  "authors": [
+   "Zakaria Elabid",
+   "Thomas D. Kühne",
+   "Attila Cangi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Zakaria Elabid",
+  "pdf_url": "http://arxiv.org/pdf/2611.36958",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37086": {
+  "abstract": "Ferroelectric wurtzite AlN is a CMOS-compatible alternative to oxide ferroelectrics for non-volatile memory, but its coercive field of 8-10 MV/cm approaches dielectric breakdown. Alloying with Sc lowers the axial-to-lateral lattice ratio c/a and hence the switching barrier, yet Sc is scarce and costly. We report a systematic spin-polarized density functional theory screening of 3d, 4d and 5d transition metals substituting Al in AlN at 6.25%, 12.5% and 25%. Remanent polarization stays high throughout (1.11-1.43 C/m2), so dopant selection is governed by the c/a ratio and the bandgap. Sc gives the largest reduction of c/a (-2.85% at the lowest substitution), followed by Nb and Ta, which keep the bandgap open despite heterovalent substitution. The c/a ratio of Nb, Ta, Zr and Y evolves non-monotonically, which the density of states traces to localized in-plane d states delocalizing into the conduction band. Spin polarization removes the apparent lattice softening of mid-row 3d elements.",
+  "authors": [
+   "Elizaveta Kalika",
+   "Ilya Margolin",
+   "Anastasia Chouprik"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "Contains supplementary file attached at the end of the manucript",
+  "first_author": "Elizaveta Kalika",
+  "pdf_url": "http://arxiv.org/pdf/2611.37086",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a systematic DFT study",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37549": {
+  "abstract": "We give a simple proof that detecting the presence of an autocatalytic core in a reaction network is NP-complete, even when all reactions are reversible. This answers an open question of Kosc et al. The proof is a reduction from an undirected path problem with forbidden pairs. The autocatalytic cores used in the reduction are simple loops with a forked reaction, corresponding to type-I autocatalytic cores in the classification of Blokhuis et al.",
+  "authors": [
+   "Léo-Paul Bendeks",
+   "Denis Kuperberg"
+  ],
+  "categories": [
+   "cs.CC"
+  ],
+  "comment": null,
+  "first_author": "Léo-Paul Bendeks",
+  "pdf_url": "http://arxiv.org/pdf/2611.37549",
+  "primary_category": "cs.CC",
+  "published": "2026-11-27",
+  "tags": [
+   "autocatalysis",
+   "reaction-networks"
+  ],
+  "title": "Detecting autocatalytic cores: a simple proof of NP-completeness",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37630": {
+  "abstract": "Ion migration mechanisms govern ionic conductivity in solid electrolytes and battery electrodes, yet nudged elastic band (NEB) calculations require prescribed endpoints and an initial path, precluding the discovery of multi-step and concerted mechanisms with unknown intermediates. Here, we present GeoSaddle, which uses periodic geometric accessibility and channel directions to initialize local saddle searches on a potential energy surface (PES). Verified saddle-minimum connections supply relaxed product states for subsequent searches, and periodic occupancy matching assembles events into migration networks beyond a single endpoint pair. Using a foundation potential (FP), GeoSaddle required 12.7% of the model evaluations of an ellipsoidal PES-grid control on ten long, curved events. On 100 LiTraj paths, GeoSaddle recovered 92 paths with a 38.9% lower mean path root-mean-square deviation than bond-valence site energy guesses (0.120 vs. 0.196 $\\mathring{\\mathrm{A}}$) and 28% fewer subsequent FP NEB steps. GeoSaddle also reconstructed periodic vacancy, split-interstitial and knock-out relays in LiTi$_2$(PO$_4$)$_3$, Li$_{1+x}$Al$_x$Ti$_{2-x}$(PO$_4$)$_3$ (LATP) and Li$_4$P$_2$S$_6$, with quenched ab initio molecular dynamics states in LATP matching GeoSaddle network branches. In Li$_{10}$GeP$_2$S$_{12}$, three-Li and four-Li periodic relays preserved connectivity under full-ion density functional theory refinement, with peaks of 0.346 and 0.116 eV above their shared initial state. In pyrochlore Li$_{2-x}$La$_{(1+x)/3}$Nb$_2$O$_6$F, sublattice exploration resolved a six-step, three-Li relay with a 0.218 eV full-ion FP NEB peak and isolated the barrier reduction from local fluoride relaxation. Requiring only energies and forces, open-source GeoSaddle provides a general route from a host structure to verified, periodic migration networks.",
+  "authors": [
+   "Chengrui Xu",
+   "Shyue Ping Ong"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "23 pages, 7 figures, 2 tables; plus 15-page Supplementary Information (38 pages total)",
+  "first_author": "Chengrui Xu",
+  "pdf_url": "http://arxiv.org/pdf/2611.37630",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "density-functional-theory",
+   "molecular-dynamics",
+   "neb",
+   "vacancies"
+  ],
+  "title": "GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37665": {
+  "abstract": "Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one-layer MACE-ER accommodates 300 million water atoms on one NVIDIA B200 and 81 million on one RTX~5090, while eight GPUs achieve a 7.8-fold speed-up for a 2.1-million-atom solvated protein. Trained solely on energies and forces, these models reproduce SrTiO$_3$ phonon splitting and water-cluster infrared spectra. ERStream also runs explicit-solvent protein dynamics, a 10-million-atom isolated water droplet, and solid--liquid wetting. Removing this activation memory wall brings device-scale simulations of collective electrostatic, interfacial, and field-driven phenomena within reach of routine atomistic modeling.",
+  "authors": [
+   "Xiaoyun Yu",
+   "Yicheng Chen",
+   "Peichen Zhong"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Xiaoyun Yu",
+  "pdf_url": "http://arxiv.org/pdf/2611.37665",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-11-27",
+  "tags": [
+   "mace"
+  ],
+  "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37684": {
+  "abstract": "Point defects play important roles in a wide range of materials applications. The rich electronic and structural behavior of oxygen vacancies makes them a useful case study for understanding point-defect energetics. Here, we systematically separated their formation energies into relaxation and non-relaxation contributions and examined the information needed to predict each. We established the first large-scale database of experimental oxide phases to combine configurational searches using bond distortions and atomic rattling, complete sampling of inequivalent oxygen sites, and supercells with defect-image separations exceeding 10 A. The database contains 1,005 vacancy sites in 439 oxides. We identified distinct sets of descriptors for the two contributions. The models relate fixed-ion removal energies to pristine electronic spectra and eigenvalues, while data-driven analysis identifies band-edge positions as effective descriptors of the energy-level information. Structural relaxation emerges as the main bottleneck in predicting total formation energies. Using these descriptors, we trained multiple machine-learning models to predict the individual contributions and the total formation energy. Our models outperform defect graph neural networks and other models based on oxide formation enthalpy, oxygen p-band centres, band gaps and oxygen-cation electronegativity differences. We also achieve more accurate total formation energies than simulations using the machine-learning interatomic potentials (MLIPs) EqV3 for structural relaxation and energy evaluation. Finally, we provide relaxation trajectories recording atomic positions, energies, forces and stresses at every ionic step, offering the data for developing MLIPs in defective structures.",
+  "authors": [
+   "Zhenhao Zhou",
+   "Yi Li",
+   "Yang Cao",
+   "Zhenpeng Yao"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Zhenhao Zhou",
+  "pdf_url": "http://arxiv.org/pdf/2611.37684",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "phase-stability",
+   "vacancies"
+  ],
+  "title": "Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37776": {
+  "abstract": "Na$_x$V$_2$(PO$_4$)$_3$ (N$_x$VP) is a promising NaSICON electrode material for sodium-ion batteries. Its cycling behavior is commonly described by two vanadium redox couples, yet the occurrence of intermediate phases shows that redox chemistry alone cannot explain its phase evolution. Here, we link Na/vacancy ordering to phase stability, electronic structure, and local geometry across $1 \\leq x \\leq 4$. We combine configurational screening with a machine-learned interatomic potential and first-principles calculations using self-consistent onsite ($U_\\mathrm{sc}$) and inter-site ($V_\\mathrm{sc}$) Hubbard corrections. The calculated voltage plateaus near 3.4 and 1.7 V agree with experimental values of 3.4 and 1.6 V for the V$^{4+}$/V$^{3+}$ and V$^{3+}$/V$^{2+}$ couples, respectively. Configurational entropy stabilizes N$_2$VP at finite temperature and stabilizes phases with high sodium content, including N$_{3.5}$VP and N$_{3.75}$VP. Thermodynamically, the predicted low-voltage regime therefore consists of a change from a two-phase reaction to a solid solution. The self-consistent calculations yield integer V oxidation states, correlated with distinct Hubbard parameters, VO$_6$ volumes, and Jahn--Teller distortions. The stable Na/vacancy orderings reflect a competition between preferred Na(1) occupancy and higher symmetry. PBEsol+$U_\\text{sc}$+$V_\\text{sc}$ predicts an insulating ground state throughout all sodiations in agreement with hybrid HSE06 calculations, although the band gap size and the character of band edges differs. Together, these results establish Na/vacancy ordering as an essential variable in the electrochemical response of N$_x$VP and provide a route to the design of NaSICON electrodes.",
+  "authors": [
+   "Stefan Schären",
+   "Manuel Dillenz",
+   "Valentina Sanella",
+   "Iurii Timrov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "39 pages, 7 figures",
+  "first_author": "Stefan Schären",
+  "pdf_url": "http://arxiv.org/pdf/2611.37776",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-11-27",
+  "tags": [
+   "ab-initio",
+   "mlip",
+   "phase-stability",
+   "vacancies"
+  ],
+  "title": "Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Redox and Autocatalytic Electrochemical Networks",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-11-27"
+ },
+ "2611.37847": {
+  "abstract": "Long-range electrostatic interactions strongly influence the structure, dynamics, and transport of liquid electrolytes. Although charge-aware machine-learned interatomic potentials (MLIPs) enable a more explicit treatment of these interactions, the physical meaning of their learned electrostatic variables remains unclear. Here, we develop and analyze the latent electrostatic representation learned by a Moment Tensor Potential with Latent Electrostatics (MTP-LES) for a LiPF$_6$/EC/EMC electrolyte. The model is trained exclusively on density functional theory (DFT) energies and forces, without supervision on atomic charges, dipole moments, Born effective charges, or ion-pair labels. We find statistically robust, practically large, and structure-resolved differences between contact ion-pair and solvent-separated ion-pair environments in the latent Li charge, the coordinating-oxygen response, and the long-range LES energy, with effect sizes exceeding $|d| = 1$ and 95% bootstrap confidence intervals that exclude zero. Within the model's energy partition, the associated ensemble has an LES contribution approximately 0.5 eV lower and a short-range contribution approximately 0.9 eV higher than the dissociated ensemble, revealing compensating long- and short-range contributions that are obscured in the total energy alone. The coordinating-oxygen response remains distinct after accounting for O-Li distance, indicating sensitivity to the broader ion-pairing and solvation environment rather than to nearest-neighbor geometry alone. These findings establish that latent electrostatic variables learned solely from energies and forces can distinguish ion-pairing and solvation environments in a liquid electrolyte, providing a basis for evaluating the learned electrostatic representation of charge-aware MLIPs against independent structural observables.",
+  "authors": [
+   "Abibat Adekoya-Olowofela",
+   "Sukriti Manna",
+   "Shola Folarin",
+   "Mikhail Trought",
+   "Benjamin Emley",
+   "Ann Straccia",
+   "Avinesh Ojha",
+   "Subramanian K. R. S. Sankaranarayanan",
+   "Xueping Qin"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Abibat Adekoya-Olowofela",
+  "pdf_url": "http://arxiv.org/pdf/2611.37847",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-11-27",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes",
+  "topics": [
+   "Aqueous Chemistry and Solvation",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-11-27"
  }
 }
