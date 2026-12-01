@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>active-learning — all</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="active-learning-7d.html">7d</a> <a href="active-learning-30d.html">30d</a> <a href="active-learning-90d.html">90d</a> <a href="active-learning-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,11 +422,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="adsorption-all.html">adsorption</a> · <a href="co2-adsorption-all.html">co2-adsorption</a> · <a href="constant-potential-all.html">constant-potential</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
 <td>Letian Chen et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10698.html">Random sampling versus active learning algorithms for machine learning potentials of quantum liquid water</a></div></td>
-<td>Nore Stolte et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10698">2410.10698</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>ion-pairing — all</h1>
-  <span class="paper-count">20 papers</span>
+  <span class="paper-count">19 papers</span>
   <nav class="window-nav"><a href="ion-pairing-7d.html">7d</a> <a href="ion-pairing-30d.html">30d</a> <a href="ion-pairing-90d.html">90d</a> <a href="ion-pairing-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -128,11 +128,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18562.html">Ab initio machine learning simulation of calcium carbonate from aqueous solutions to the solid state</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="aimd-all.html">aimd</a> · <a href="explicit-solvation-all.html">explicit-solvation</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Pablo M. Piaggi et al.</td>
 <td><a href="http://arxiv.org/abs/2409.18562">2409.18562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15309.html">The Association of Zn$^{2+}$-SO$_4^{2-}$ and Mg$^{2+}$-SO$_4^{2-}$ in Aqueous MgSO$_4$/ZnSO$_4$ Hybrid Electrolytes: Insights from All-Atom Molecular Dynamics Simulations Molecular Dynamics Simulations</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mayank Dixit et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15309">2410.15309</a></td>
 </tr>
 </tbody></table>

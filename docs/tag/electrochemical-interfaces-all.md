@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electrochemical-interfaces — all</h1>
-  <span class="paper-count">35 papers</span>
+  <span class="paper-count">33 papers</span>
   <nav class="window-nav"><a href="electrochemical-interfaces-7d.html">7d</a> <a href="electrochemical-interfaces-30d.html">30d</a> <a href="electrochemical-interfaces-90d.html">90d</a> <a href="electrochemical-interfaces-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -212,17 +212,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16741.html">On the Hidden Transient Interphase in Metal Anodes: Dynamic Precipitation Controls Electrochemical Interfaces in Batteries</a></div><div class="paper-tags"><a href="dissolution-kinetics-all.html">dissolution-kinetics</a></div></td>
 <td>Stephen T. Fuller et al.</td>
 <td><a href="http://arxiv.org/abs/2411.16741">2411.16741</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24150.html">Probing Water-Electrified Electrode interfaces: Insights from Au and Pd</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="water-adsorption-all.html">water-adsorption</a></div></td>
-<td>Graciele M. Arvelos et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24150">2410.24150</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.22378.html">Theory of vibrational Stark effect for adsorbates and diatomic molecules</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a></div></td>
-<td>Sang Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.22378">2410.22378</a></td>
 </tr>
 </tbody></table>

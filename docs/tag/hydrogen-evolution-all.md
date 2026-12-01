@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>hydrogen-evolution — all</h1>
-  <span class="paper-count">52 papers</span>
+  <span class="paper-count">51 papers</span>
   <nav class="window-nav"><a href="hydrogen-evolution-7d.html">7d</a> <a href="hydrogen-evolution-30d.html">30d</a> <a href="hydrogen-evolution-90d.html">90d</a> <a href="hydrogen-evolution-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -320,11 +320,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11783.html">Open Catalyst Experiments 2024 (OCx24): Bridging Experiments and Computational Models</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="adsorption-energy-all.html">adsorption-energy</a> · <a href="co2-reduction-all.html">co2-reduction</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
 <td>Jehad Abed et al.</td>
 <td><a href="http://arxiv.org/abs/2411.11783">2411.11783</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08358.html">Tailoring the electronic properties of TiO$_2$ monolayers for solar driven catalysis through transition metal doping</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="water-adsorption-all.html">water-adsorption</a></div></td>
-<td>Kati Asikainen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08358">2410.08358</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>solvation-thermodynamics — all</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="solvation-thermodynamics-7d.html">7d</a> <a href="solvation-thermodynamics-30d.html">30d</a> <a href="solvation-thermodynamics-90d.html">90d</a> <a href="solvation-thermodynamics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -164,11 +164,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01982.html">Pooling Solvent Mixtures for Solvation Free Energy Predictions</a></div></td>
 <td>Roel J. Leenhouts et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01982">2412.01982</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05019.html">Enhancing Accuracy and Feature Insights in Hydration Free Energy Predictions for Small Molecules with Machine Learning</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Mingjun Han et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05019">2411.05019</a></td>
 </tr>
 </tbody></table>

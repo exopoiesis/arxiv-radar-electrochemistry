@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>reaction-networks — all</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="reaction-networks-7d.html">7d</a> <a href="reaction-networks-30d.html">30d</a> <a href="reaction-networks-90d.html">90d</a> <a href="reaction-networks-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,11 +422,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.17568.html">A reaction network approach to modeling carbon dioxide removal systems</a></div><div class="paper-tags"><a href="carbonate-silicate-cycle-all.html">carbonate-silicate-cycle</a></div></td>
 <td>Noel Fortun et al.</td>
 <td><a href="http://arxiv.org/abs/2412.17568">2412.17568</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23151.html">Shedding a Light on the Kinetics of the Carboxysulfitic Scenario</a></div><div class="paper-tags"><a href="formate-all.html">formate</a> · <a href="origin-of-life-all.html">origin-of-life</a></div></td>
-<td>S. B. White et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23151">2410.23151</a></td>
 </tr>
 </tbody></table>

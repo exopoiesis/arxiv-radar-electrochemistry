@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>vacancies — all</h1>
-  <span class="paper-count">372 papers</span>
+  <span class="paper-count">361 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <a href="vacancies-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2180,71 +2180,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01672.html">Atomistic modeling of diffusion processes at Al(Si)/Si(111) interphase boundaries obtained by vapor deposition</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Yang Li et al.</td>
 <td><a href="http://arxiv.org/abs/2411.01672">2411.01672</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.18305.html">Role of native point defects and Hg impurities in the electronic properties of Bi$_4$I$_4$</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Gustavo H. Cassemiro et al.</td>
-<td><a href="http://arxiv.org/abs/2410.18305">2410.18305</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10560.html">Sulfur Vacancies Limit the Open-circuit Voltage of Sb2S3 Solar Cells</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Xinwei Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10560">2410.10560</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.10705.html">High sensitivity pressure and temperature quantum sensing in organic crystals</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Harpreet Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2410.10705">2410.10705</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.07724.html">Hydrogen diffusion in garnet: insights from atomistic simulations</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a></div></td>
-<td>Xin Zhong et al.</td>
-<td><a href="http://arxiv.org/abs/2410.07724">2410.07724</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06489.html">High proton conductivity through angstrom-porous titania</a></div><div class="paper-tags"><a href="proton-transport-all.html">proton-transport</a></div></td>
-<td>Y. Ji et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06489">2410.06489</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06598.html">Order in disorder: oxygen vacancy driven electronic phase separation of LaNiO3-x epitaxial thin film surface investigated by scanning probe microscopy</a></div></td>
-<td>Michael Verhage et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06598">2410.06598</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06284.html">Formation of Lattice Vacancies and their Effects on Lithium-ion Transport in LiBO2 Crystals: Comparative Ab Initio Studies</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Carson Ziemke et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06284">2410.06284</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06323.html">High Pressure Structural Behavior of Silicon Telluride (Si2Te3) Nanoplates</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Bohan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06323">2410.06323</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03142.html">Correlation Effects on Coupled Electronic and Structural Properties of Doped Rare-Earth Trihydrides</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="dft-u-all.html">dft-u</a></div></td>
-<td>Adam Denchfield et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03142">2410.03142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01187.html">Enhanced room temperature ferromagnetism in nanostructured MoS2 flakes by hydrogen post-treatment: Combined experimental and first-principles-based studies</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Sharmistha Dey et al.</td>
-<td><a href="http://arxiv.org/abs/2409.01187">2409.01187</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02535.html">The Origin of Enhanced Conductivity and Structure Change in Defective Li4Ti5O12 or Blue-LTO : a study combined theoretical and experimental perspectives</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="dft-u-all.html">dft-u</a></div></td>
-<td>Yute Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02535">2410.02535</a></td>
 </tr>
 </tbody></table>

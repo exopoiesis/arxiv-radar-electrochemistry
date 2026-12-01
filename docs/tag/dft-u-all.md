@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dft-u — all</h1>
-  <span class="paper-count">99 papers</span>
+  <span class="paper-count">93 papers</span>
   <nav class="window-nav"><a href="dft-u-7d.html">7d</a> <a href="dft-u-30d.html">30d</a> <a href="dft-u-90d.html">90d</a> <a href="dft-u-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -572,41 +572,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.08391.html">Flat-plane based double-counting free and parameter free many-body DFT+U</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
 <td>Andrew C. Burgess et al.</td>
 <td><a href="http://arxiv.org/abs/2408.08391">2408.08391</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.20848.html">BMach: a Bayesian machine for optimizing Hubbard U parameters in DFT+U with machine learning</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Ritwik Das</td>
-<td><a href="http://arxiv.org/abs/2407.20848">2407.20848</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15905.html">Controlling Orbital Ordering of Intergrowth Structures with Flat [Ag(II)F2] Layers to Mimic Oxocuprates(II)</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Daniel Jezierski et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15905">2410.15905</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14562.html">Chains of magnetic ions in NH$_4^+$-intercalated vanadium pentoxide</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Anna A. Anisimova et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14562">2410.14562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03142.html">Correlation Effects on Coupled Electronic and Structural Properties of Doped Rare-Earth Trihydrides</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="vacancies-all.html">vacancies</a></div></td>
-<td>Adam Denchfield et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03142">2410.03142</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.03840.html">Density functional theory based investigation of heavy fermion band candidates in triplet superconductor UTe2</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Shouzheng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2410.03840">2410.03840</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02535.html">The Origin of Enhanced Conductivity and Structure Change in Defective Li4Ti5O12 or Blue-LTO : a study combined theoretical and experimental perspectives</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="vacancies-all.html">vacancies</a></div></td>
-<td>Yute Chan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02535">2410.02535</a></td>
 </tr>
 </tbody></table>

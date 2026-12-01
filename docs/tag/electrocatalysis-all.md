@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electrocatalysis — all</h1>
-  <span class="paper-count">75 papers</span>
+  <span class="paper-count">72 papers</span>
   <nav class="window-nav"><a href="electrocatalysis-7d.html">7d</a> <a href="electrocatalysis-30d.html">30d</a> <a href="electrocatalysis-90d.html">90d</a> <a href="electrocatalysis-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -446,23 +446,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.15452.html">Mechanistic Insights into the Oxygen Evolution Reaction on Nickel-Doped Barium Titanate via Machine Learning-Accelerated Simulations</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="mlip-all.html">mlip</a> · <a href="oxygen-evolution-all.html">oxygen-evolution</a></div></td>
 <td>Kajjana Boonpalit et al.</td>
 <td><a href="http://arxiv.org/abs/2412.15452">2412.15452</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.19608.html">Tuning the properties of metal surfaces by alloying: a DFT study of H2, O2, and H2O adsorption on Ni-Fe surfaces</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Changyuan Li et al.</td>
-<td><a href="http://arxiv.org/abs/2410.19608">2410.19608</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.16715.html">Directing the Electrode-Electrolyte Interface Towards Active Nickel-Based Electrocatalysts for Oxygen Evolution Reaction</a></div><div class="paper-tags"><a href="oxygen-evolution-all.html">oxygen-evolution</a></div></td>
-<td>Ben Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.16715">2410.16715</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06136.html">Electrodeposition of amorphous molybdenum sulfo-selenide as a low-cost catalyst</a></div></td>
-<td>Lee Kendall et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06136">2410.06136</a></td>
 </tr>
 </tbody></table>

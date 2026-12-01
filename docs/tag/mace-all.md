@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mace — all</h1>
-  <span class="paper-count">276 papers</span>
+  <span class="paper-count">272 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1646,29 +1646,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00436.html">Modelling Silica using MACE-MP-0 Machine Learnt Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
 <td>Jamal Abdul Nasir et al.</td>
 <td><a href="http://arxiv.org/abs/2411.00436">2411.00436</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23679.html">Performance of the MACE-MP-0 potential for calculating viscosity in LiF molten salt</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Harvey L. Devereux et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23679">2410.23679</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.05831.html">Revisiting for maximal flavor violating $Z^{&#x27;}_{eμ}$ and its phenomenology constraints</a></div></td>
-<td>Jia Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2407.05831">2407.05831</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.14498.html">A Bond-Based Machine Learning Model for Molecular Polarizabilities and A Priori Raman Spectra</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Jakub K. Sowa et al.</td>
-<td><a href="http://arxiv.org/abs/2410.14498">2410.14498</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06354.html">From GAP to ACE to MACE</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a></div></td>
-<td>Noam Bernstein</td>
-<td><a href="http://arxiv.org/abs/2410.06354">2410.06354</a></td>
 </tr>
 </tbody></table>

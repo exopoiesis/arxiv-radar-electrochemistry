@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>co2-reduction — all</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="co2-reduction-7d.html">7d</a> <a href="co2-reduction-30d.html">30d</a> <a href="co2-reduction-90d.html">90d</a> <a href="co2-reduction-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -182,11 +182,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11783.html">Open Catalyst Experiments 2024 (OCx24): Bridging Experiments and Computational Models</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="adsorption-energy-all.html">adsorption-energy</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
 <td>Jehad Abed et al.</td>
 <td><a href="http://arxiv.org/abs/2411.11783">2411.11783</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.04109.html">Radiative cooling capacity on Earth</a></div></td>
-<td>Cunhai Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2410.04109">2410.04109</a></td>
 </tr>
 </tbody></table>

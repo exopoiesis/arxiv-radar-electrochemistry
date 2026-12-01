@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>electric-double-layer — all</h1>
-  <span class="paper-count">54 papers</span>
+  <span class="paper-count">53 papers</span>
   <nav class="window-nav"><a href="electric-double-layer-7d.html">7d</a> <a href="electric-double-layer-30d.html">30d</a> <a href="electric-double-layer-90d.html">90d</a> <a href="electric-double-layer-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -332,11 +332,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01339.html">Bending, breaking, and reconnecting of the electrical double layers at heterogeneous electrodes</a></div></td>
 <td>Qian Ai et al.</td>
 <td><a href="http://arxiv.org/abs/2410.01339">2410.01339</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08978.html">Realizing Linear Synaptic Plasticity in Electric Double Layer-Gated Transistors for Improved Predictive Accuracy and Efficiency in Neuromorphic Computing</a></div></td>
-<td>Nithil Harris Manimaran et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08978">2410.08978</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>water-adsorption — all</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><a href="water-adsorption-7d.html">7d</a> <a href="water-adsorption-30d.html">30d</a> <a href="water-adsorption-90d.html">90d</a> <a href="water-adsorption-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -80,17 +80,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2503.04254.html">Hydroxylation-driven surface reconstruction at the origin of compressive-to-tensile stress transition in metal oxide nanoparticles</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="mlip-all.html">mlip</a></div></td>
 <td>Yang Hu et al.</td>
 <td><a href="http://arxiv.org/abs/2503.04254">2503.04254</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.24150.html">Probing Water-Electrified Electrode interfaces: Insights from Au and Pd</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="electrochemical-interfaces-all.html">electrochemical-interfaces</a></div></td>
-<td>Graciele M. Arvelos et al.</td>
-<td><a href="http://arxiv.org/abs/2410.24150">2410.24150</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08358.html">Tailoring the electronic properties of TiO$_2$ monolayers for solar driven catalysis through transition metal doping</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
-<td>Kati Asikainen et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08358">2410.08358</a></td>
 </tr>
 </tbody></table>

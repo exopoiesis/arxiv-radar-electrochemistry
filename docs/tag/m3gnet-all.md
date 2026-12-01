@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>m3gnet — all</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="m3gnet-7d.html">7d</a> <a href="m3gnet-30d.html">30d</a> <a href="m3gnet-90d.html">90d</a> <a href="m3gnet-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15351.html">Accelerating CALPHAD-based Phase Diagram Predictions in Complex Alloys Using Universal Machine Learning Potentials: Opportunities and Challenges</a></div><div class="paper-tags"><a href="chgnet-all.html">chgnet</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="mace-all.html">mace</a> · <a href="phase-stability-all.html">phase-stability</a></div></td>
 <td>Siya Zhu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.15351">2411.15351</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.06433.html">Generative AI for Discovering Porous Oxide Materials for Next-Generation Energy Storage</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="ion-transport-all.html">ion-transport</a> · <a href="phase-stability-all.html">phase-stability</a></div></td>
-<td>Joy Datta et al.</td>
-<td><a href="http://arxiv.org/abs/2410.06433">2410.06433</a></td>
 </tr>
 </tbody></table>

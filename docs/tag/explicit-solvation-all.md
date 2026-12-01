@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>explicit-solvation — all</h1>
-  <span class="paper-count">30 papers</span>
+  <span class="paper-count">28 papers</span>
   <nav class="window-nav"><a href="explicit-solvation-7d.html">7d</a> <a href="explicit-solvation-30d.html">30d</a> <a href="explicit-solvation-90d.html">90d</a> <a href="explicit-solvation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -182,17 +182,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18562.html">Ab initio machine learning simulation of calcium carbonate from aqueous solutions to the solid state</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="aimd-all.html">aimd</a> · <a href="ion-pairing-all.html">ion-pairing</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Pablo M. Piaggi et al.</td>
 <td><a href="http://arxiv.org/abs/2409.18562">2409.18562</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.12717.html">Structure of the water/magnetite interface from sum frequency generation experiments and neural network based molecular dynamics simulations</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Salvatore Romano et al.</td>
-<td><a href="http://arxiv.org/abs/2410.12717">2410.12717</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08624.html">Data-Driven Discovery of the Origins of UV Absorption in Alpha-3C Protein</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Germaine Neza Hozana et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08624">2410.08624</a></td>
 </tr>
 </tbody></table>

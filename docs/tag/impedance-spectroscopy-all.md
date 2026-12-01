@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>impedance-spectroscopy — all</h1>
-  <span class="paper-count">62 papers</span>
+  <span class="paper-count">59 papers</span>
   <nav class="window-nav"><a href="impedance-spectroscopy-7d.html">7d</a> <a href="impedance-spectroscopy-30d.html">30d</a> <a href="impedance-spectroscopy-90d.html">90d</a> <a href="impedance-spectroscopy-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -368,23 +368,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07769.html">Electrochemical Impedance Spectroscopy of a novel ZnA-CA (Zinc Acetate_Citric Acid) Supramolecular Metallogel</a></div></td>
 <td>Saranya Babu et al.</td>
 <td><a href="http://arxiv.org/abs/2411.07769">2411.07769</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.15271.html">Onboard Health Estimation using Distribution of Relaxation Times for Lithium-ion Batteries</a></div></td>
-<td>Muhammad Aadil Khan et al.</td>
-<td><a href="http://arxiv.org/abs/2410.15271">2410.15271</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.07745.html">Accuracy Bottlenecks in Impedance Spectroscopy due to Transient Effects</a></div><div class="paper-tags"><a href="ion-transport-all.html">ion-transport</a></div></td>
-<td>Victor Lopez-Richard et al.</td>
-<td><a href="http://arxiv.org/abs/2406.07745">2406.07745</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.02142.html">A Miniature Potentiostat for Impedance Spectroscopy and Cyclic Voltammetry in Wearable Sensor Integration</a></div></td>
-<td>Franci Franulovic et al.</td>
-<td><a href="http://arxiv.org/abs/2410.02142">2410.02142</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>origin-of-life — all</h1>
-  <span class="paper-count">135 papers</span>
+  <span class="paper-count">131 papers</span>
   <nav class="window-nav"><a href="origin-of-life-7d.html">7d</a> <a href="origin-of-life-30d.html">30d</a> <a href="origin-of-life-90d.html">90d</a> <a href="origin-of-life-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -800,29 +800,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04272.html">Thermodynamics of prebiotic synthesis</a></div></td>
 <td>Michael Grayson</td>
 <td><a href="http://arxiv.org/abs/2411.04272">2411.04272</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23151.html">Shedding a Light on the Kinetics of the Carboxysulfitic Scenario</a></div><div class="paper-tags"><a href="formate-all.html">formate</a> · <a href="reaction-networks-all.html">reaction-networks</a></div></td>
-<td>S. B. White et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23151">2410.23151</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-30</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23344.html">Setting the stage: Building and maintaining a habitable world and the early conditions that could favor life&#x27;s beginnings on Earth and beyond</a></div><div class="paper-tags"><a href="hydrothermal-vents-all.html">hydrothermal-vents</a></div></td>
-<td>Christopher K Jones et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23344">2410.23344</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.20433.html">Modifications of SPH towards three-dimensional simulations of an icy moon with internal ocean</a></div><div class="paper-tags"><a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Keiya Murashima et al.</td>
-<td><a href="http://arxiv.org/abs/2410.20433">2410.20433</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.08778.html">Theory for sequence selection via phase separation and oligomerization</a></div></td>
-<td>Ivar S. Haugerud et al.</td>
-<td><a href="http://arxiv.org/abs/2410.08778">2410.08778</a></td>
 </tr>
 </tbody></table>

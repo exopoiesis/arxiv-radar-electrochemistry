@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>neb — all</h1>
-  <span class="paper-count">125 papers</span>
+  <span class="paper-count">123 papers</span>
   <nav class="window-nav"><a href="neb-7d.html">7d</a> <a href="neb-30d.html">30d</a> <a href="neb-90d.html">90d</a> <a href="neb-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -752,17 +752,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12396.html">Nuclear Quantum Effects on Proton Diffusivity in Perovskite Oxides</a></div><div class="paper-tags"><a href="grotthuss-all.html">grotthuss</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="proton-diffusion-all.html">proton-diffusion</a> · <a href="proton-transport-all.html">proton-transport</a></div></td>
 <td>Shunya Yamada et al.</td>
 <td><a href="http://arxiv.org/abs/2411.12396">2411.12396</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.01650.html">Accessing Numerical Energy Hessians with Graph Neural Network Potentials and Their Application in Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a></div></td>
-<td>Brook Wander et al.</td>
-<td><a href="http://arxiv.org/abs/2410.01650">2410.01650</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.08876.html">Covariant Jacobi-Legendre expansion for total energy calculations within the projector-augmented-wave formalism</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Bruno Focassio et al.</td>
-<td><a href="http://arxiv.org/abs/2408.08876">2408.08876</a></td>
 </tr>
 </tbody></table>

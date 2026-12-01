@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>pyrrhotite — all</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><a href="pyrrhotite-7d.html">7d</a> <a href="pyrrhotite-30d.html">30d</a> <a href="pyrrhotite-90d.html">90d</a> <a href="pyrrhotite-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -50,11 +50,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.04500.html">The Elemental Abundances of Ryugu: Assessment of Chemical Heterogeneities and the Nugget Effect</a></div></td>
 <td>Tetsuya Yokoyama et al.</td>
 <td><a href="http://arxiv.org/abs/2405.04500">2405.04500</a></td>
-</tr>
-<tr class="paper">
-<td>2024-10-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.11138.html">Sulfur in the Giant Planets, their Moons, and Extrasolar Gas Giant Planets</a></div></td>
-<td>Katharina Lodders et al.</td>
-<td><a href="http://arxiv.org/abs/2410.11138">2410.11138</a></td>
 </tr>
 </tbody></table>
