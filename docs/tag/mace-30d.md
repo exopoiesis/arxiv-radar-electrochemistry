@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mace — 30d</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">31 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <strong>30d</strong> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01167.html">Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation</a></div></td>
+<td>Samir Kumar Patro et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01167">2612.01167</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01425.html">Projected Sensitivity to Lepton Flavor Violating Axions at MACE</a></div></td>
+<td>Guihao Lu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01425">2612.01425</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37665.html">Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming</a></div></td>

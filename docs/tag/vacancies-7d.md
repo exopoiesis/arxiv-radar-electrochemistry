@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.01838.html">Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies</a></div></td>
+<td>Chenbo Gao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.01838">2612.01838</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36958.html">Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
 <td>Zakaria Elabid et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37776.html">Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="mlip-7d.html">mlip</a> · <a href="phase-stability-7d.html">phase-stability</a></div></td>
 <td>Stefan Schären et al.</td>
 <td><a href="http://arxiv.org/abs/2611.37776">2611.37776</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33060.html">Native vacancy energetics and association in TiN and CrN: chemical potential dependence, clustering, and surface effects</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="reaction-networks-7d.html">reaction-networks</a></div></td>
-<td>Barsha Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2611.33060">2611.33060</a></td>
 </tr>
 </tbody></table>

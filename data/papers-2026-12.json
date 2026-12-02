@@ -1,0 +1,110 @@
+{
+ "2612.01167": {
+  "abstract": "Music-driven 3D dance generation produces increasingly realistic motion, yet music--motion alignment is judged largely by the Beat Alignment Score (BAS), which rewards motion-speed minima near discrete beats and leaves continuous correspondence unmeasured. On FineDance, real dancers even score lower on BAS than the existing models. We present MMC-Dance (Music-Motion Coupled Dance), which builds on MACE-Dance and combines attention masking with guidance learned from real SMPL dance through beat-phase-organized, part-level motion speeds. Together, these tie the dance's motion to the music's beat grid and intensity over time. We introduce two interpretable measurements: Beat-Phase Locking (BPL), which measures sustained, offset-invariant phase consistency between whole-body quantity of motion and the musical beat reference, and Intensity--Motion Coupling (IMC), which measures zero-lag correspondence between smoothed movement speed and the audio root-mean-square envelope. We validate both by showing that real dancers score significantly higher with their own music than with a tempo-matched mismatched song, whereas MACE-Dance shows no detectable original-music advantage. On FineDance, MMC-Dance improves BPL from 0.304 to 0.392 and IMC from 0.055 to 0.223 over MACE-Dance, outperforming the compared models on both metrics.",
+  "authors": [
+   "Samir Kumar Patro",
+   "Xin Li"
+  ],
+  "categories": [
+   "cs.CV"
+  ],
+  "comment": "10 pages, 2 figures, 6 tables",
+  "first_author": "Samir Kumar Patro",
+  "pdf_url": "http://arxiv.org/pdf/2612.01167",
+  "primary_category": "cs.CV",
+  "published": "2026-12-01",
+  "tags": [
+   "mace"
+  ],
+  "title": "Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01425": {
+  "abstract": "Searches for charged lepton flavor violation (LFV) are powerful probes of physics beyond the Standard Model. In particular, light new physics bosons, such as axions or axion like particles (ALPs), can be produced in the exotic LFV muon decay $μ^+ \\to e^+ a$ within a wide class of new physics scenarios. In this article, we evaluate the sensitivity of the Phase-I run of the proposed Muonium-to-Antimuonium Conversion Experiment (MACE) to this decay mode for an ALP long lived enough to decay outside the detector, thus appearing as missing mass. In order to overcome detector blind spots along the beam axis, we propose a novel triggerless search strategy (based on online reconstruction and histogram filling) employing a Wien Filter to rotate the muon spin. We perform a profile likelihood analysis based on full Geant4 simulations, in which the response parameters of the electromagnetic calorimeter (ECAL) are constrained by simulated calibration uncertainties. We project that, with $10^{14}$ muon decays detected by the ECAL (corresponding to approximately one year of data taking), MACE can reach a 90\\% C.L.\\ sensitivity on $\\mathrm{BR}(μ^+ \\to e^+ a)$ of $6.3\\times10^{-8}$, $2.0\\times10^{-7}$, $3.0\\times10^{-8}$, for a practically massless ALP coupling with, respectively, an isotropic, $V-A$, or $V+A$ current. This translates into lower bounds on the ALP decay constant above $10^{10}$\\,GeV, offering a highly competitive approach for exploring ultralight new physics and dark sectors.",
+  "authors": [
+   "Guihao Lu",
+   "Siyuan Chen",
+   "Shihan Zhao",
+   "Jian Tang",
+   "Lorenzo Calibbi"
+  ],
+  "categories": [
+   "hep-ex",
+   "hep-ph"
+  ],
+  "comment": "12 pages, 7 figures",
+  "first_author": "Guihao Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.01425",
+  "primary_category": "hep-ex",
+  "published": "2026-12-01",
+  "tags": [
+   "mace"
+  ],
+  "title": "Projected Sensitivity to Lepton Flavor Violating Axions at MACE",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.01838": {
+  "abstract": "High-entropy perovskites offer a versatile platform for photocatalyst design due to their compositional flexibility, entropy stabilization, and inherent lattice strain. Black oxides are also considered promising candidates for photocatalysis due to their large light absorbance and abundant active sites. However, the integration of high-entropy photocatalysts and black oxides remains unexplored. Here, we introduce a black high-entropy perovskite, (Sr1/2Ba1/2)(Ti1/3Fe1/3Sn1/3)O3, based on ABO3-type BaTiO3, and synthesize it via two routes: high-pressure torsion (HPT) and the sol-gel. The substitution of trivalent Fe3+ with a d5 electronic configuration in the tetravalent B sites creates intrinsic oxygen vacancies (5.5%) responsible for the black color and large light absorption. Both synthesis routes yield single-phase cubic perovskites with homogeneous elemental distribution, although the HPT-processed sample exhibits enhanced lattice strain, abundant grain boundaries, and a higher oxygen vacancy concentration. The black perovskite demonstrates co-catalyst-free photocatalytic hydrogen (H2) evolution from water (H2O) splitting (~20 times higher than reference BaTiO3) as well as carbon dioxide (CO2) reduction to carbon monoxide (CO) and methane (CH4), attributed to suitable band structure and abundant active sites. While the synthesis route influences the initial reaction kinetics, the overall photocatalytic yields remain similar between the two routes. This study establishes black high-entropy perovskites as promising catalysts for co-catalyst-free solar-to-fuel conversion.",
+  "authors": [
+   "Chenbo Gao",
+   "Jacqueline Hidalgo-Jiménez",
+   "Ho Truong Nam Hai",
+   "Chao Gao",
+   "Hui Huang",
+   "Kaveh Edalati"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Chenbo Gao",
+  "pdf_url": "http://arxiv.org/pdf/2612.01838",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "vacancies"
+  ],
+  "title": "Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies",
+  "topics": [
+   "CO2 Reduction and Formate"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02177": {
+  "abstract": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At strong coupling, electrons self-trap and hop between sites following Marcus electron-transfer theory; at much weaker coupling, a transient form of solvation persists, characterized by slow and correlated charge dynamics. Integrating molecular dynamics and first-principles downfolding into this framework, we predict transient solvation at the water-$\\rm Nb_3Br_8$ interface, and strong solvation in moiré transition-metal dichalcogenides: in a $\\rm WSe_2/WS_2$ heterobilayer at room temperature, water turns bad-metallic transport into hopping of solvated electrons. Our results establish liquids as a dynamic handle on the correlated electronic properties of 2D materials, and bridge correlated electron physics with electrochemistry and nanofluidics.",
+  "authors": [
+   "Hao Lu",
+   "Jacques Mandriota",
+   "Mikołaj J. Gawkowski",
+   "Benjamin X. Shi",
+   "Venkat Kapil",
+   "Erik G. C. P. van Loon",
+   "Malte Rösner",
+   "Nikita Kavokine"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Hao Lu",
+  "pdf_url": "http://arxiv.org/pdf/2612.02177",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-01",
+  "tags": [
+   "ab-initio",
+   "molecular-dynamics"
+  ],
+  "title": "Interfacial water solvates electrons in narrow-band 2D materials",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-01"
+ }
+}
