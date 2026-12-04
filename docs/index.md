@@ -5,9 +5,9 @@ title: "Electrochemistry &amp; Mineral Surfaces arXiv Radar"
 
 # Electrochemistry &amp; Mineral Surfaces arXiv Radar
 
-_Updated 2026-12-02._
+_Updated 2026-12-04._
 
-**3612** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3620** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemistry, aqueous interfaces, ion transport, and prebiotic mineral catalysis.
 
@@ -16,6 +16,48 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02992.html">Bridging UVM and Tessent: An Automated Co-Verification Framework for MBIST Designs</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
+<td>Do Ngoc Tiep et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02992">2612.02992</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Stefano Paolo Villani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03400.html">TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/mace-30d.html">mace</a></div></td>
+<td>Qiang Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03400">2612.03400</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03837.html">MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors</a></div><div class="paper-tags"><a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Pavel Maslov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03837">2612.03837</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.03934.html">Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function</a></div><div class="paper-tags"><a href="tag/corrosion-30d.html">corrosion</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
+<td>Preeti Sharma et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03934">2612.03934</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04121.html">Identifying anchoring groups that are stable on the WO3 surface in aqueous environments</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/implicit-solvation-30d.html">implicit-solvation</a></div></td>
+<td>Matthias Knodt et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04121">2612.04121</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Sebastian Dick et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.01167.html">Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a></div></td>
@@ -39,6 +81,12 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Hao Lu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.02733.html">Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
+<td>Marco Agozzino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02733">2612.02733</a></td>
 </tr>
 <tr class="paper">
 <td>2026-11-27</td>
@@ -147,53 +195,5 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.33743.html">OrbACE: Orbital and Atomic Cluster Expansion</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a></div></td>
 <td>Etinosa Osaro et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33743">2611.33743</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34096.html">FoMNet: Adaptive Kernels Meet Contextual Matching for Cross-Modal Homography Estimation</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a></div></td>
-<td>Zhuoran Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34096">2611.34096</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34156.html">Foundation interatomic potentials capture structural disorder in metallic glasses</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/aimd-30d.html">aimd</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mace-30d.html">mace</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Dario Massa et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34156">2611.34156</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34547.html">SCO-Hyper-Meta-Double-GroupNN: A Double-Group SU(2) Hyper-/Meta-Graph Neural Network for Cooperative Spin-Crossover Potential Energy Surfaces</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/mace-30d.html">mace</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Rong Fu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34547">2611.34547</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34565.html">Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/aimd-30d.html">aimd</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/phase-stability-30d.html">phase-stability</a></div></td>
-<td>Joakim Stenborg et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34565">2611.34565</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.34889.html">The Price of Quantum Advantage in Computational Chemistry</a></div></td>
-<td>Haejung Koh et al.</td>
-<td><a href="http://arxiv.org/abs/2611.34889">2611.34889</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.31865.html">Accelerating Equivariant Interatomic Potentials for Molecular Dynamics through Radial tabulation and Kernel Fusion</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Jaekyun Yoo et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31865">2611.31865</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32059.html">From Weighted Frontier d-States to Geometric Descriptors for Atomically Dispersed Catalysts at the Molecule-Solid Crossover</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a></div></td>
-<td>Yuqi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32059">2611.32059</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2611.32133.html">OMNI-P3x universal neural network potential for large-scale computational photochemistry workflows</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
-<td>Mikołaj Martyka et al.</td>
-<td><a href="http://arxiv.org/abs/2611.32133">2611.32133</a></td>
 </tr>
 </tbody></table>

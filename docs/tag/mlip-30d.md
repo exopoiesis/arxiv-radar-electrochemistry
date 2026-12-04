@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03837.html">MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Pavel Maslov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03837">2612.03837</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Sebastian Dick et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37776.html">Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$_x$V$_2$(PO$_4$)$_3$</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="phase-stability-30d.html">phase-stability</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
 <td>Stefan Schären et al.</td>
@@ -116,17 +128,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.05946.html">Temperature-Dependent Ion Dynamics in Argyrodite Superionic Conductor Li$_{6}$PS$_{5}$Cl with Fine-Tuned MACE Foundation Model</a></div><div class="paper-tags"><a href="mace-30d.html">mace</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Jack Yang et al.</td>
 <td><a href="http://arxiv.org/abs/2611.05946">2611.05946</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.04558.html">Machine-Learning Molecular Dynamics Reveals Grotthuss Transport in Concentrated Electrolytes</a></div><div class="paper-tags"><a href="grotthuss-30d.html">grotthuss</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Øystein Gullbrekken et al.</td>
-<td><a href="http://arxiv.org/abs/2611.04558">2611.04558</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.02617.html">Collective dipole effects amplify field-driven ion transport in amorphous Li$_3$PO$_4$</a></div><div class="paper-tags"><a href="ion-transport-30d.html">ion-transport</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
-<td>Haruka Doyu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.02617">2611.02617</a></td>
 </tr>
 </tbody></table>

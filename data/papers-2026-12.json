@@ -106,5 +106,226 @@
    "Redox and Autocatalytic Electrochemical Networks"
   ],
   "updated": "2026-12-01"
+ },
+ "2612.02733": {
+  "abstract": "Carbon Atomic Wires (CAWs), based on carbon in the sp hybridisation state, are important as tunable building blocks for molecular electronics. Yet, few studies have directly investigated the effects of charge injection on their structure and optical response. This represents a fundamental obstacle as the material properties are expected to be highly influenced by the presence of excess charge carriers during device operation. Here, we employ in operando UV-Visible and Raman spectroelectrochemistry to directly produce and characterize the accessible charge states of phenyl-capped cumulenes in solution. By comparing odd [n]cumulenes of increasing conjugation length, we show the progressive redshift of the optical absorption induced by reduction and oxidation correlates with the stiffening of the Raman-active effective conjugation coordinate mode and thus an increase in bond length alternation along the sp carbon chain. Density functional theory calculations, supported by Fukui-function analysis, confirm that the injected charge is preferentially localized on the sp-carbon chain. These results provide a basis for the rational design of CAW-based devices and establish the charge state as an additional, reversible parameter for tuning the electronic and vibrational properties of CAWs.",
+  "authors": [
+   "Marco Agozzino",
+   "Chiara Picarelli",
+   "Claudio Notarnicola",
+   "Vishvam S. Patel",
+   "Rik R. Tykwinski",
+   "Matteo Tommasini",
+   "Carlo S. Casari"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "M. A. and C. P. contributed equally to this work. Main text: 13 pages, 4 figures, SI: 12 pages, 7 figures",
+  "first_author": "Marco Agozzino",
+  "pdf_url": "http://arxiv.org/pdf/2612.02733",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-01",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-01"
+ },
+ "2612.02992": {
+  "abstract": "Memory Built-In Self-Test (MBIST) is a widely adopted design-for-test solution for embedded memories in modern SoCs, and tools such as Tessent MemoryBIST automate its insertion and initial verification. After insertion, the resulting MBIST-inserted design (MBIST IP) is typically verified using a Tessent MemoryBIST-generated testbench (Tessent-generated testbench) before handoff to subsystem and SoC teams. However, this default flow relies mainly on end-of-test pass/fail results and does not provide clear evidence that all targeted memories, algorithms, and configuration scenarios have been exercised as intended. As a result, issues may remain hidden until later integration stages, where debug effort and rework cost are significantly higher. To address this gap, this paper presents an automated co-verification framework that bridges Tessent-generated testbenches with a reusable UVM environment, enabling shift-left verification at the MBIST IP level immediately after Design-for-Test (DFT) insertion. The framework adopts a dual-top architecture: one top reuses Tessent-generated stimulus, while the other hosts a passive UVM environment for independent cycle-accurate checking and functional coverage collection. In addition, a configuration-driven hierarchy further enables efficient scaling across MBIST IPs of different sizes and structural complexities.",
+  "authors": [
+   "Do Ngoc Tiep",
+   "Cao Ngoc Thanh Do",
+   "Luu Danh Minh",
+   "Baby Manu",
+   "Grinschgl Johannes"
+  ],
+  "categories": [
+   "cs.SE"
+  ],
+  "comment": "10 pages, 7 figures, 1 table, accepted at DVCon Europe 2026",
+  "first_author": "Do Ngoc Tiep",
+  "pdf_url": "http://arxiv.org/pdf/2612.02992",
+  "primary_category": "cs.SE",
+  "published": "2026-12-02",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Bridging UVM and Tessent: An Automated Co-Verification Framework for MBIST Designs",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03238": {
+  "abstract": "Non-adiabatic couplings (NACs) between electronic states govern ultrafast photochemistry, charge and energy transfer, and internal conversion processes. Their accurate description in extended systems, however, remains challenging. We present here an efficient implementation of NAC vectors within the linear-response time-dependent density functional theory and the $G_0W_0$ Bethe-Salpeter equation frameworks implemented in the WEST code, including spin-flip excitations and hybrid functionals. We verify our implementation for several systems, ranging from prototypical molecules to solids, showing excellent scaling for the calculation of NAC vectors in a thousand-atom supercell, thanks to parallelization strategies and GPU acceleration schemes implemented in WEST. We also present results for internal conversion rates in spin defects computed including the contributions of all phonon modes. The efficient calculation of NAC vectors, together with that of excited-state energies and forces, opens the way to \\textit{ab initio} non-adiabatic molecular dynamics for heterogeneous solids in large supercells.",
+  "authors": [
+   "Stefano Paolo Villani",
+   "Yu Jin",
+   "Victor Wen-zhe Yu",
+   "Giulia Galli"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.other"
+  ],
+  "comment": "16 pages, 5 figures",
+  "first_author": "Stefano Paolo Villani",
+  "pdf_url": "http://arxiv.org/pdf/2612.03238",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "molecular-dynamics"
+  ],
+  "title": "Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03400": {
+  "abstract": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. These interactions comprise components spanning orders of magnitude in energy, a scale separation that limits models trained on a single regression target. We introduce the Topologically Decoupled Message Passing Atomic Cluster Expansion (TOD-MACE), a component-resolved equivariant network that separates intramonomer from intermonomer message passing by construction. The model achieves total interaction energy mean absolute errors of 0.050 kcal/mol on the 8,298 dimer DES370K test set and 0.120 kcal/mol on 167,010 Splinter SAPT0 dimers, versus 0.219 kcal/mol for our reimplementation of AP-Net. Transfer to 3,464 protein-derived BFDb dimers (0.474 kcal/mol) and lower errors for every SAPT0 component support topology-decoupled, physics-aware learning as an accurate route to component-resolved interaction energies.",
+  "authors": [
+   "Qiang Zhang",
+   "Weihao Jiang",
+   "Jian Jiang",
+   "Wei Wu",
+   "Peifeng Su"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Qiang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.03400",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "mace"
+  ],
+  "title": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03837": {
+  "abstract": "Universal machine-learning potentials can describe almost any chemistry, but their cost restricts them to modest system sizes and time scales. For large-scale molecular dynamics (MD), compact system-specific potentials such as moment tensor potentials (MTPs) remain the practical choice, but their speed advantage shrinks at high model levels. We present MTP-GPU, a CUDA implementation of MTP evaluation in LAMMPS and potential fitting in MLIP-3, which reaches 0.55 $μ$s/day for a 1000-atom system with a level-12 potential on a single H200 and 0.26 $μ$s/day on a lower-cost RTX 4500 Ada. The speedup comes from avoiding storage of the moment Jacobian, evaluating independent contractions in parallel at each dependency level and choosing shared- or global-memory storage at run time, so that large models are not limited by shared memory. Loss gradients and least-squares assembly for fitting also run on the GPU, and an optional single-precision mode is available for MD. We benchmarked MD against MTP-Kokkos for metals, silicon, silica and a Ta--V--Cr--W alloy. MTP-GPU is 2--3 times faster for level-16 metal potentials on A100 and H200 GPUs and leads in all tested comparisons at levels 16 and above, whereas MTP-Kokkos is faster for the level-8 alloy model. Single precision gives a further 1.5-fold speedup on data-centre GPUs and a 7-fold speedup on an RTX 4500 Ada, and for a level-24 model GPU least-squares assembly almost halves the total fitting time. The same algorithm also yields a faster CPU evaluator: on AMD EPYC Zen 4 processors it runs level-16 metal potentials 3.4--6.2 times faster than MLIP-2 and 2.1--3.6 times faster than the CPU version of MTP-Kokkos. Finally, for the multicomponent alloy we relate accuracy to MD cost from level 4 to 28, giving a practical basis for choosing the model level.",
+  "authors": [
+   "Pavel Maslov",
+   "Mikhail Logunov",
+   "Alexander Shapeev",
+   "Nikita Orekhov"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 6 figures. Supplementary material: 35 pages, 5 figures, 24 tables. Ancillary files include the vacancy-aggregation video, benchmark data, and a worked example",
+  "first_author": "Pavel Maslov",
+  "pdf_url": "http://arxiv.org/pdf/2612.03837",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.03934": {
+  "abstract": "Copper iodide (CuI) is a promising p-type transparent semiconductor for optoelectronic applications, yet the atomic and electronic structure of its polar (111) surface, the dominant orientation in epitaxial thin films, remains poorly understood. Using density functional theory, we investigate Cu-terminated and I-terminated CuI (111) surfaces with vacancy and trimer reconstruction models. Our structural analysis reveals that Cu-terminated surfaces with Cu vacancies and I-terminated surfaces with I vacancies exhibit nearly identical surface energies in the Cu-rich limit, reflecting equivalent polarity compensation, whereas the I-trimer reconstruction becomes the most stable termination under I-rich conditions. The Cu-vacancy reconstruction is semiconducting and free of states in the gap, making it suitable for hole transport applications, while the I-vacancy reconstruction on the I-terminated surface introduces dispersive Cu s-derived bands in the gap, close to the valence band edge. In contrast, I-trimer reconstructions introduce localized mid-gap surface states that can act as recombination centers. The calculated work functions range from 4.34 eV for the Cu vacancy surface to 4.70 eV for the I-trimer surface, reflecting the distinct surface dipoles established by each reconstruction. These reconstruction-specific properties, which can be selected through the growth conditions, determine the susceptibility to oxygen-induced passivation or degradation, and the results offer atomic-level guidance for interface engineering and encapsulation in CuI-based transparent electronics and photovoltaic devices.",
+  "authors": [
+   "Preeti Sharma",
+   "Tomas Rauch",
+   "Silvana Botti"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "15 pages, 9 figures, 3 tables",
+  "first_author": "Preeti Sharma",
+  "pdf_url": "http://arxiv.org/pdf/2612.03934",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "corrosion",
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04121": {
+  "abstract": "Anchoring molecular complexes to a WO3 surface is a promising strategy for developing improved photoelectrochemical or photocatalytic water splitting systems. However, it is decisive that the an- choring is stable in aqueous environments. Using density functional theory we determine the binding strength of the possible anchoring groups benzoic acid, benzenesulfonic acid, benzohydroxamic acid, phenylphosphonic acid, and phenylsilanetriol on an explicitly hydrated WO3 surface with and without implicit solvation. The calculations show phenylphosphonic acid and phenylsilanetriol to be promising candidates for providing stable anchoring on the hydrated WO3 surface.",
+  "authors": [
+   "Matthias Knodt",
+   "Stephan Kümmel"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8 pages, 6 figures",
+  "first_author": "Matthias Knodt",
+  "pdf_url": "http://arxiv.org/pdf/2612.04121",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "density-functional-theory",
+   "implicit-solvation"
+  ],
+  "title": "Identifying anchoring groups that are stable on the WO3 surface in aqueous environments",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04288": {
+  "abstract": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractable for simulating such processes. Here, we introduce PENNe (Physics-Enhanced Neural Network), a machine-learned interatomic potential (MLIP) that accurately approximates energies and forces using orders of magnitude less computation than QM calculations, allowing it to scale to approximately 100,000 atoms on a single GPU. PENNe, which was trained exclusively on QM and QM-derived data, combines a short-range neural network architecture with explicit physically motivated functions that capture long-range interactions. Its ability to reproduce highly accurate interaction energies generalizes to systems larger than those in its coupled-cluster training data; for these larger systems, its errors relative to local coupled-cluster calculations are several times smaller than those of other MLIPs we tested. Notably, PENNe's accuracy on our interaction energy benchmarks exceeds that of density functional theory (specifically, $ω$B97M-V), the reference method most MLIPs have been trained against. In addition, PENNe closely aligns with experimentally determined densities of liquids and hydration free energies of neutral and charged molecules, despite not having been trained on experimental data. PENNe also demonstrated its ability to model biomolecular systems by folding the miniprotein CLN025 to its experimentally determined structure in an unbiased molecular dynamics simulation.",
+  "authors": [
+   "Sebastian Dick",
+   "Peter Skopp",
+   "Alexander G. Donchev",
+   "Michael Bergdorf",
+   "Abhijit Raman",
+   "Simon Axelrod",
+   "Milena Mathew",
+   "Mihail Bogojeski",
+   "Mark A. Moraes",
+   "David E. Shaw"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Sebastian Dick",
+  "pdf_url": "http://arxiv.org/pdf/2612.04288",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-02",
+  "tags": [
+   "density-functional-theory",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+  "topics": [
+   "Aqueous Chemistry and Solvation"
+  ],
+  "updated": "2026-12-02"
  }
 }

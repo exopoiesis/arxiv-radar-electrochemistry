@@ -16,6 +16,24 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
+<td>Stefano Paolo Villani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03837.html">MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Pavel Maslov et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03837">2612.03837</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Sebastian Dick et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-01</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Hao Lu et al.</td>
@@ -3374,23 +3392,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09702.html">Molecular Dynamics Simulations of $γ$-Belite(010)-Water Interfaces with High-Dimensional Neural Network Potentials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="surface-defects-360d.html">surface-defects</a></div></td>
 <td>Bernadeta Prus et al.</td>
 <td><a href="http://arxiv.org/abs/2512.09702">2512.09702</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.00549.html">Charge Regulation Effect on Nanoparticles Interaction Mediated by Polyelectrolyte</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="electrolyte-structure-360d.html">electrolyte-structure</a></div></td>
-<td>Vijay Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2507.00549">2507.00549</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07642.html">Computational Studies on O2-P2 Phase-Transition Dynamics in Layered-Oxide Sodium-Ion Cathode Materials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Konstantin Köster et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07642">2512.07642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07693.html">Conservative adaptive-precision interatomic potentials</a></div></td>
-<td>David Immel et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07693">2512.07693</a></td>
 </tr>
 </tbody></table>

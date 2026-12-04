@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">849 papers</span>
+  <span class="paper-count">851 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02992.html">Bridging UVM and Tessent: An Automated Co-Verification Framework for MBIST Designs</a></div></td>
+<td>Do Ngoc Tiep et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02992">2612.02992</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Stefano Paolo Villani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03934.html">Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function</a></div><div class="paper-tags"><a href="corrosion-360d.html">corrosion</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
+<td>Preeti Sharma et al.</td>
+<td><a href="http://arxiv.org/abs/2612.03934">2612.03934</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04121.html">Identifying anchoring groups that are stable on the WO3 surface in aqueous environments</a></div><div class="paper-tags"><a href="implicit-solvation-360d.html">implicit-solvation</a></div></td>
+<td>Matthias Knodt et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04121">2612.04121</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-02</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Sebastian Dick et al.</td>
+<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-01</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02733.html">Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics</a></div></td>
+<td>Marco Agozzino et al.</td>
+<td><a href="http://arxiv.org/abs/2612.02733">2612.02733</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.36938.html">Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair</a></div></td>
@@ -5084,29 +5120,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.05323.html">Thermodynamics of proton insertion across the perovskite-brownmillerite transition in La0.5Sr0.5CoO3-δ</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Armand J. Lannerd et al.</td>
 <td><a href="http://arxiv.org/abs/2510.05323">2510.05323</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05568.html">Revealing interstitial energetics in Ti-23Nb-0.7Ta-2Zr gum metal base alloy via universal machine learning interatomic potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="mace-360d.html">mace</a></div></td>
-<td>Miroslav Lebeda et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05568">2512.05568</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07358.html">Edge-Aware Graph Attention Model for Structural Optimization of High Entropy Carbides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Neethu Mohan Mangalassery et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07358">2512.07358</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.07642.html">Computational Studies on O2-P2 Phase-Transition Dynamics in Layered-Oxide Sodium-Ion Cathode Materials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Konstantin Köster et al.</td>
-<td><a href="http://arxiv.org/abs/2512.07642">2512.07642</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.06986.html">Remote epitaxial frustration</a></div></td>
-<td>Taehwan Jung et al.</td>
-<td><a href="http://arxiv.org/abs/2512.06986">2512.06986</a></td>
 </tr>
 </tbody></table>
