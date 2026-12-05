@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37549.html">Detecting autocatalytic cores: a simple proof of NP-completeness</a></div><div class="paper-tags"><a href="autocatalysis-7d.html">autocatalysis</a></div></td>
-<td>Léo-Paul Bendeks et al.</td>
-<td><a href="http://arxiv.org/abs/2611.37549">2611.37549</a></td>
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05372.html">Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a></div></td>
+<td>Xinyi Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05372">2612.05372</a></td>
 </tr>
 </tbody></table>

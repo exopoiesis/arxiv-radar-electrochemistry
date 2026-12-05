@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05372.html">Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a></div></td>
+<td>Xinyi Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05372">2612.05372</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37549.html">Detecting autocatalytic cores: a simple proof of NP-completeness</a></div><div class="paper-tags"><a href="autocatalysis-30d.html">autocatalysis</a></div></td>
 <td>Léo-Paul Bendeks et al.</td>
@@ -38,11 +44,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.10725.html">Symmetry-Induced Conservation Laws, Three-Channel Attribution, and Solid-Phase Recycling in Prebiotic Enantiomeric Excess Amplification</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="autocatalysis-30d.html">autocatalysis</a> · <a href="origin-of-life-30d.html">origin-of-life</a></div></td>
 <td>Zeyu Jia et al.</td>
 <td><a href="http://arxiv.org/abs/2611.10725">2611.10725</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.06033.html">Can a self-sustaining chemical network emerge due to just a few catalysts?</a></div><div class="paper-tags"><a href="autocatalysis-30d.html">autocatalysis</a> · <a href="origin-of-life-30d.html">origin-of-life</a> · <a href="phase-transitions-30d.html">phase-transitions</a></div></td>
-<td>Jinsu Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2611.06033">2611.06033</a></td>
 </tr>
 </tbody></table>

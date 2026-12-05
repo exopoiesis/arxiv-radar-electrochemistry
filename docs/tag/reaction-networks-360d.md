@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>reaction-networks — 360d</h1>
-  <span class="paper-count">42 papers</span>
+  <span class="paper-count">43 papers</span>
   <nav class="window-nav"><a href="reaction-networks-7d.html">7d</a> <a href="reaction-networks-30d.html">30d</a> <a href="reaction-networks-90d.html">90d</a> <strong>360d</strong> <a href="reaction-networks-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05372.html">Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
+<td>Xinyi Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.05372">2612.05372</a></td>
+</tr>
 <tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37549.html">Detecting autocatalytic cores: a simple proof of NP-completeness</a></div><div class="paper-tags"><a href="autocatalysis-360d.html">autocatalysis</a></div></td>

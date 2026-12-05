@@ -327,5 +327,319 @@
    "Aqueous Chemistry and Solvation"
   ],
   "updated": "2026-12-02"
+ },
+ "2612.04710": {
+  "abstract": "Supported catalytically active liquid metal solutions (SCALMS) based on Ga-Pt achieve highly efficient single-site Pt catalysis in alkane dehydrogenation reactions, yet the relationship between the structure of Ga-Pt nanoparticles and their composition and size remains unresolved. Using molecular dynamics and a machine-learned force field trained on first-principles data, we map the phase and state of Ga-Pt nanoparticles of three sizes between 1.6-2.7 nm (129, 303, and 597 atoms, respectively) across the full composition range up to the 773 K operating temperature. All compositions and sizes analyzed adopt the same radial compositional distribution, a Pt-enriched core beneath a Ga-rich surface. We rationalize this profile through the interplay of surface energy, mixing enthalpy, configurational entropy, and the finite atomic reservoir of the particle. This segregation reshapes phase behavior: in Ga40Pt60, core enrichment stabilizes a GaPt2 domain at 2.7 nm rather than the bulk-predicted Ga3Pt5, with the core shifting back toward Ga3Pt5 at 3.8 nm (1936 atoms). In Ga-rich particles, the Ga-enriched outer shells become diffusive well before the Pt-rich core, and at temperatures far below the bulk liquidus. At the surface, Pt remains predominantly isolated within a liquid-like shell up to 30 at.% Pt. These results show that nanoscale Ga-Pt particles depart systematically from bulk phase behavior, and suggest that SCALMS-like single-site catalytic surfaces could be sustained at Pt contents well above those of conventional SCALMS, identifying particle size as a design variable for liquid-metal catalysts.",
+  "authors": [
+   "Lorenzo Russotto",
+   "Cameron J. Owen",
+   "Laura Zichi",
+   "Kevin Rossi",
+   "Anders Johansson",
+   "Boris Kozinsky"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "22 pages, 9 figures, 4 tables, including supplementary information",
+  "first_author": "Lorenzo Russotto",
+  "pdf_url": "http://arxiv.org/pdf/2612.04710",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-02",
+  "tags": [
+   "ab-initio",
+   "molecular-dynamics"
+  ],
+  "title": "Size and composition dependent structure of alloy nano-catalysts",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-02"
+ },
+ "2612.04770": {
+  "abstract": "We introduce SpeedForce, a highly efficient neural network interatomic potential (NNIP) for molecular dynamics that is up to $72.7\\times$ faster at calculating energies and atomic forces than leading NNIPs, with comparable or better accuracy. Molecular dynamics is widely used in chemistry, materials science, and biophysics. Its repeated evaluation of energies and forces makes per-evaluation cost critical. In NNIPs, this cost is dominated by message passing, which often generates large intermediate per-edge tensors. Writing and rereading these tensors in global memory for aggregation can create a major memory bottleneck. SpeedForce addresses this bottleneck by reducing global memory traffic during message passing and differentiation. Its message-passing block performs dense feature projections once per atom, requiring only simple pairwise operations per message. Messages can then be accumulated directly in on-chip registers, avoiding intermediate message storage in global memory. On a single NVIDIA H100 GPU, SpeedForce achieves up to two orders of magnitude speedup and is able to handle a 412,776-atom system, $8.8\\times$ the largest system supported by any baseline. With only 0.94M parameters, it matches or outperforms the best baselines in energy and force prediction across the evaluated Defective Bilayer Graphene, Formate Decomposition, and Zeolite datasets. Together, these improvements enable molecular dynamics simulations at previously impractical system sizes and timescales.",
+  "authors": [
+   "Matthew Raffel",
+   "Alex Mote",
+   "Aaron Goyal",
+   "Lizhong Chen"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Matthew Raffel",
+  "pdf_url": "http://arxiv.org/pdf/2612.04770",
+  "primary_category": "cs.LG",
+  "published": "2026-12-03",
+  "tags": [
+   "formate",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.04931": {
+  "abstract": "Models of solid-state ion conduction commonly treat macroscopic transport as arising from mobile ions making independent, memoryless hops through a fixed energy landscape set by the host framework. Interactions between the mobile ions themselves have been more challenging to pin down. Here we test this picture for the archetypal argyrodite Li6PS5Cl using machine-learning molecular dynamics simulations. In aggregate, the activation energy for transport and its non-Arrhenius behaviour come less from how often ions hop than from how frequently the correlated hops cancel out. Most ion hops rapidly reverse. The non-returning hops reflect a collective relaxation of the mobile ions: their residence times follow a stretched exponential, as for relaxation in supercooled fluids, with a mean approximating the onset of the Jonscher conductivity dispersion. Longer-range ion \"translation paths\" show that string-like and loop-like motions around S cages are detrimental rather than beneficial to conductivity, whereas Cl cages facilitate transport most effectively despite hosting fewer total hops. Wherever correlations between hops are significant, as is likely when mobile ions are concentrated, activation energies for transport cannot be predicted from memoryless hopping through a host-dominated energy landscape. Our hop-level picture of collective relaxation informs material design and the interpretation of experimental probes.",
+  "authors": [
+   "Andrey D. Poletayev",
+   "M. Saiful Islam",
+   "Benjamin J. Morgan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Andrey D. Poletayev",
+  "pdf_url": "http://arxiv.org/pdf/2612.04931",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ion-transport",
+   "molecular-dynamics"
+  ],
+  "title": "Superionic lithium-ion transport in the argyrodite Li6PS5Cl resembles a supercooled fluid",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05313": {
+  "abstract": "We present a spin-orbit state-interaction approach within spin-adapted open-shell time-dependent density functional theory. Building on our earlier treatment of spin-conserving and spin-flip-up excitations, we extend the framework to include spin-flip-down states obtained from XSF-TDA. Within the Tamm-Dancoff approximation, these low-spin states are combined with X-TDA states from a common high-spin reference, enabling spin-orbit mixing across all three spin sectors. The approach is assessed through excitation energies and fine-structure splittings of heavy-element systems, molecular spin-orbit coupling constants, and an exploratory application to nitrogen-vacancy clusters. The benchmarks demonstrate its applicability to both spin-orbit-coupled spectra and interstate couplings, with improved coupling constants for selected diradicals and carbonyl compounds relative to conventional TDA. The combined X-TDA/XSF-TDA framework thus offers opportunities for studying molecular photophysics and spin defects in quantum information science.",
+  "authors": [
+   "Bohan Zhang",
+   "Hewang Zhao",
+   "Longfei Chang",
+   "Wei-Hai Fang",
+   "Zhendong Li"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "34 pages, 6 figures, and 12 tables (7 in the main text and 5 in the supplementary material)",
+  "first_author": "Bohan Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.05313",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05372": {
+  "abstract": "Predicting kinetics and selectivity across competing reaction pathways demands accurate relative transition-state energies, as small barrier errors can invert pathway ordering and shift rate constants by orders of magnitude. Coupled-cluster theory delivers the required accuracy, yet its steep computational cost prohibits routine evaluation across reaction networks and large organic molecules. Here we present PARC (Pathway Ranking at Coupled-Cluster Accuracy), an interatomic potential fine-tuned from the pretrained UMA model solely on CCSD(T)-F12a total energies of 9,534 small gas-phase reactions from the revisited RDB7 dataset. PARC predicts thermodynamically consistent forward barriers, backward barriers, and reaction energies, achieving mean absolute errors (MAEs) below 1 and 0.3 kcal/mol for barriers and reaction energies, respectively. For reactants excluded from training, PARC correctly ranks 97% of competing pathway pairs separated by 2-5 kcal/mol. Moreover, the signed barrier difference between pretrained UMA and PARC provides a reference-free diagnostic that identifies transition states with difficult electronic structure from geometries alone. Despite training exclusively on reactions with at most seven heavy atoms, PARC transfers to 224 external barriers with transition states of up to 63 atoms, outperforming ωB97M-V/def2-TZVPD while running up to 5,900 times faster. Paired with published thermal and solvent corrections, PARC reproduces experimental solution-phase activation free energies with an MAE of 1.92 kcal/mol (vs 2.97-4.47 kcal/mol for four density functionals) and predicts an 81% Diels-Alder endo fraction (vs 51% for B3LYP), closely matching experiment (79%). PARC thus breaks the density-functional accuracy ceiling of foundation interatomic potentials, making coupled-cluster-level reaction kinetics and selectivity practical across realistic molecular scales.",
+  "authors": [
+   "Xinyi Wu",
+   "Xiao Liu",
+   "Martin Head-Gordon",
+   "Lixue Cheng",
+   "Zhilong Song"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Xinyi Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.05372",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "mlip",
+   "reaction-networks"
+  ],
+  "title": "Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05451": {
+  "abstract": "The design of commercial Li-ion cathodes and high-performance compounds has long been guided by the principle that materials should retain their initial crystal structure, with irreversible structural change viewed as a degradation mechanism to be suppressed. Recent work has begun to challenge this view by identifying materials where structural evolution during cycling is beneficial by in-situ creating complex high-performing microstructures not accessible by direct synthesis. We demonstrate this idea in Li-rich and Mn-rich layered oxides by introducing mobile Mn$^{3+}$ and Cr$^{3+}$ ions that can form suitable microstructures by a fitting electrochemical protocol. Atomic-resolution electron ptychography reveals that the pristine layered material transforms into a nanostructure consisting of a partially disordered layered matrix with local gradation to domains of LiMn2O4-type spinel ordering, which we term SLX (spinel in layered matrix). The remarkable stability of this microstructure, combined with the reversible three-electron redox provided by Cr, eliminates voltage fade and yields an initial energy density of 843 Wh/kg, retaining >750 Wh/kg after 100 cycles, in a cathode based solely on inexpensive and earth-abundant Mn and Cr. We believe that leveraging structural transformations, rather than suppressing them for mobile ions, offers a general strategy for unlocking high-performance nanostructures in Mn-rich cathodes and beyond.",
+  "authors": [
+   "Maciej Moździerz",
+   "Tara P. Mishra",
+   "Tucker Holstun",
+   "Gi-Hyeok Lee",
+   "Shilong Wang",
+   "Zhuohan Li",
+   "Eunryeol Lee",
+   "Livia P. Matte",
+   "Stephanie M. Ribet",
+   "Colin Ophus",
+   "Lu Ma",
+   "Otavio J. Marques",
+   "Johanna Nelson Weker",
+   "Wanli Yang",
+   "Gerbrand Ceder"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "42 pages, 5 figures",
+  "first_author": "Maciej Moździerz",
+  "pdf_url": "http://arxiv.org/pdf/2612.05451",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [],
+  "title": "Microstructure-Engineered High-Energy Cathode Materials from Earth-Abundant Metals",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05566": {
+  "abstract": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improving accuracy in a specific domain with less data and compute when compared with training from scratch. In this work, we fine-tune the foundational models UMA-S and UMA-M on a Density Functional Theory (DFT) dataset for CO$_2$ in Mg-MOF-74 and evaluate their energies, forces and adsorption predictions. Fine-tuning substantially reduces interaction-energy and adsorbate-force errors for both models, improves agreement with experimental uptake, and brings the predicted heat of adsorption closer to experiment. Both models capture Mg-MOF-74's signature open metal sites which are the driver behind its exemplary low-pressure uptake. To assess the amount of reference data needed to achieve these improvements, we fine-tune UMA-S on nested subsets of different sizes spanning a range of CO$_2$ loadings. These subsets recover much of the improvement in adsorption predictions using fewer trajectories than the full dataset. The proposed methodology once again demonstrates the efficacy of targeted fine tuning and can be extended to more such host-guest pairs.",
+  "authors": [
+   "Nancy Semwal",
+   "Utkarsh Bhardwaj",
+   "Manoj Warrier"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Nancy Semwal",
+  "pdf_url": "http://arxiv.org/pdf/2612.05566",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "adsorption",
+   "density-functional-theory"
+  ],
+  "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05818": {
+  "abstract": "We use first-principles density functional theory calculations to study the effect of defects on structure and magnetic moments and magnetic anisotropy energy (MAE) in L1$_0$ FePt in the dilute limit. We find that interstitial B, C, N, and O defects have large effects on the MAE that stem from rather long-range spin density perturbations about the defect. Spin-orbit coupling also introduces a slight canting in Fe moments in the second shell about the interstitial defect. Our results affirm that small densities of interstitial defects in technological applications of L1$_0$ FePt, such as granular recording medium in magnetic recording, can have large effects on the magnetocrystalline anisotropy energy that is crucial to thermal stability of the recorded information.",
+  "authors": [
+   "Olle Heinonen",
+   "Intuon Chatratin",
+   "Sabrine Hachmioune",
+   "Timothy J. Klemmer",
+   "Aneesh Venugopal",
+   "Volker Blum",
+   "Xingtao He"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Olle Heinonen",
+  "pdf_url": "http://arxiv.org/pdf/2612.05818",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.05888": {
+  "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the importance of accounting for anharmonicity when predicting their relative thermodynamic stability.",
+  "authors": [
+   "Harveen Kaur",
+   "Edgar Olehnovics",
+   "Venkat Kapil",
+   "Matteo Salvalaglio"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "21 pages, 6 figures (including Appendix), 46 Supplementary figures",
+  "first_author": "Harveen Kaur",
+  "pdf_url": "http://arxiv.org/pdf/2612.05888",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "mace",
+   "molecular-dynamics",
+   "phase-stability"
+  ],
+  "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06012": {
+  "abstract": "True random numbers underpin digital privacy, but they must be drawn from an unpredictable physical process whose random aspects can be privately observed. We show that DNA sequencing protocols already produce vast quantities of observable randomness as a free by-product of routine experiments. The uncertainty lies not within the molecules themselves, but in where and when each of N well-mixed molecules is observed: its spatial position on a flow cell, the well it occupies, or the moment it threads a nanopore. Reading this observation order as a random permutation of a run's N sequences relative to their lexicographic order, worth up to log(N!) bits, we construct generators for major platforms and library types. Their outputs pass the standard randomness tests on every sequencing technology we tested, and for short-read sequencing the yield can exceed the information content of the genome reconstructed from the same run. Because statistical tests cannot establish unpredictability, we develop a physical model of the source in the context of whole-genome sequencing and identify molecular mass and instrument-induced duplication as key mechanisms of bias and dependence. Using a simple pairwise construction that generates about 0.5 bits per read, we statistically bound the source min-entropy against an adversary who knows DNA sequences, enabling safe simultaneous use of sequencing for both reading of DNA molecules and private randomness extraction.",
+  "authors": [
+   "Puru Sharma",
+   "Gary Yipeng Goh",
+   "Bin Gao",
+   "Milica Djuric-Jovicic",
+   "Djordje Jevdjic"
+  ],
+  "categories": [
+   "cs.IT",
+   "cs.CR",
+   "q-bio.BM",
+   "q-bio.GN"
+  ],
+  "comment": null,
+  "first_author": "Puru Sharma",
+  "pdf_url": "http://arxiv.org/pdf/2612.06012",
+  "primary_category": "cs.IT",
+  "published": "2026-12-03",
+  "tags": [
+   "flow-cells"
+  ],
+  "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06242": {
+  "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $Γ$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $Γ$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
+  "authors": [
+   "Shanshan Wang",
+   "Junjie Zhou",
+   "Menglin Huang",
+   "Shiyou Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Shanshan Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.06242",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics",
+   "vacancies"
+  ],
+  "title": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
  }
 }

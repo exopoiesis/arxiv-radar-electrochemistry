@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electrocatalysis — 360d</h1>
-  <span class="paper-count">33 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="electrocatalysis-7d.html">7d</a> <a href="electrocatalysis-30d.html">30d</a> <a href="electrocatalysis-90d.html">90d</a> <strong>360d</strong> <a href="electrocatalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -206,11 +206,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.15124.html">Silver electrodes are highly selective for CO in CO$_2$ electroreduction due to interplay between voltage dependent kinetics and thermodynamics</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="formate-360d.html">formate</a></div></td>
 <td>Michele Re Fiorentin et al.</td>
 <td><a href="http://arxiv.org/abs/2408.15124">2408.15124</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.08781.html">Molybdenum Disulfide Bilayers Hybridized with Reduced Graphene Oxide Nanosheets for Enhanced Hydrogen Evolution Reaction</a></div><div class="paper-tags"><a href="hydrogen-evolution-360d.html">hydrogen-evolution</a></div></td>
-<td>Bruno Ferreira Brischi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.08781">2512.08781</a></td>
 </tr>
 </tbody></table>
