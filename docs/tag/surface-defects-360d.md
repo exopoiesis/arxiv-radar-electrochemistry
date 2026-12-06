@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>surface-defects — 360d</h1>
-  <span class="paper-count">10 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><a href="surface-defects-7d.html">7d</a> <a href="surface-defects-30d.html">30d</a> <a href="surface-defects-90d.html">90d</a> <strong>360d</strong> <a href="surface-defects-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,11 +68,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.13434.html">Insights into $CO_{2}$ activation on defective ZnS surfaces</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
 <td>P. R. A de Oliveira et al.</td>
 <td><a href="http://arxiv.org/abs/2601.13434">2601.13434</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09702.html">Molecular Dynamics Simulations of $γ$-Belite(010)-Water Interfaces with High-Dimensional Neural Network Potentials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Bernadeta Prus et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09702">2512.09702</a></td>
 </tr>
 </tbody></table>

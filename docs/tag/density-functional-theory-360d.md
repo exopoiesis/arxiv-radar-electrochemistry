@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">853 papers</span>
+  <span class="paper-count">852 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5126,11 +5126,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10786.html">Performance and reliability potential of Bi$_2$O$_2$Se/Bi$_2$SeO$_5$ transistors</a></div></td>
 <td>Mohammad Rasool Davoudi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.10786">2512.10786</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.09702.html">Molecular Dynamics Simulations of $γ$-Belite(010)-Water Interfaces with High-Dimensional Neural Network Potentials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="surface-defects-360d.html">surface-defects</a></div></td>
-<td>Bernadeta Prus et al.</td>
-<td><a href="http://arxiv.org/abs/2512.09702">2512.09702</a></td>
 </tr>
 </tbody></table>
