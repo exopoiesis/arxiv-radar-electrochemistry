@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>density-functional-theory — 30d</h1>
-  <span class="paper-count">77 papers</span>
+  <span class="paper-count">80 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <strong>30d</strong> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07165.html">SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
+<td>Yang Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07165">2612.07165</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07295.html">Mechanical Properties and Lattice Thermal Conductivity of $\mathrm{UO_2}$ from First Principles: An Optimized Exchange-Correlation Functional Approach Without Hubbard Correction</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
+<td>Mahmoud Payami et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07295">2612.07295</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07433.html">Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Sumea Klokic et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07433">2612.07433</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07705.html">Magnetic and electrical transport properties of single-crystalline half-Heusler antimonide HoNiSb</a></div><div class="paper-tags"><a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Abhinav Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07705">2612.07705</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07846.html">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></div><div class="paper-tags"><a href="mace-30d.html">mace</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Hossein Vahid et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07846">2612.07846</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-04</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07979.html">Transfer learning of superhard to flexible wide band gap inorganic materials</a></div><div class="paper-tags"><a href="phase-stability-30d.html">phase-stability</a></div></td>
+<td>Roopshree Banchode et al.</td>
+<td><a href="http://arxiv.org/abs/2612.07979">2612.07979</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05313.html">Spin-orbit state interaction within spin-adapted time-dependent density functional theory including spin-conserving and spin-flip excitations</a></div><div class="paper-tags"><a href="vacancies-30d.html">vacancies</a></div></td>
@@ -32,6 +68,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.05818.html">Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
 <td>Olle Heinonen et al.</td>
 <td><a href="http://arxiv.org/abs/2612.05818">2612.05818</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06648.html">Conducting electrodes in neural classical density functional theory</a></div><div class="paper-tags"><a href="electrochemical-interfaces-30d.html">electrochemical-interfaces</a></div></td>
+<td>Dominic P. W. Thomas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.06648">2612.06648</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -452,29 +494,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11019.html">Toward universal excited-state machine-learned potentials: a local excitation Hamiltonian for size consistency and transferability</a></div><div class="paper-tags"><a href="mace-30d.html">mace</a></div></td>
 <td>Pascal Friederich</td>
 <td><a href="http://arxiv.org/abs/2611.11019">2611.11019</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08851.html">Conformationally frustrated epitaxy at heteromolecular interface</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a></div></td>
-<td>Jakub Planer et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08851">2611.08851</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.08986.html">Native point defects in rock-salt and wurtzite MnSe: formation energies across the growth window and spin splitting in the A-type order</a></div><div class="paper-tags"><a href="phase-stability-30d.html">phase-stability</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
-<td>Tomás Rojas Solorzano et al.</td>
-<td><a href="http://arxiv.org/abs/2611.08986">2611.08986</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09153.html">From local learning to global electronic properties in large-scale systems</a></div></td>
-<td>Yu Cheng et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09153">2611.09153</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.09494.html">Interplay of Ni Order and Local Moments in Intercalated NixNbS2</a></div></td>
-<td>Gaurav Pransu et al.</td>
-<td><a href="http://arxiv.org/abs/2611.09494">2611.09494</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>proton-transport — 360d</h1>
-  <span class="paper-count">25 papers</span>
+  <span class="paper-count">24 papers</span>
   <nav class="window-nav"><a href="proton-transport-7d.html">7d</a> <a href="proton-transport-30d.html">30d</a> <a href="proton-transport-90d.html">90d</a> <strong>360d</strong> <a href="proton-transport-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -158,11 +158,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.07857.html">Characteristic Sweeps and Source Iteration for Charged-Particle Transport with Continuous Slowing-Down and Angular Scattering</a></div></td>
 <td>Ben S. Ashby et al.</td>
 <td><a href="http://arxiv.org/abs/2602.07857">2602.07857</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.10588.html">Why a chloroplast needs its own genome tethered to the thylakoid membrane -- Co-location for Redox Regulation</a></div></td>
-<td>John F. Allen</td>
-<td><a href="http://arxiv.org/abs/2512.10588">2512.10588</a></td>
 </tr>
 </tbody></table>

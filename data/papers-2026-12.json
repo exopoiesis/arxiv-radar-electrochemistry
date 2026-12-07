@@ -641,5 +641,308 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-03"
+ },
+ "2612.06648": {
+  "abstract": "Classical density functional theory (cDFT) studies of electrochemical interfaces typically treat electrodes only implicitly, yet the microscopic nature of the electrode is known to affect interfacial structure and capacitance. Here, we model conducting electrodes explicitly within cDFT, representing them by the one-component plasma (OCP). Using local molecular field theory (LMFT) to handle long-ranged electrostatics, we train a neural functional for the inhomogeneous OCP in the strong-coupling regime. Applied to a parallel-plate capacitor, the approach recovers ideal-conductor behavior: the field across the gap and the differential capacitance agree with classical electrostatics, and the reversible work of charging, obtained directly from the grand potential, is consistent with the electrode charge. For electrodes with different bulk charge carrier densities, a Galvani potential difference arises spontaneously from both interfacial dipoles and charge transfer, and we determine the potential of zero charge. LMFT also provides a well-defined separation of the electrochemical potential into \"chemical\" and \"electrostatic\" contributions, and we show that constraints on the functional permit modeling of both closed- and open-circuit conditions. The framework we present lays a platform for studying how electrode properties affect electric double layers and blue-energy cycles.",
+  "authors": [
+   "Dominic P. W. Thomas",
+   "Anna T. Bui",
+   "Connie J. Fairchild",
+   "Stephen J. Cox"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.stat-mech",
+   "physics.comp-ph"
+  ],
+  "comment": "Main: 13 pages, 5 figures. SI: 7 pages, 7 figures",
+  "first_author": "Dominic P. W. Thomas",
+  "pdf_url": "http://arxiv.org/pdf/2612.06648",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "density-functional-theory",
+   "electrochemical-interfaces"
+  ],
+  "title": "Conducting electrodes in neural classical density functional theory",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.06661": {
+  "abstract": "Bayesian optimisation (BO) can find better molecules and materials from fewer costly experiments, but it ignores what decades of chemical literature already know about which molecular features drive a target property. We propose Literature-Grounded Bayesian Optimisation (Literature-BO), which channels that published knowledge into the optimisation loop: a retrieval-augmented LLM mines a corpus for verified claims about which interpretable descriptors drive the target, and those claims reshape the GP kernel and, through a partition of the candidates whose influence the labelled data alone switch on, steer the acquisition rule along the descriptors the literature flags. Across three scarce, expensive-to-label domains (PFAS acute toxicity, polymer membrane CO2 permeability, and FreeSolv hydration free energy) and three local LLMs (Mistral-7B-Instruct, Llama-3.1-8B, Qwen2.5-3B), Literature-BO reaches the highest top-found property value on most of the benchmarks, clearly on the two where the fingerprint surrogate is signal-starved, and level with plain BO on the third, where every GP-based method already sits at the pool optimum. This holds under a strict scarcity constraint that prior LLM-in-BO methods break: obtaining one measured label can take days or weeks, yet existing approaches lean on many oracle queries or long in-context histories, exactly the resource that is unavailable when labels are scarce. Literature-BO's LLM never spends an oracle query; it acts only inside the surrogate and acquisition rule, so Literature-BO keeps exactly the label budget of plain BO. Every claim is kept faithful to a citable passage, so the domain knowledge that enters the loop is grounded and verifiable.",
+  "authors": [
+   "Onur Boyar",
+   "Lisa Hamada",
+   "Seiji Takeda"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.AI"
+  ],
+  "comment": "31 pages (including appendices), 6 figures, 11 tables",
+  "first_author": "Onur Boyar",
+  "pdf_url": "http://arxiv.org/pdf/2612.06661",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "solvation-thermodynamics"
+  ],
+  "title": "Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery",
+  "topics": [
+   "Aqueous Chemistry and Solvation"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07162": {
+  "abstract": "Electrochemical impedance spectroscopy (EIS) is the primary technique for the characterisation and condition monitoring of electrochemical systems. Its interpretation relies on representations such as equivalent circuit models (ECMs) or the distribution of relaxation times (DRT), which require a circuit topology or a regularisation parameter chosen by the analyst. This work presents a physics-informed transformer encoder-decoder that estimates the DRT from an EIS spectrum of any length and on any frequency grid, with no parameter to tune per spectrum. A scale-agnostic normalisation by the ohmic and the polarisation resistance lets one pretrained model apply across technologies. The model is trained on about 17 million synthetic spectra from mixing five element families, with analytical DRT targets and realistic noise. Applied without fine-tuning to 2,050 measured spectra from five datasets of solid-oxide fuel cell (SOFC), solid-oxide electrolyser cell (SOEC), proton exchange membrane (PEM) and battery systems, it reconstructs the spectra with a range-normalised error of 0.16 to 0.56 %. On the three datasets with a published result, this is lower than the error of convolutional networks fitted to each dataset. The encoder output is a vector of fixed size for any frequency grid, and it summarises the shape of the normalised spectrum. Its distance to a reference spectrum changes at the operational events and phase changes of long-term campaigns, and the predicted DRT over time shows at which frequencies a change arises. Peaks of the predicted DRT can guide the choice of an ECM where the noise of the spectrum allows them to be resolved",
+  "authors": [
+   "Pavle Boškoski",
+   "Žan Gorenc",
+   "Žiga Gradišar",
+   "Vanja Subotić"
+  ],
+  "categories": [
+   "cs.LG",
+   "eess.SP",
+   "stat.AP"
+  ],
+  "comment": null,
+  "first_author": "Pavle Boškoski",
+  "pdf_url": "http://arxiv.org/pdf/2612.07162",
+  "primary_category": "cs.LG",
+  "published": "2026-12-04",
+  "tags": [
+   "impedance-spectroscopy"
+  ],
+  "title": "Large DRT Model: Brute-Force Deconvolution of Impedance Spectra",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07165": {
+  "abstract": "Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal generation, machine-learning force-field relaxation, density functional theory (DFT) feedback, and a scientific agent to connect phase discovery in calcium silicates and calcium aluminosilicates with targeted doping design. During iteration, first-principles feedback updates the generative distribution and refines the force field; after exploration, formation energies are collected to construct a unified final reference convex hull. Ten rounds of exploration in Ca-Si-O enrich low-energy candidates at later stages, improve the DFT screening hit rate, and extend sampling into oxygen-deficient compositions and local environments sparsely represented in the reference data. Extension to quaternary Ca-Al-Si-O identifies five generated structures on the joint first-principles convex hull, while cumulative fine-tuning reduces the energy and force root-mean-square errors on a fixed evaluation set by 39.5% and 24.6%, respectively. The agent further orchestrates reusable atomistic computational skills to screen eight dopant species across five cement clinker hosts, revealing host-dependent exchange energies, site preferences, and local structural accommodation.",
+  "authors": [
+   "Yang Zhang",
+   "Jiale Han"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "5 figures, 6 supplementary figures",
+  "first_author": "Yang Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.07165",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07295": {
+  "abstract": "Uranium dioxide ($\\mathrm{UO_2}$) is the standard nuclear fuel material utilized in pressurized and boiling light water reactors. The predictive modeling of its mechanical integrity and thermal transport from first principles has conventionally required empirical $\\mathrm{DFT}+U$ schemes to circumvent the self-interaction error of localized $5f$ electrons, introducing Hubbard parameters and significant computational cost. In this work, we demonstrate that a tailored, optimized exchange-correlation (XC) functional ---systematically identified from an extensive screening procedure---accurately reproduces the ground-state structural, elastic, vibrational, and thermal transport properties of fluorite $\\mathrm{UO_2}$ without invoking Hubbard corrections. The functional yields an equilibrium lattice parameter of $a_0 = 5.4732\\text{ Å}$ (within $0.06\\%$ of experiment), and accurately reproduces the cubic elastic constants. By solving the phonon Boltzmann transport equation (PBTE) using iterative third-order anharmonic lattice dynamics, we demonstrate that incorporating the non-analytic correction (NAC) via Born effective charges and high-frequency dielectric permittivity is strictly required to induce the macroscopic LO-TO splitting. Neglecting NAC causes an unphysical overestimation of the lattice thermal conductivity ($κ_L$), from $7.85$ to $16.98\\mathrm{~W\\,m^{-1}\\,K^{-1}}$ at $300\\text{ K}$ and from $2.63$ to $5.20\\mathrm{~W\\,m^{-1}\\,K^{-1}}$ at $1000\\text{ K}$. Over the range $300\\text{--}1000\\text{ K}$, the computed $κ_L$ tracks standard experimental benchmarks for $\\mathrm{UO_2}$ following the expected intrinsic $1/T$ Umklapp decay. This parameter-free XC framework offers an accurate and computationally economical route for actinide fuel modeling.",
+  "authors": [
+   "Mahmoud Payami",
+   "Samira Sheykhi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "5 pages, 4 figures",
+  "first_author": "Mahmoud Payami",
+  "pdf_url": "http://arxiv.org/pdf/2612.07295",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "Mechanical Properties and Lattice Thermal Conductivity of $\\mathrm{UO_2}$ from First Principles: An Optimized Exchange-Correlation Functional Approach Without Hubbard Correction",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07433": {
+  "abstract": "Flexible metal-organic frameworks (MOFs) exhibit adsorption-induced structural transformations central to applications in separation, sensing, and energy storage. While phase behaviour in MOFs loaded with small gases is relatively well understood, it remains unpredictable for large, stimuli-responsive guest molecules, where strong host-guest and guest-guest interactions dominate. Here we combine in situ X-ray scattering and diffraction with density functional theory and molecular dynamics simulations to resolve phase selection in such systems. Using azobenzene-infiltrated Zn2(BDC)2(DABCO) as a model, we uncover a two-step pathway: adsorption drives an open-pore to large-pore transition, followed by a thermally activated, vacuum-assisted contraction to a narrow-pore phase. This transition is governed by cooperative reorganization of confined azobenzene, establishing collective molecular ordering as the key determinant of phase selection. These findings enable prediction and control of stimulus-dependent phases in flexible MOFs.",
+  "authors": [
+   "Sumea Klokic",
+   "Peter E. Hartmann",
+   "Eleonora Afanasenko",
+   "Benedetta Marmiroli",
+   "Philipp Materna",
+   "Benedikt E. Hörfarter",
+   "Thomas Hofer",
+   "Alexandr Petrov",
+   "Johannes Hoja",
+   "Heinz Amenitsch"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "24 pages, 5 figures",
+  "first_author": "Sumea Klokic",
+  "pdf_url": "http://arxiv.org/pdf/2612.07433",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "adsorption",
+   "density-functional-theory",
+   "molecular-dynamics"
+  ],
+  "title": "Cooperative Guest Ordering Drives Phase Selection in Flexible Metal-Organic Frameworks",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07705": {
+  "abstract": "Single crystals of the half-Heusler antimonide HoNiSb were synthesized via the flux method and investigated through magnetization, heat capacity, and electrical transport measurements. HoNiSb undergoes antiferromagnetic ordering at TN = 5 K and shows poor-metallic behavior, contrary to earlier studies on polycrystalline material. Furthermore, an external magnetic field likely induces a reconstruction of its Fermi surface. Density functional theory (DFT) calculations indicate that defects such as Ni interstitials and Ni vacancies have relatively low formation energies, suggesting their favorable formation in single crystals. These point defects substantially modify the electronic structure, thereby affecting the physical properties of the material.",
+  "authors": [
+   "Abhinav Agarwal",
+   "Prabuddha Kant Mishra",
+   "Maciej J. Winiarski",
+   "Orest Pavlosiuk",
+   "Piotr Wisniewski",
+   "Dariusz Kaczorowski"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "Published in Journal of alloys and compounds, 5 figures",
+  "first_author": "Abhinav Agarwal",
+  "pdf_url": "http://arxiv.org/pdf/2612.07705",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Magnetic and electrical transport properties of single-crystalline half-Heusler antimonide HoNiSb",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07763": {
+  "abstract": "Mg-silicates are among the most abundant minerals in planetary interiors and may represent potential hosts for helium incorporation. However, how helium interacts with dense silicate frameworks and the mechanisms enabling its incorporation remain largely unknown. Here, combining machine learning-accelerated crystal structure searches with first-principles calculations, we investigate helium-silicate system to explore material physics underlying this problem and finally identify two remarkable stable helium silicates, Mg$_2$SiO$_4$He and Mg$_2$SiO$_4$He$_2$, at 250-930 GPa and 0 K. Quasi-harmonic free-energy calculations further show that the stability window can be substantially lowered toward pressures near 135 GPa under thermal conditions. These phases stabilize via pressure-induced reorganization of post-perovskite-derived Mg-Si-O frameworks, generating interstitial cavities that trap helium without direct chemical bonding. Quantitative analysis suggests that favorable volume reduction plays a dominant role in their stabilization as pressure increases. These results establish a new class of He-bearing dense silicates, provide a microscopic perspective on how inert helium may be accommodated in chemically realistic silicate frameworks under extreme conditions. The overlap between the predicted stability fields and extreme pressure-temperature conditions relevant to planetary interiors suggests that Mg-silicate frameworks may represent previously unrecognized hosts for helium.",
+  "authors": [
+   "Kang Yang",
+   "Tianheng Huang",
+   "Wenwen Cui",
+   "Jian Hao",
+   "Jingming Shi",
+   "Jian Sun",
+   "Yinwei Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Kang Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.07763",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Helium Trapping in Mg-Silicates at Multi-Megabar Pressures",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07846": {
+  "abstract": "Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge. Quantum-mechanical predictions of this potential mostly rest on static energies of pristine, rigidly stacked crystals. Here, we go beyond these three restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected density functional theory data. To make these calculations affordable, we interface MACE with the GPUMD code and accelerate its calculator in the Atomic Simulation Environment. At 300~K, the quantum vibrational correction raises the average voltage between graphite and LiC$_6$ by 36~mV. Anharmonicity changes the harmonic estimate by only 3~mV. The resulting voltage of 116~mV is about 40~mV below measured averages, and the Li-metal reference energy is the largest source of uncertainty in this comparison. Independent of this reference, each additional carbon monovacancy per 1000 carbon sites raises the average voltage by about 16~mV, whereas the same fraction of carbon sites in divacancies or Stone--Wales defects shifts it by less than half. When Li is distributed uniformly among the interlayer galleries, the crossover from AB to AA stacking occurs between $x=6/36$ and $7/36$ in Li$_x$C$_6$ at 300~K and shifts to higher Li content as temperature increases. For a Li atom, the migration barrier is 0.49~eV between AA-stacked sheets and 0.14~eV between AB-stacked sheets, so Li stabilizes the stacking with the higher barrier.",
+  "authors": [
+   "Hossein Vahid",
+   "Ismaeil Abdolhosseini Sarsari",
+   "Abhinav Sharma",
+   "Mikko Karttunen",
+   "Tapio Ala-Nissila",
+   "Arsalan Hashemi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Hossein Vahid",
+  "pdf_url": "http://arxiv.org/pdf/2612.07846",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07963": {
+  "abstract": "Altermagnetism combines compensated magnetization with momentum-dependent spin splitting. We here establish a symmetry rule for monolayer perovskites - octahedral rotation supports g-wave altermagnetism, while coupling rotation to a tilt can produce d-wave order. \\textit{Ab initio} calculations validate this rule in candidate oxide and fluoride compounds and predict strain-driven phase transitions. We show that biaxial strain switches Ca$_2$MnO$_4$ between g- and d-wave states, while larger tensile strain favors stripe antiferromagnetic and ferromagnetic order. For the multilayer stacking and magnetic configurations studied, we derive the conditions under which altermagnetic splitting persists. Together, these results establish lattice-distortion symmetry as a design principle for controlling altermagnetic spin splitting in two-dimensional materials.",
+  "authors": [
+   "Ke Ji",
+   "Yu Xie",
+   "Xiaofan Shen",
+   "Junting Zhang",
+   "Milorad V. Milošević"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "5 pages, 4 figures",
+  "first_author": "Ke Ji",
+  "pdf_url": "http://arxiv.org/pdf/2612.07963",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "ab-initio",
+   "phase-transitions"
+  ],
+  "title": "Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.07979": {
+  "abstract": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised autoencoder with the Materials Project dataset. Combining data-driven analyses with machine learning algorithms, we fine-tuned the optimized neural architecture with task-specific prediction heads (regression and classification) to capture diverse properties, such as, thermodynamic formation energy, electronic band gap, and mechanical bulk and shear moduli, across multiple datasets. Presently, matminerTL can use hybrid feature set by complementing compositional features with structural features, like, radial distribution function (RDF), FingerPrint (FP), and Smooth Overlap of Atomic Positions (SOAP). Prediction accuracies were compared with the conventional Random Forest and XGBoost models. By limiting our potential candidate search to stable (U)WBG ternary materials from mechanical hardness to softness we isolated materials systems, like, B-C-N, Mg-Si-N, K-Mg/Zn/Te-F, and K-Ca-Cl/Br with satisfactory prediction accuracies. We further validated these materials using density functional theory (DFT)-based structure optimization, and phonon calculations. We then classified them by their ductility and brittleness measures along with their thermodynamic stability assessment on the convex hull. Through this systematic validation approach, we demonstrated that matminerTL delivers robust, scalable predictions.",
+  "authors": [
+   "Roopshree Banchode",
+   "Swayam Mohta",
+   "Raghunathan Ramakrishnan",
+   "Shampa Raghunathan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "20 pages main manuscript, 7 figures",
+  "first_author": "Roopshree Banchode",
+  "pdf_url": "http://arxiv.org/pdf/2612.07979",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-04",
+  "tags": [
+   "density-functional-theory",
+   "phase-stability"
+  ],
+  "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-04"
  }
 }
