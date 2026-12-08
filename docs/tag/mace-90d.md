@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="corrosion-90d.html">corrosion</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Abibat Adekoya-Olowofela et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07846.html">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></div><div class="paper-tags"><a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Hossein Vahid et al.</td>
@@ -398,11 +404,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.09824.html">In Medical Claims Data, Enhancing Predictive Performance for Major Adverse Cardiovascular Events Using Cross Attention</a></div></td>
 <td>Yuhei Fujioka et al.</td>
 <td><a href="http://arxiv.org/abs/2609.09824">2609.09824</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.08399.html">MLIP Detective: Active Failure Mode Discovery Beyond Benchmark Scores for Machine-Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="adsorption-90d.html">adsorption</a> · <a href="mlip-90d.html">mlip</a></div></td>
-<td>Ryuhei Okuno et al.</td>
-<td><a href="http://arxiv.org/abs/2609.08399">2609.08399</a></td>
 </tr>
 </tbody></table>

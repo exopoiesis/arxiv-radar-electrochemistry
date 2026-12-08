@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mlip — 30d</h1>
-  <span class="paper-count">19 papers</span>
+  <span class="paper-count">20 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <strong>30d</strong> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10576.html">Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations</a></div><div class="paper-tags"><a href="explicit-solvation-30d.html">explicit-solvation</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Nicolas G. Hörmann et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10576">2612.10576</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-03</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04770.html">SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</a></div><div class="paper-tags"><a href="formate-30d.html">formate</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>

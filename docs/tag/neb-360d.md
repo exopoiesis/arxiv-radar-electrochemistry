@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-07</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Yosep Park et al.</td>
+<td><a href="http://arxiv.org/abs/2612.10416">2612.10416</a></td>
+</tr>
+<tr class="paper">
 <td>2026-11-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.37630.html">GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Chengrui Xu et al.</td>
@@ -422,11 +428,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14993.html">Efficient Nudged Elastic Band Method using Neural Network Bayesian Algorithm Execution</a></div></td>
 <td>Pranav Kakhandiki et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14993">2512.14993</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.21368.html">Efficient Exploration of Chemical Kinetics</a></div><div class="paper-tags"><a href="reaction-networks-360d.html">reaction-networks</a></div></td>
-<td>Rohit Goswami</td>
-<td><a href="http://arxiv.org/abs/2510.21368">2510.21368</a></td>
 </tr>
 </tbody></table>

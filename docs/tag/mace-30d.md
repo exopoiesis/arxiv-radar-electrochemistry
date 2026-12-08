@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-06</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="corrosion-30d.html">corrosion</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Abibat Adekoya-Olowofela et al.</td>
+<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-04</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.07846.html">Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Hossein Vahid et al.</td>
@@ -182,11 +188,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13898.html">Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="active-learning-30d.html">active-learning</a> · <a href="mlip-30d.html">mlip</a></div></td>
 <td>Zain Ul Abideen et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13898">2611.13898</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11019.html">Toward universal excited-state machine-learned potentials: a local excitation Hamiltonian for size consistency and transferability</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a></div></td>
-<td>Pascal Friederich</td>
-<td><a href="http://arxiv.org/abs/2611.11019">2611.11019</a></td>
 </tr>
 </tbody></table>

@@ -944,5 +944,405 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-04"
+ },
+ "2612.08202": {
+  "abstract": "High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture. Using silicon-specific noise models we confirm that surface codes with strong logical error suppression ($Λ\\sim 10$) are supported by current or near-current component fidelities. We model several scenarios; notably when shuttling and gate noise are biased towards phase, permissible two-qubit gate error rates can reach $0.3\\%$. Moreover, LoPi enables transversal operations between logical patches and we find that this benefits logical connectivity in memory, compute, and magic state generation. As an example we show that the common quantum addition subroutine becomes significantly more efficient, matching or exceeding the wall-clock speeds for superconducting systems. Allowing for practical issues such as coherent noise and $1\\%$ component dropout, we estimate that full utility-scale applications (e.g. FeMoco, RSA) are supported by a QPU occupying only a few square millimetres of chip surface.",
+  "authors": [
+   "Zhenyu Cai",
+   "Tim Chan",
+   "Hamza Jnane",
+   "Richard Meister",
+   "Shaun Pexton",
+   "Adam Siegel",
+   "Armands Strikis",
+   "Zhu Sun",
+   "Thomas R. Bromley",
+   "Simon C. Benjamin"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "48 pages, 25 figures, 10 tables",
+  "first_author": "Zhenyu Cai",
+  "pdf_url": "http://arxiv.org/pdf/2612.08202",
+  "primary_category": "quant-ph",
+  "published": "2026-12-04",
+  "tags": [],
+  "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.08295": {
+  "abstract": "Quaoar's occultation-derived shapes, rotational light curves, and satellite-based gravitational constraints provide a joint test of its internal differentiation and departure from hydrostatic equilibrium. We combine early serpentinization simulations with interior models ranging from locally mixed compositions to segregated rock--serpentine--ice layers. For the proposed oblate and triaxial figures, we calculate gravitational quadrupoles, approximate hydrostatic references, and whole-body stress diagnostics of the required mechanical support. Mineral hydration depends strongly on formation time, modifying both the silicate composition and the remaining water inventory. For the 8.84~h rotation period corresponding to a single-peaked light curve, differentiation improves agreement with the low satellite orbit derived gravitational quadrupole but produces an equilibrium figure rounder than the nominal occultation solution. Prescribing the observed oblate flattening gives whole-body equivalent stresses below 1~MPa, compared with several MPa or more for the proposed triaxial configurations at the 17.68~h period corresponding to a double-peaked light curve; some of these triaxial configurations remain compatible with the satellite-based gravitational constraints. The oblate figure rotating at 8.84~h requires the least integrated deviatoric support, making it the least mechanically demanding candidate for long-term preservation among the tested nonhydrostatic models. Interpreting it as a differentiated oblate fossil figure would require more despinning than Weywot's outward migration can supply at its currently estimated mass. Quaoar's shape and gravitational quadrupole therefore constrain its internal and rotational evolution jointly, while preservation over the age of the Solar System remains dependent on the thermal structure and rheology of the supporting material.",
+  "authors": [
+   "Csaba Kiss",
+   "Anikó Farkas-Takács"
+  ],
+  "categories": [
+   "astro-ph.EP"
+  ],
+  "comment": "Accepted for publication in the Publications of the Astronomical Society of the Pacific",
+  "first_author": "Csaba Kiss",
+  "pdf_url": "http://arxiv.org/pdf/2612.08295",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-04",
+  "tags": [
+   "serpentinization"
+  ],
+  "title": "Quaoar's Shape and Gravity: Constraints on Differentiation and Nonhydrostatic Support",
+  "topics": [
+   "Mineral Surfaces and Geochemistry",
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-04"
+ },
+ "2612.08795": {
+  "abstract": "Although most metal-organic frameworks (MOFs) are electrical insulators, the emergence of few examples of electrically conductive ones, such as the so-called graphene analogue MOFs, has established a promising class of active materials for energy-related technologies. However, the fundamental electronic properties of conductive MOFs remain controversial, with ostensibly identical materials reported as either semiconductors or metals. Here we report a comprehensive study that brings both experimental evidence and computational support to elucidate the relationship between the presence of a bandgap and the metal cation nature and valency for four transition metal triphenylenehexathiol-based MOFs. A multi-tool approach that includes THz spectroscopy, electrical contact method, X-ray photoelectron spectroscopy and ab initio density functional theory simulations 1consistently identifies semiconducting behavior across all the samples and underscore the significance of mixed oxidation states in further enhancing the electronic and charge-transport properties of MOFs. These findings reconcile previous discrepancies in the literature and establish a unified picture of charge transport in this family of conductive MOFs.",
+  "authors": [
+   "Marco Ballabio",
+   "Ilias M. Oikonomou",
+   "Alejandro Núñez López",
+   "Samuel Mañas-Valero",
+   "Miroslav Položij",
+   "Cristina Navío",
+   "Thomas Heine",
+   "Eugenio Coronado",
+   "Enrique Cánovas"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Marco Ballabio",
+  "pdf_url": "http://arxiv.org/pdf/2612.08795",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-05",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "Unveiling the Semiconducting Nature in [Fe,Co,Ni,Cu]-Triphenylenehexathiol Metal-Organic Frameworks",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.08844": {
+  "abstract": "Accurate and efficient prediction of electrolyte properties is critical for accelerating electrolyte design, where candidate formulations must be screened across vast compositional spaces. Although existing learning-based methods have achieved promising results for several electrolyte properties, they remain less effective for transport-related properties, including viscosity, diffusion coefficient, and ionic conductivity. This limitation arises in part because most existing approaches rely predominantly on static formulation information and do not explicitly incorporate the microscopic dynamical processes underlying molecular and ionic transport. We propose TIDE, a trajectory-informed distillation framework that uses molecular dynamics trajectories as privileged supervision during training while requiring only static formulation inputs at inference time. This design transfers dynamic information into deployable property predictors without incurring simulation cost for new candidates. We further introduce TIDE-HMS, a hierarchical multi-scale framework that aligns atom, functional-group, molecule, and formulation-level trajectory targets with latent representations of matching granularity, reducing interference among heterogeneous dynamic signals. Through extensive experimental validation, TIDE consistently improves multiple static encoders across density, dielectric constant, viscosity, diffusion coefficient, and conductivity. TIDE-HMS achieves state-of-the-art performance, attaining a mean $R^2$ of 0.9923 and a mean MAPE of 3.12%, with an average $R^2$ improvement of 15.9% and a MAPE reduction of 43.6% over the best-performing baseline. Ablations further demonstrate the generality of trajectory-informed pretraining and the complementary benefits of multi-scale supervision, while continuous temperature-concentration evaluations reveal physically consistent transport trends.",
+  "authors": [
+   "Shuwen Qi",
+   "Boxuan Zhang",
+   "Jiahui Shi",
+   "Zikang Wang",
+   "Yun-Pei Liu",
+   "Zilin Chen",
+   "Haichao Huang",
+   "Linjing Li",
+   "Daniel Dajun Zeng"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Accepted in AAAI 2027",
+  "first_author": "Shuwen Qi",
+  "pdf_url": "http://arxiv.org/pdf/2612.08844",
+  "primary_category": "cs.AI",
+  "published": "2026-12-05",
+  "tags": [
+   "ion-transport",
+   "molecular-dynamics"
+  ],
+  "title": "TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.09074": {
+  "abstract": "Classical generative metrics (Frechet Inception Distance, kernel MMD, and related feature-space distances) score how well a model matches a target distribution. Discovery needs something else: valid samples that go beyond the training support. We call this tension the generative discovery dilemma: matching and discovery agree on what stability means, but disagree on the pass fraction they reward and on the desired shape of the distribution of crystals that pass those checks, so evaluation must declare the aim. Crystal stability itself has several forms (hull, phonons, finite temperature), yet common yields reduce it to one energy-above-hull bit. DISTINCTA scores the two aims separately as DI-match and DI-disc under a shared multi-probe stability panel and shared set-level comparison: DI-match rewards corpus-like pass rates and shapes, while DI-disc rewards many distinct novel stables. On ten MP-20 checkpoints, plus a two-model Alex-MP-20 case study, matching, discovery, and CHGNet S.U.N. disagree: which generator leads depends on purpose and on how we define crystal similarity.",
+  "authors": [
+   "Andrey Okhotin",
+   "Dmitry Vetrov",
+   "Mikhail Lazarev"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Andrey Okhotin",
+  "pdf_url": "http://arxiv.org/pdf/2612.09074",
+  "primary_category": "cs.LG",
+  "published": "2026-12-05",
+  "tags": [
+   "chgnet"
+  ],
+  "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-05"
+ },
+ "2612.09268": {
+  "abstract": "Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, capture competing decomposition reactions without prescribing reaction pathways. EC is preferentially consumed, yielding a carbonate-rich interphase dominated by Li2CO3 alongside EC- and DMC-derived organic carbonates, with concurrent C2H4 evolution consistent with two-electron EC ring-opening reduction. Elevated temperature enhances radical, gaseous, and DMC-derived product populations while retaining broadly similar dominant product families. Despite these compositional changes, the first-shell Li-O and Li-C coordination numbers remain comparatively insensitive to temperature, whereas Li-Li coordination number increases from 4.26 at 298.15 K to 4.97 at 333.15 K. The progressive slowing of electrolyte decomposition and metallic-lithium consumption indicates the onset of interfacial passivation. These findings connect electrolyte decomposition chemistry with the emerging local structure and passivating behavior of the SEI, demonstrating the potential of fine-tuned foundation models for resolving the collective evolution of reactive nanoscale interfaces beyond the length and time scales routinely accessible to first-principles molecular dynamics.",
+  "authors": [
+   "Abibat Adekoya-Olowofela",
+   "Sukriti Manna",
+   "Shola Folarin",
+   "Mikhail Trought",
+   "Benjamin Emley",
+   "Ann Straccia",
+   "Xueping Qin",
+   "Avinesh Ojha",
+   "Subramanian K. R. S. Sankaranarayanan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "16 pages, 7 figures; includes Supporting Information with 6 supplementary figures",
+  "first_author": "Abibat Adekoya-Olowofela",
+  "pdf_url": "http://arxiv.org/pdf/2612.09268",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-06",
+  "tags": [
+   "ab-initio",
+   "corrosion",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09297": {
+  "abstract": "High-performance anion exchange membranes must combine fast hydroxide transport with mechanical strength, but improving one often worsens the other. We present an inverse-design workflow that starts from this macroscopic trade-off and works backward to identify (i) the microstructures that best balance transport and rigidity, (ii) the thermodynamic parameters that achieve those microstructures for triblock copolymers, and (iii) the monomer chemistries and degrees of polymerization most likely to realize them. The approach correctly predicts experimentally observed trends and provides a practical route to design new membranes without trial-and-error experimentation and semiempirical fitting to simplified models.",
+  "authors": [
+   "Justin Tahmassebpur",
+   "Mariel Tader",
+   "Ethan Flanagan",
+   "Héctor Abruña",
+   "Geoffrey W. Coates",
+   "Tomás Arias"
+  ],
+  "categories": [
+   "cond-mat.soft"
+  ],
+  "comment": "20 pages, 7 figures",
+  "first_author": "Justin Tahmassebpur",
+  "pdf_url": "http://arxiv.org/pdf/2612.09297",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-06",
+  "tags": [
+   "hydroxide-transport"
+  ],
+  "title": "First-Principles Inverse Design of Block Copolymer Anion Exchange Membranes",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.09986": {
+  "abstract": "Ion-coupled charge storage in covalent organic frameworks (COFs) requires both ionic and electronic access to internal redox sites. How particle architecture and cycling history jointly regulate this access, however, remains poorly understood. Here, TAPB-PDA COFs with globular and rosette morphologies reveal spatial and temporal constraints on lithium-storage site utilization. Lithium interacts with both imine units and aromatic domains, while pore-channel orientation influences access to these internal sites. Globular particles exhibit greater ion permeability and lower electrochemical polarization than rosette particles, despite their more compact morphology. Prolonged cycling produces a persistent increase in electrode electronic conductivity alongside enhanced low-potential, diffusion-controlled storage, supporting progressive utilization of initially underused framework domains. Electronic-structure calculations suggest that retained lithium sustains electronic connectivity after delithiation. These findings identify electrochemical accessibility as a property shaped by particle architecture and cycling history, providing a mechanistic basis for understanding capacity activation in porous organic electrodes.",
+  "authors": [
+   "Haoze Ren",
+   "Hao Guo",
+   "Su Li",
+   "Johari Dramiga",
+   "Jeremy Wang",
+   "Dang Nguyen",
+   "Yiman Xu",
+   "Ryan Thorpe",
+   "Srinivas Rangarajan",
+   "Mark A. Snyder",
+   "Elsa Reichmanis"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "65 pg, 34 figures, 2 tables",
+  "first_author": "Haoze Ren",
+  "pdf_url": "http://arxiv.org/pdf/2612.09986",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-06",
+  "tags": [],
+  "title": "Structure-Dependent Lithium Storage Mechanisms and Capacity-Evolution Behavior of COF Anodes",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-06"
+ },
+ "2612.10416": {
+  "abstract": "Two-level system (TLS) defects in superconducting qubits contribute to dielectric loss and charge noise, limiting qubit coherence times. Josephson junction tunnel barriers are considered major host regions for these defects, yet identifying their atomistic structures remains challenging due to the rare-event nature of structural transitions. To overcome this bottleneck, we present a machine-learning-assisted simulated annealing approach that integrates on-the-fly machine learning force field molecular dynamics (MLFF-MD) with quantum mechanical calculations. Through nanosecond-scale simulated annealing of amorphous alumina generated from scratch, we directly sample rare atomic fluctuations and identify an oxygen-centered bistable motif characterized by abrupt changes in the local Al-O bonding environment. Subsequent density functional theory (DFT)-nudged elastic band (NEB) calculations and numerical solutions of the one-dimensional (1D) Schr{ö}dinger equation along a mass-weighted configuration coordinate reveal inter-well quantum tunneling, yielding a sub-terahertz energy-level splitting. By extending atomistic simulations to nanosecond timescales while retaining ab initio accuracy, this simulated annealing methodology is uniquely suited for investigating atomistic TLS origins and guiding materials engineering in superconducting qubits.",
+  "authors": [
+   "Yosep Park",
+   "Seong Yun Hong",
+   "Yeonghun Lee"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Yosep Park",
+  "pdf_url": "http://arxiv.org/pdf/2612.10416",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "molecular-dynamics",
+   "neb"
+  ],
+  "title": "Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10576": {
+  "abstract": "The differential capacitance describes how an electrode's mean charge responds to the applied potential. Fixed-charge atomistic simulations naturally determine the differential inverse capacitance, the change in mean electrode potential with charge. Here, we obtain both responses for a single Pt(111)-water interface from fixed-charge molecular dynamics simulations, using a RAZOR machine-learned interatomic potential. From the same simulation data, we combine information across imposed charge states via free energy reweighting techniques and use the analytical relation between constant-charge and constant-potential partition functions to obtain both responses with the necessary statistical precision. From this analysis, we find negative constant-charge inverse capacitances as opposed to a broad, positive constant-potential capacitance peak of approximately $48~μ{\\rm F\\,cm^{-2}}$. As we show, these apparently conflicting responses remain thermodynamically consistent and are tightly connected with a nonconvex excess free energy and bimodal equilibrium charge distribution in the constant-potential ensemble. This comparison demonstrates that taking the reciprocal of the fixed-charge inverse capacitance does not need to yield the constant-potential capacitance, particularly for the finite simulation cells typically studied.",
+  "authors": [
+   "Nicolas G. Hörmann",
+   "Nicolas Bergmann",
+   "Karsten Reuter"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Nicolas G. Hörmann",
+  "pdf_url": "http://arxiv.org/pdf/2612.10576",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "explicit-solvation",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10709": {
+  "abstract": "The complex structural characteristics of glass, where disorder coexists with order, have long made the essence of glass difficult to unravel. Here, we construct a new type of carbide glass, Ti3C2-MXene glass (Ti3C2 glass), through ab initio molecular dynamics (AIMD) simulations and investigate its formation mechanism, atomic structure, and electronic structure using first-principles calculations. We find that Ti3C2-MXene has a well-defined glass transition temperature (Tg = 1650 K), which serves as the critical point where atomic motion changes from alpha relaxation to beta relaxation. Moreover, Ti3C2 glass retains a two-dimensional structure similar to its crystalline counterpart in the glassy state. Its glass network is mainly formed by the entanglement of numerous distorted polyhedral clusters such as [Ti-CxTix] and [Ti-Tix] with C chains in phase space. Notably, Ti3C2 glass not only exhibits metallic conductivity but also contains mixed ionic-covalent-metallic interactions. This suggests that it shares common features with many conventional glasses and serves as an important platform for understanding the essence of glass. Our work reveals the deep connection between disordered structure and electronic properties in two-dimensional carbide glasses, providing important theoretical guidance for understanding the nature of glass and designing new functional glassy materials.",
+  "authors": [
+   "Zhongyong Zhang",
+   "Yucheng Feng",
+   "Yizhou Yang",
+   "Bin Liu",
+   "Haibin Yu",
+   "Wei Li",
+   "Chenghua Sun",
+   "Wei Chen",
+   "Wai-Yim Ching",
+   "Jianrong Qiu",
+   "Xiujian Zhao",
+   "Yuanzheng Yue",
+   "Fazhou Wang",
+   "Anthony Kelvin Cheetham",
+   "Neng Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhongyong Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.10709",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics"
+  ],
+  "title": "Glass Formation of Two-Dimensional Carbide",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10838": {
+  "abstract": "Factorial experiments with functional responses require modeling treatment effects and their interactions as functions over the underlying domain. We formulate the analysis within a Bayesian two-way functional ANOVA framework based on additive Gaussian processes. Mixed-domain kernel functions for Gaussian processes combine continuous kernels over the functional input domain with categorical kernels representing the experimental factor levels, allowing the functional response to be decomposed into main and interaction effects under appropriate identifiability constraints. As a methodological extension, we generalize standard categorical kernel functions to accommodate dependence between factor levels when appropriate. The framework is motivated by a mineral flotation experiment coming from an engineering process of copper sulfide ores providing bubbles of mineral particles. Bubbles and their sizes are interpreted here as replicated marked spatial point patterns. In this application, the modeled response and corresponding factorial effects are further decomposed into spatial and bubble-size contributions, allowing treatment-related changes to be attributed to these two components. The analysis reveals a clear effect of frother concentration and negative interactions with increased airflow at the highest frother concentration, with treatment-related variation primarily associated with bubble size rather than spatial location.",
+  "authors": [
+   "Gabriel Riutort-Mayol",
+   "Yandira Cuvero",
+   "Jorge Mateu"
+  ],
+  "categories": [
+   "stat.ME",
+   "stat.AP"
+  ],
+  "comment": null,
+  "first_author": "Gabriel Riutort-Mayol",
+  "pdf_url": "http://arxiv.org/pdf/2612.10838",
+  "primary_category": "stat.ME",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Additive Gaussian processes for two-way functional ANOVA: Application to a mineral flotation experiment",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.10886": {
+  "abstract": "Magnetic molecules on superconductors provide a chemically tunable setting for the interplay of local magnetic moments and Cooper pairing, which scanning tunneling spectroscopy resolves at the single-molecule level. We study the metal phthalocyanines ZnPc, CoPc, FePc, and MnPc, and analyze how their low-energy differential conductance and tunneling maps respond to a proximity-induced superconducting pair potential, the tunneling rate, and temperature. Transport Hamiltonians are constructed from density-functional theory and maximally localized Wannier functions (MLWF). For normal-metal electrodes in the wide-band limit, the Kadanoff-Baym equations are solved in closed form, and their stationary limit yields a Landauer-Büttiker current resolved in electron and hole channels. In the biorthogonal eigenbasis of the effective non-Hermitian Hamiltonian, the energy integrals reduce to Matsubara sums expressed by digamma functions. This derivation underlies the WannierSTM code. Applying it to the four molecules, we demonstrate that a reduced basis of MLWF captures their frontier electronic structure and that, with a local pair potential, the low-energy resonances of MnPc are nearly insensitive to pairing, whereas those of ZnPc are shifted as expected for a nonmagnetic molecule.",
+  "authors": [
+   "Oscar Moreno Segura",
+   "Riku Tuovinen"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "physics.chem-ph"
+  ],
+  "comment": "10 pages, 6 figures",
+  "first_author": "Oscar Moreno Segura",
+  "pdf_url": "http://arxiv.org/pdf/2612.10886",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-07",
+  "tags": [],
+  "title": "Tunneling spectroscopy of proximitized metal phthalocyanines from nonequilibrium Green's functions",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-07"
+ },
+ "2612.11308": {
+  "abstract": "The error of machine-learning interatomic potentials (MLIPs) is rarely compared with the uncertainty from choosing the structure of a disordered material. Every bridging-vacancy configuration of tobermorite 9 Å, a calcium silicate hydrate, is computed with density functional theory (PBE-D3) at two fixed formulas, with hydrogens searched. Hydrogen orientation alone changes the bulk modulus K of one configuration by 7.2 GPa. The spread of K across configurations, 1.8 and 3.3 GPa, is comparable to the error of four MLIPs on the same structures (bias-removed root-mean-square error 0.7--4.2 GPa). The spread about halves in a 236-atom cell for three potentials and shrinks two- to eightfold if vacancies froze at 453 K. Fine-tuning on this system lowers the force error of all four MLIPs, but two lose 35--54 \\% of K and the shear modulus G at small stress errors. Benchmarks should use identical enumerated structures, state the ensemble and test the elastic response after fine-tuning.",
+  "authors": [
+   "Seung Cho",
+   "D. ChangMo Yang",
+   "Hyun Gyu Park",
+   "Seyoon Yoon",
+   "Chang Woo Myung",
+   "Jae Eun Oh"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "31+22 pages, 11+11 figures",
+  "first_author": "Seung Cho",
+  "pdf_url": "http://arxiv.org/pdf/2612.11308",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-07",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Configurational spread and machine-learning potential error in a defective calcium silicate hydrate",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-07"
  }
 }
