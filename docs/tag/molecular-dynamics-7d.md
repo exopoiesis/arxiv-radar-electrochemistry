@@ -16,6 +16,12 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13461.html">Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a></div></td>
+<td>Rixin Zhao et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13461">2612.13461</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="neb-7d.html">neb</a></div></td>
 <td>Yosep Park et al.</td>
@@ -104,11 +110,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04710.html">Size and composition dependent structure of alloy nano-catalysts</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
 <td>Lorenzo Russotto et al.</td>
 <td><a href="http://arxiv.org/abs/2612.04710">2612.04710</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02177.html">Interfacial water solvates electrons in narrow-band 2D materials</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Hao Lu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02177">2612.02177</a></td>
 </tr>
 </tbody></table>
