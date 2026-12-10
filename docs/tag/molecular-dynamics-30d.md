@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 30d</h1>
-  <span class="paper-count">56 papers</span>
+  <span class="paper-count">58 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <strong>30d</strong> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="mace-30d.html">mace</a></div></td>
+<td>Abhishek Ojha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14783.html">Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations</a></div><div class="paper-tags"><a href="corrosion-30d.html">corrosion</a></div></td>
+<td>Hassan Ataalite et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14783">2612.14783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14814.html">VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="aimd-30d.html">aimd</a> · <a href="neb-30d.html">neb</a></div></td>
+<td>Rajkamal Anand</td>
+<td><a href="http://arxiv.org/abs/2612.14814">2612.14814</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15024.html">How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten</a></div></td>
+<td>Suchandrima Das</td>
+<td><a href="http://arxiv.org/abs/2612.15024">2612.15024</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15054.html">Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes</a></div><div class="paper-tags"><a href="explicit-solvation-30d.html">explicit-solvation</a> · <a href="mlip-30d.html">mlip</a></div></td>
+<td>Antonia Gerstenberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15054">2612.15054</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13461.html">Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a></div></td>
@@ -332,23 +362,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13611.html">How anion composition governs structural frameworks and Li-ion transport in oxychloride solid-state electrolytes</a></div><div class="paper-tags"><a href="ion-transport-30d.html">ion-transport</a> · <a href="neb-30d.html">neb</a></div></td>
 <td>Jiho Lee et al.</td>
 <td><a href="http://arxiv.org/abs/2611.13611">2611.13611</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.11765.html">Strain-dependent Dynamics of Interactions of Iodine-vacancy pairs in CsPbI3: A DFT and Machine-Learning Molecular Dynamics Study</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
-<td>Donggeun Kang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.11765">2611.11765</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.12573.html">Ab Initio Molecular Dynamics-Guided Machine-Learning Potentials for Mapping Nitric Oxide Interactions with Oxygen-Covered Graphite</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="adsorption-30d.html">adsorption</a> · <a href="aimd-30d.html">aimd</a></div></td>
-<td>Yaideny Rodriguez Linares et al.</td>
-<td><a href="http://arxiv.org/abs/2611.12573">2611.12573</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13038.html">Point defects and primary radiation damage in Co-free Fe-Ni-Cr-Mn high-entropy alloys from molecular dynamics</a></div></td>
-<td>Ayobami Daramola et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13038">2611.13038</a></td>
 </tr>
 </tbody></table>

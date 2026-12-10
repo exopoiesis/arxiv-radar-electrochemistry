@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>explicit-solvation — all</h1>
-  <span class="paper-count">29 papers</span>
+  <span class="paper-count">30 papers</span>
   <nav class="window-nav"><a href="explicit-solvation-7d.html">7d</a> <a href="explicit-solvation-30d.html">30d</a> <a href="explicit-solvation-90d.html">90d</a> <a href="explicit-solvation-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15054.html">Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Antonia Gerstenberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15054">2612.15054</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10576.html">Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations</a></div><div class="paper-tags"><a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>

@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>density-functional-theory — 7d</h1>
-  <span class="paper-count">24 papers</span>
+  <span class="paper-count">23 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14339.html">Theory of STM-Induced Hydrogen Desorption from Diamond</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="vacancies-7d.html">vacancies</a></div></td>
+<td>Lachlan Oberg et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14339">2612.14339</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Abhishek Ojha et al.</td>
+<td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15403.html">Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride</a></div><div class="paper-tags"><a href="surface-defects-7d.html">surface-defects</a></div></td>
+<td>Martin Pimon et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15403">2612.15403</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12816.html">Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes</a></div></td>
@@ -38,6 +56,12 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13355.html">First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="adsorption-energy-7d.html">adsorption-energy</a></div></td>
 <td>Pedro H. Souza et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13355">2612.13355</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-08</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13789.html">Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="adsorption-7d.html">adsorption</a> · <a href="neb-7d.html">neb</a></div></td>
+<td>Swetarekha Ram et al.</td>
+<td><a href="http://arxiv.org/abs/2612.13789">2612.13789</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-07</td>
@@ -128,35 +152,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06648.html">Conducting electrodes in neural classical density functional theory</a></div><div class="paper-tags"><a href="electrochemical-interfaces-7d.html">electrochemical-interfaces</a></div></td>
 <td>Dominic P. W. Thomas et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06648">2612.06648</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.02992.html">Bridging UVM and Tessent: An Automated Co-Verification Framework for MBIST Designs</a></div></td>
-<td>Do Ngoc Tiep et al.</td>
-<td><a href="http://arxiv.org/abs/2612.02992">2612.02992</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Stefano Paolo Villani et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03238">2612.03238</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03934.html">Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function</a></div><div class="paper-tags"><a href="corrosion-7d.html">corrosion</a> · <a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Preeti Sharma et al.</td>
-<td><a href="http://arxiv.org/abs/2612.03934">2612.03934</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04121.html">Identifying anchoring groups that are stable on the WO3 surface in aqueous environments</a></div><div class="paper-tags"><a href="implicit-solvation-7d.html">implicit-solvation</a></div></td>
-<td>Matthias Knodt et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04121">2612.04121</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.04288.html">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Sebastian Dick et al.</td>
-<td><a href="http://arxiv.org/abs/2612.04288">2612.04288</a></td>
 </tr>
 </tbody></table>

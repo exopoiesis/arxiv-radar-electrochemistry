@@ -1585,5 +1585,297 @@
    "Electrochemical Interfaces and Solvation"
   ],
   "updated": "2026-12-08"
+ },
+ "2612.13789": {
+  "abstract": "The direct conversion of methane to methanol under mild conditions remains challenging owing to the stability of the C--H bond and the susceptibility of methanol to overoxidation. Here, we combine density functional theory (DFT) with interpretable symbolic regression (SISSO) to develop a predictive framework for methane oxidation over transition-metal single atoms supported on Mo$_2$CT$_2$ and V$_2$CT$_2$ MXenes. Thermodynamic screening identifies Co@Mo$_2$CS$_2$, Co@V$_2$CS$_2$, and Fe@V$_2$CS$_2$ as promising catalysts with favorable energetics for methane activation, methanol formation, and product desorption. Nudged elastic band calculations reveal the lowest C--H activation barrier for Co@V$_2$CS$_2$ (0.40 eV), followed by Fe@V$_2$CS$_2$ (0.50 eV) and Co@Mo$_2$CS$_2$ (0.65 eV), demonstrating the kinetic advantage of V$_2$CS$_2$-supported catalysts. Projected density-of-states analysis attributes enhanced catalytic activity to strong transition-metal ($d$)--oxygen ($p$) hybridization near the Fermi level, facilitating charge redistribution during C--H activation. SISSO establishes compact, physically interpretable descriptors that reproduce DFT-based catalyst screening using intrinsic elemental, electronic, and structural properties, eliminating the need for methane adsorption calculations during initial screening. Furthermore, multitask SISSO identifies a unified descriptor space for predicting the energetics of methane adsorption, C--H activation, methanol formation, and product desorption using properties derived solely from the oxygen-activated catalyst. These results establish Co@V$_2$CS$_2$ as the most promising catalyst among the investigated systems and demonstrate the potential of combining first-principles calculations with interpretable machine learning to accelerate the discovery of selective methane oxidation catalysts.",
+  "authors": [
+   "Swetarekha Ram",
+   "Anuroopa Behatha",
+   "Satadeep Bhattacharjee"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Swetarekha Ram",
+  "pdf_url": "http://arxiv.org/pdf/2612.13789",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-08",
+  "tags": [
+   "ab-initio",
+   "adsorption",
+   "density-functional-theory",
+   "neb"
+  ],
+  "title": "Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14043": {
+  "abstract": "This work introduces the concept of embodied flow devices, systems that learn to interact with the flow as their environment, having perception and action built into the device itself. Processes carried out in flow devices are governed by transport structures that form and decay at scales beyond the reach of sensors, yet these devices are still operated through bulk variables and lumped models. Our architecture treats the fluid as the domain to be predicted and manipulated, and the actuators and sensors as a body interacting with it. The system consists of an action-conditioned neural operator that forecasts the internal flow at the same pace as the process itself effectively acting as a world model. The latter is coupled with a response model that maps commanded to delivered actions and with a planner that selects interventions based on objectives defined on the internal fields. As the device accumulates operational experience, the response model and the predictive models are updated, and each update is retained only if it reduces prediction error on held-out data. The concept is demonstrated by two configurations of a boundary-actuated flow cell. In the first, the device tracks a prescribed liquid level while maximising the model-predicted root-mean-square (r.m.s.) vorticity within a segregated region of the cell. In the second, iron salt solutions were fed into the system and reacted to form iron oxide particles, to preferentially direct the solid towards a selected outlet while maintaining a prescribed liquid level. The estimated share of collected product delivered to the designated receiver increased from 0.47 to 0.89 over experiments. The developed architecture offers a route for flow devices to act on their internal transport, from product routing and mixing to thermal hot spots.",
+  "authors": [
+   "Paolo Guida",
+   "Elia Colleoni",
+   "Sylvain Michaux",
+   "Nico Residori",
+   "Giorgio Vilardi",
+   "William L. Roberts"
+  ],
+  "categories": [
+   "physics.flu-dyn"
+  ],
+  "comment": "17 pages, 4 figures",
+  "first_author": "Paolo Guida",
+  "pdf_url": "http://arxiv.org/pdf/2612.14043",
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-08",
+  "tags": [
+   "flow-cells"
+  ],
+  "title": "Embodied flow devices",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-08"
+ },
+ "2612.14339": {
+  "abstract": "A bottom-up fabrication technique for nitrogen-vacancy (NV) centers is critical for unlocking the next generation of diamond quantum technologies. Specifically, the ability to deterministically position NV centers with atomic-scale precision would enable scalable and room-temperature quantum computers and quantum sensors with unprecedented sensitivity. Such fabrication technologies already exist for Si and Ge-based architectures, where a scanning tunneling microscope is used to nanopattern surface adsorption sites through targeted desorption of hydrogen (H) termination. While several proof-of-concept demonstrations for STM-based H desorption on diamond exist in the literature, there is limited control or understanding of the underlying physics. Consequently, this work rigorously establishes a theory of STM-induced H desorption on diamond with a focus on guiding experimental implementation. Density functional theory is used to identify the electronic and vibrational structure of the technologically relevant H-C(100):$2\\times1$ and H-C(111):$1\\times1$ surfaces. This reveals that desorption occurs through inelastic tunneling via electron and hole resonances associated with vibrational stretch modes of the C-H bond, and we determine the experimental voltages required to achieve desorption. The critical current required to induce desorption is quantified through perturbation theory, and we predict that H desorption should be facile on the scale of tens of nA. We conclude that STM is a viable method for nanopatterning adsorption sites in pursuit of bottom-up NV center fabrication.",
+  "authors": [
+   "Lachlan Oberg",
+   "Cedric Weber",
+   "Marcus W. Doherty"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "30 pages total. Main text: 14 pages, 6 figures. Supplementary Information: 16 pages, 10 figures. Both are included in the same PDF",
+  "first_author": "Lachlan Oberg",
+  "pdf_url": "http://arxiv.org/pdf/2612.14339",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "adsorption",
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Theory of STM-Induced Hydrogen Desorption from Diamond",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14588": {
+  "abstract": "Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential softening. Finite-temperature configurations reduce this softening and are obtained either by rattling the atoms at random or by selecting snapshots from millions of molecular dynamics (MD) steps. In this work, we show that MD sampling can be replaced by a single configuration per material, which we generate with the one-shot frozen-phonon method. The atoms of each material are displaced along all phonon modes at once, at a temperature set from its own phonon spectrum. Using this method, we construct the FiTPES dataset and train a MACE model on it from scratch. To illustrate its use in materials discovery, we test the model on unrelaxed structures from the generative model MatterGen and compare it with the MatPES model, a model fine-tuned on MD-sampled configurations. We find that both models are of comparable accuracy for energies, forces and stresses, relax most structures to the DFT minimum and reproduce DFT vibrational frequencies. The FiTPES model reaches this accuracy after training from scratch on a single configuration per material, which enables the fast generation of training data for uMLIPs.",
+  "authors": [
+   "Abhishek Ojha",
+   "Hafijullah Rajaullah Khan",
+   "Shubham Sharma",
+   "Michael Wolloch",
+   "Ferenc Karsai",
+   "Martijn Marsman",
+   "Georg Kresse",
+   "Martin Schlipf",
+   "Sudarshan Vijay"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Abhishek Ojha",
+  "pdf_url": "http://arxiv.org/pdf/2612.14588",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14783": {
+  "abstract": "Titanium aluminum nitride (Ti-Al-N) films are a suitable solution for protecting materials from corrosion and erosion. Crystalline (fcc) Ti-Al-N thin films are among the best films used for this purpose due to their high hardness and excellent oxidation resistance. However, these functional properties improve with increasing perfection of the crystalline structure. Here, the atom-by-atom growth of Ti-Al-N films has been reproduced by molecular dynamics simulations in a wide range of elemental compositions and energies and angles of incidence of arriving atoms. We focus on the optimum conditions for low-temperature (re)nucleation and uninterrupted growth of fcc rocksalt crystals (Ti-rich compositions) and wurtzite crystals (Al-rich compositions). We find particularly complex dependencies on the energy with multiple thresholds for individual atomic-scale processes, as well as dependencies of these threshold energies on the composition. The results help to define pathways for the preparation of technologically important Ti Al-N of maximum quality under industry-friendly low-temperature conditions.",
+  "authors": [
+   "Hassan Ataalite",
+   "Jiri Houska"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Hassan Ataalite",
+  "pdf_url": "http://arxiv.org/pdf/2612.14783",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "corrosion",
+   "molecular-dynamics"
+  ],
+  "title": "Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.14814": {
+  "abstract": "VQViP is an integrated graphical platform developed for atomic structure Visualization, computational data analysis, and scientific Plotting of VASP and Quantum ESPRESSO calculations. The software employs a modular architecture that separates computational data extraction and numerical processing from graphical representation, enabling independent post-processing without requiring the original simulation packages to be installed. Atomic structures can be visualized using ball-and-stick and polyhedral representations, with facilities for atomic coordinate editing, lattice manipulation, supercell construction, and geometrical measurements. Three-dimensional (3D) visualization is implemented through the native CPU-based rendering engine, Kathir, which combines analytic ray casting and triangle rasterization for rendering atomic structures, coordination polyhedra, volumetric isosurfaces, and bond-aligned orbital geometries. The scientific plotting framework supports TDOS and PDOS, electronic band structures, phonon dispersion, nudged elastic band energy profiles, ab initio molecular dynamics trajectories, and mechanical properties. Computational output files and preprocessed numerical datasets can be directly imported for graphical analysis, with Fermi-level referencing for electronic structure calculations. Individual graphical elements, including axes, curves, legends, labels, tick marks, and fonts, can be interactively modified through the graphical user interface. Multiple scientific plots and structural images can be arranged within a common figure composition environment for high-resolution graphical export. By integrating atomic-scale visualization, computational data analysis, and customizable scientific plotting, VQViP provides a unified platform for the interpretation and publication-quality graphical representation of first-principles simulation results.",
+  "authors": [
+   "Rajkamal Anand"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "15 pages, 6 figures",
+  "first_author": "Rajkamal Anand",
+  "pdf_url": "http://arxiv.org/pdf/2612.14814",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics",
+   "neb"
+  ],
+  "title": "VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15024": {
+  "abstract": "Molecular dynamics (MD) simulations are the main source of obstacle strengths for crystal plasticity and dislocation dynamics models of irradiated tungsten, yet published critical stresses for nominally similar obstacles differ by factors of four or more. We ask how much of a reported MD obstacle strength reflects the obstacle and how much the simulation. We compiled 869 critical resolved shear stresses from 23 MD studies of W with their full simulation setups, and added controlled simulations of 2 and 3 nm voids with three interatomic potentials and two strain rates. As reported, void and bubble strengths show no relation to size ($R^2$ = 0.05); Bacon-Kocks-Scattergood normalisation by the line length collapses them onto one line ($R^2$ = 0.78, slope 0.21, 95% interval 0.15-0.25). The remaining offsets are systematic by study (-21% to +24%), and the controlled runs show that common setup choices produce offsets of this size: the critical stress is rate-independent between $10^7$ and $10^8$ s$^{-1}$ but the friction stress is not; reading the raw rather than time-averaged peak adds about 200 MPa; and changing the potential lowers the strength of the same void by up to 23%. A machine-learning model trained on the literature cannot predict a study's offset from its setup, so controlled calibration is needed. We propose a correction to a common reference, a normalised obstacle strength that maps onto the dispersed-barrier coefficient, and a reporting checklist, and release the curated database.",
+  "authors": [
+   "Suchandrima Das"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Suchandrima Das",
+  "pdf_url": "http://arxiv.org/pdf/2612.15024",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "How much of a simulated obstacle strength is the simulation? Setup bias in molecular dynamics of dislocation defect interactions in tungsten",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15054": {
+  "abstract": "This work investigates entropy changes of an electrified Pt(111)/water interface via bias- and temperature-dependent molecular dynamics simulations using the machine-learned potential RAZOR. The entropy is assessed via a direct temperature-derivative and a fluctuation-based route. Both methods independently place the entropy maximum at negative charge, in good agreement with experimental findings. Contrary to prevailing views which consider dipolar disorder, we identify hindered translational motion towards more positive biases as the cause behind maximum entropies at negative charge.",
+  "authors": [
+   "Antonia Gerstenberg",
+   "Nicolas Bergmann",
+   "Karsten Reuter",
+   "Nicolas G. Hörmann"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Antonia Gerstenberg",
+  "pdf_url": "http://arxiv.org/pdf/2612.15054",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "explicit-solvation",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Hindered Translation Dominates Entropy Changes in Laser-Induced Temperature-Jump Measurements at Pt(111) Electrodes",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15193": {
+  "abstract": "Foundation machine-learned interatomic potentials (MLIPs), trained on large first-principles (FP) datasets, are often described as enabling near-FP accuracy at a fraction of their computational cost. While modern MLIPs have clustered on standard benchmarks of FP energies and forces, their performance has not been systematically demonstrated on thermophysical properties such as phase and adsorption equilibria, which are known to be sensitive to small errors in the potential. Here, we report the vapor-liquid coexistence curves of methane and water and the isotherms of water adsorption in a flexible, all-silica MFI zeolite calculated with Gibbs ensemble and grand canonical Monte Carlo simulations for various variants of the MACE and DeepMD MLIPs. None of the models match the accuracy of classical force fields in predicting the experimental coexistence properties. MACE-OFF-24, which was trained to the wB97M-D3(BJ) level of theory using a subset of the SPICE2 dataset, predicts the critical temperatures of methane and water within 20 K but overestimates their critical densities by more than 20%. DPA-2.4-7M predicts a critical temperature nearly 100 K too low for methane (using the SPICE2 head) and 70 K too high for water (using the H2O_PD head). Similarly, the adsorption isotherms of water in MFI are shifted to higher fugacities by about two orders of magnitude for MACE-MH-1 and DPA-2.4-7M (both trained on the OMat24 dataset) and to lower fugacities by a factor of 3 -- 4 for MACE-MH-1 (trained on the MatPES r2SCAN crystal dataset). Dispersion corrections shift the pore-filling step to pressures lower than experiments by 1 -- 2 orders of magnitude and saturation loadings about 50% too high. These results highlight the importance of accurate dispersive and other long-range interactions in reproducing phase equilibria properties and point to directions of improvement for future MLIP development.",
+  "authors": [
+   "Aditya Karande",
+   "Ping Yang",
+   "Peng Bai"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Aditya Karande",
+  "pdf_url": "http://arxiv.org/pdf/2612.15193",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "ab-initio",
+   "adsorption",
+   "mace",
+   "mlip",
+   "water-adsorption"
+  ],
+  "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15403": {
+  "abstract": "Laser spectroscopy of the thorium-229 nuclear transition in calcium fluoride crystals revealed two dominant defect sites, termed O- and D-center, with vastly different characteristics. While the D-center linewidths are consistent with strain-induced inhomogeneous broadening, the microscopic configuration and broadening mechanism of the dominant O-center remained elusive. Here we show that it consists of a single thorium substituting for calcium, fully charge compensated by two additional fluorides, in a $C_{3v}$ point group symmetric arrangement. Laser spectroscopy performed at elevated temperatures shows that thermal motion of fluorines in the cubic environment averages the electric field gradient to zero and narrows the nuclear quadrupole structure to a single spectroscopic line. We illustrate the dynamical narrowing by operating a nuclear clock on the O-center at up to 473 K (200 °C) crystal temperature. With decreasing temperature, the line broadens until it becomes too broad to detect. Below about 110 K, the defect configuration freezes and the characteristic quadrupole spectrum emerges, determined by a static electric field gradient with $V_{zz} = -77.2(5)$ V/Å$^2$ and an asymmetry $η= 0.027(10)$, consistent with the axial symmetry of the $C_{3v}$ center. A single rate law describes both the broadening and the narrowing, with an activation energy of $132 \\pm 8$ meV (statistical) $\\pm 10$ meV (systematic), in agreement with density functional theory simulations. This work establishes thorium-229 nuclear laser spectroscopy for studies of dynamical properties of solid-state defect systems.",
+  "authors": [
+   "Martin Pimon",
+   "Ira Morawetz",
+   "Felix Schneider",
+   "Luca Toscani De Col",
+   "Niklas Sempelmann",
+   "Anna-Sophie Berger",
+   "Michael Bartokos",
+   "Oliver Hale",
+   "Sebastian Lahs",
+   "Fabian Schaden",
+   "Kjeld Beeks",
+   "Andreas Grüneis",
+   "Thorsten Schumm",
+   "Xu-Fei Yin",
+   "Pengfei Wang",
+   "Jinming Liu",
+   "Hanlin Wang",
+   "Zhouzhi Tan",
+   "Xuan Fan",
+   "Zixuan Li",
+   "Chengrun Leng",
+   "Mingxuan Zhang",
+   "Han-Ning Dai",
+   "Zhiqiang Zhang",
+   "Jian-Wei Pan",
+   "Yu-Ao Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "15 pages, 6 figures, 2 tables",
+  "first_author": "Martin Pimon",
+  "pdf_url": "http://arxiv.org/pdf/2612.15403",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-09",
+  "tags": [
+   "density-functional-theory",
+   "surface-defects"
+  ],
+  "title": "Thermal collapse and dynamical narrowing of a Th-229 nuclear clock transition in Calcium Fluoride",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
  }
 }
