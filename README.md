@@ -1,8 +1,8 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 
 > Top 50 most recent papers per topic. For full filtering by date or tag, see [GitHub Pages](./docs/).
 
-**Total corpus:** 3675 papers across 26 months.
+**Total corpus:** 3683 papers across 26 months.
 
 <details>
   <summary>Table of Contents</summary>
@@ -110,12 +110,13 @@
 |**2025-07-09**|**High Proton Conductivity of HxWO3 at Intermediate Temperatures: Unlocking Its Application as a Mixed Ionic-Electronic Conductor**|Rantaro Matsuo et al.|[2507.06488](http://arxiv.org/abs/2507.06488)|[md](abstracts/2507.06488.md)|
 |**2025-06-30**|**Mechanisms and Stability of Li Dynamics in Amorphous Li-Ti-P-S-Based Mixed Ionic-Electronic Conductors: A Machine Learning Molecular Dynamics Study**|Selva Chandrasekaran Selvaraj et al.|[2506.11199](http://arxiv.org/abs/2506.11199)|[md](abstracts/2506.11199.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Sulfide Electrocatalysts
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-09**|**The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation**|Martina Baratella et al.|[2612.15672](http://arxiv.org/abs/2612.15672)|[md](abstracts/2612.15672.md)|
 |**2026-11-20**|**Axial Thermal Transport in Transition Metal Chalcogenide Nanowires from Machine-Learning Molecular Dynamics Simulations**|Wenwu Jiang et al.|[2611.27103](http://arxiv.org/abs/2611.27103)|[md](abstracts/2611.27103.md)|
 |**2026-11-17**|**Mechanically induced self-propagating reactions within the realm of mechanochemistry: Fundamentals, overview, in situ monitoring and perspectives**|Imelda Octa Tampubolon et al.|[2611.22840](http://arxiv.org/abs/2611.22840)|[md](abstracts/2611.22840.md)|
 |**2026-11-02**|**Piezogyration and elastogyration in ternary chalcopyrites from first principles**|Asier Zabalo et al.|[2611.03365](http://arxiv.org/abs/2611.03365)|[md](abstracts/2611.03365.md)|
@@ -165,14 +166,14 @@
 |**2025-12-30**|**Selective Amplification of the Topological Hall Signal in Cr$_2$Te$_3$: The Role of Molecular Exchange Coupling**|Suman Mundlia et al.|[2512.24011](http://arxiv.org/abs/2512.24011)|[md](abstracts/2512.24011.md)|
 |**2025-12-29**|**Kinetically accessible 1D magnetic chains of transition-metal chalcogenides and halides on van der Waals surfaces**|Canbo Zong et al.|[2507.10370](http://arxiv.org/abs/2507.10370)|[md](abstracts/2507.10370.md)|
 |**2025-12-22**|**Orbital-related gyrotropic responses in Cu$_2$WSe$_4$ and chirality indicator**|Kazuki Nakazawa et al.|[2512.16387](http://arxiv.org/abs/2512.16387)|[md](abstracts/2512.16387.md)|
-|**2025-12-16**|**Fully Compensated Ferrimagnetic Properties of (Cr,Fe)S Compound with a Pyrrhotite-type Structure**|Weida Yin et al.|[2512.14129](http://arxiv.org/abs/2512.14129)|[md](abstracts/2512.14129.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Electrochemical Interfaces and Solvation
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**Enhanced superconductivity at KTaO3 interfaces with manganite buffer layers**|Zhengshuai Yang et al.|[2612.16155](http://arxiv.org/abs/2612.16155)|[md](abstracts/2612.16155.md)|
 |**2026-12-09**|**VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations**|Rajkamal Anand|[2612.14814](http://arxiv.org/abs/2612.14814)|[md](abstracts/2612.14814.md)|
 |**2026-12-08**|**Ligand-Dependent Stability and ORR/OER Activity of Single-Layer Metal-Organic Frameworks**|Walter Orellana|[2612.13619](http://arxiv.org/abs/2612.13619)|[md](abstracts/2612.13619.md)|
 |**2026-12-07**|**Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits**|Yosep Park et al.|[2612.10416](http://arxiv.org/abs/2612.10416)|[md](abstracts/2612.10416.md)|
@@ -222,9 +223,8 @@
 |**2026-10-01**|**Distinguishing sodium-ion penetration and sustained transport in realistic hard carbon nanostructures**|Carolina Cruz-Cardona et al.|[2610.02411](http://arxiv.org/abs/2610.02411)|[md](abstracts/2610.02411.md)|
 |**2026-09-24**|**A System-Independent Metadynamics Strategy for Reactive Training Data: Application to Gas-Phase Organic Reactions**|Wanrun Jiang et al.|[2609.29105](http://arxiv.org/abs/2609.29105)|[md](abstracts/2609.29105.md)|
 |**2026-09-23**|**SoLiD26: A First Principles Solid-Liquid Interface Dataset for Machine-learned Interatomic Potentials**|Jonas Busk et al.|[2609.28013](http://arxiv.org/abs/2609.28013)|[md](abstracts/2609.28013.md)|
-|**2026-09-23**|**A kinetic model of electron transfer at the electrode-electrolyte interface: Statistical mechanics and electrochemical aspects**|Diego Veloza-Diaz et al.|[2609.28768](http://arxiv.org/abs/2609.28768)|[md](abstracts/2609.28768.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Ion Transport, Gradients, and Membranes
 
@@ -281,7 +281,7 @@
 |**2026-09-10**|**Functionalization-Driven Charge Redistribution Enabling Ultra-High-Capacity V2B MBene Anode for Li/Na ion batteries: A First-Principles study**|Shaiokh Bin Abi et al.|[2609.12166](http://arxiv.org/abs/2609.12166)|[md](abstracts/2609.12166.md)|
 |**2026-09-04**|**Operando imaging of intercalation memory in MXenes**|Franz Groebmeyer et al.|[2609.04977](http://arxiv.org/abs/2609.04977)|[md](abstracts/2609.04977.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Redox and Autocatalytic Electrochemical Networks
 
@@ -338,7 +338,7 @@
 |**2026-08-21**|**Sulfur-rich Spirofluorene-Bridged N Heterotriangulene Redox-Active Polymers**|Angelina Jocic et al.|[2608.21037](http://arxiv.org/abs/2608.21037)|[md](abstracts/2608.21037.md)|
 |**2026-08-14**|**Multidimensional Design of Metal-Nitrogen-Carbon Electrocatalysts for Direct Propylene Epoxidation**|Songbo Ye et al.|[2608.14351](http://arxiv.org/abs/2608.14351)|[md](abstracts/2608.14351.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Mineral Surfaces and Geochemistry
 
@@ -395,12 +395,14 @@
 |**2025-03-17**|**Tectonics controls hydration-induced rheological heterogeneities in ultraslow-spread oceanic lithospheres**|Leila Mezri et al.|[2503.13765](http://arxiv.org/abs/2503.13765)|[md](abstracts/2503.13765.md)|
 |**2025-03-11**|**Dissolution kinetics of iron sulfide minerals in alkaline solutions**|Zhanzhao Li et al.|[2503.08763](http://arxiv.org/abs/2503.08763)|[md](abstracts/2503.08763.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Atomistic Modeling of Sulfides and Minerals
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$**|Muhammad Arief Mulyana et al.|[2612.17003](http://arxiv.org/abs/2612.17003)|[md](abstracts/2612.17003.md)|
+|**2026-12-10**|**Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark**|Gabriel S. Gusmão et al.|[2612.17205](http://arxiv.org/abs/2612.17205)|[md](abstracts/2612.17205.md)|
 |**2026-12-09**|**Theory of STM-Induced Hydrogen Desorption from Diamond**|Lachlan Oberg et al.|[2612.14339](http://arxiv.org/abs/2612.14339)|[md](abstracts/2612.14339.md)|
 |**2026-12-09**|**Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations**|Hassan Ataalite et al.|[2612.14783](http://arxiv.org/abs/2612.14783)|[md](abstracts/2612.14783.md)|
 |**2026-12-09**|**VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations**|Rajkamal Anand|[2612.14814](http://arxiv.org/abs/2612.14814)|[md](abstracts/2612.14814.md)|
@@ -432,6 +434,7 @@
 |**2026-12-03**|**Point Defects in L10 FePt: Impact on Structure, Magnetic Moment and Magnetic Anisotropy**|Olle Heinonen et al.|[2612.05818](http://arxiv.org/abs/2612.05818)|[md](abstracts/2612.05818.md)|
 |**2026-12-03**|**Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids**|Shanshan Wang et al.|[2612.06242](http://arxiv.org/abs/2612.06242)|[md](abstracts/2612.06242.md)|
 |**2026-12-03**|**Conducting electrodes in neural classical density functional theory**|Dominic P. W. Thomas et al.|[2612.06648](http://arxiv.org/abs/2612.06648)|[md](abstracts/2612.06648.md)|
+|**2026-12-03**|**Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials**|Moin Uddin Maruf et al.|[2612.15586](http://arxiv.org/abs/2612.15586)|[md](abstracts/2612.15586.md)|
 |**2026-12-02**|**Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation**|Stefano Paolo Villani et al.|[2612.03238](http://arxiv.org/abs/2612.03238)|[md](abstracts/2612.03238.md)|
 |**2026-12-02**|**MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors**|Pavel Maslov et al.|[2612.03837](http://arxiv.org/abs/2612.03837)|[md](abstracts/2612.03837.md)|
 |**2026-12-02**|**Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function**|Preeti Sharma et al.|[2612.03934](http://arxiv.org/abs/2612.03934)|[md](abstracts/2612.03934.md)|
@@ -448,18 +451,17 @@
 |**2026-11-25**|**Foundation interatomic potentials capture structural disorder in metallic glasses**|Dario Massa et al.|[2611.34156](http://arxiv.org/abs/2611.34156)|[md](abstracts/2611.34156.md)|
 |**2026-11-25**|**Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics**|Joakim Stenborg et al.|[2611.34565](http://arxiv.org/abs/2611.34565)|[md](abstracts/2611.34565.md)|
 |**2026-11-24**|**First-principles phase diagram of monolayer CrS$_2$ polymorphs under biaxial strain and its sensitivity to the Hubbard U parameter**|Rashmi Ranjan Routaray et al.|[2611.32265](http://arxiv.org/abs/2611.32265)|[md](abstracts/2611.32265.md)|
-|**2026-11-24**|**Modulations of the photoswitching performances of azobenzene-based molecular devices by the π-conjugated spacers**|Laurette-Apolline Jerro et al.|[2611.32611](http://arxiv.org/abs/2611.32611)|[md](abstracts/2611.32611.md)|
-|**2026-11-24**|**Comparative Molecular Dynamics Study of Initial Oxide Film Growth on Al, Mg, and Ti Using a Universal Neural Network Potential**|Yoyo Hinuma et al.|[2611.32659](http://arxiv.org/abs/2611.32659)|[md](abstracts/2611.32659.md)|
-|**2026-11-24**|**Lattice Thermal Conductivity of MgO and the MgSiO$_3$ Polymorphs Bridgmanite and Post-Perovskite at Lower-Mantle Conditions Using Fine-Tuned MACE Potentials**|Amrendra Kumar Tiwari et al.|[2611.32761](http://arxiv.org/abs/2611.32761)|[md](abstracts/2611.32761.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Machine-Learned Potentials for Sulfides and Minerals
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials**|Oskar G. Soulas et al.|[2612.15932](http://arxiv.org/abs/2612.15932)|[md](abstracts/2612.15932.md)|
 |**2026-12-09**|**Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials**|Abhishek Ojha et al.|[2612.14588](http://arxiv.org/abs/2612.14588)|[md](abstracts/2612.14588.md)|
 |**2026-12-09**|**Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials**|Aditya Karande et al.|[2612.15193](http://arxiv.org/abs/2612.15193)|[md](abstracts/2612.15193.md)|
+|**2026-12-09**|**A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction**|Linda Ungerboeck et al.|[2612.15846](http://arxiv.org/abs/2612.15846)|[md](abstracts/2612.15846.md)|
 |**2026-12-06**|**Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal**|Abibat Adekoya-Olowofela et al.|[2612.09268](http://arxiv.org/abs/2612.09268)|[md](abstracts/2612.09268.md)|
 |**2026-12-05**|**DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation**|Andrey Okhotin et al.|[2612.09074](http://arxiv.org/abs/2612.09074)|[md](abstracts/2612.09074.md)|
 |**2026-12-04**|**Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite**|Hossein Vahid et al.|[2612.07846](http://arxiv.org/abs/2612.07846)|[md](abstracts/2612.07846.md)|
@@ -506,10 +508,8 @@
 |**2026-11-11**|**Are Scaling Laws of Universal MLIPs Universal?**|Theo Keane et al.|[2611.15603](http://arxiv.org/abs/2611.15603)|[md](abstracts/2611.15603.md)|
 |**2026-11-11**|**Brute-force molecular dynamics simulation of aging in amorphous Ge$_2$Sb$_2$Te$_5$**|Elisa Petroni et al.|[2611.15664](http://arxiv.org/abs/2611.15664)|[md](abstracts/2611.15664.md)|
 |**2026-11-11**|**Atomistic simulations of electrochemical systems with machine learning potentials**|Marialore Sulpizi et al.|[2611.15939](http://arxiv.org/abs/2611.15939)|[md](abstracts/2611.15939.md)|
-|**2026-11-10**|**Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials**|Zain Ul Abideen et al.|[2611.13898](http://arxiv.org/abs/2611.13898)|[md](abstracts/2611.13898.md)|
-|**2026-11-09**|**Ab Initio Molecular Dynamics-Guided Machine-Learning Potentials for Mapping Nitric Oxide Interactions with Oxygen-Covered Graphite**|Yaideny Rodriguez Linares et al.|[2611.12573](http://arxiv.org/abs/2611.12573)|[md](abstracts/2611.12573.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Sulfidation, Phase Stability, and Corrosion
 
@@ -566,7 +566,7 @@
 |**2026-09-03**|**Gd-4f Exchange Splitting and Mo-4d Crystal-Field Redistribution in Gd/W Co-doped La2Mo2O9: A DFT+U Study**|Amogh U. Lanjewar et al.|[2609.03717](http://arxiv.org/abs/2609.03717)|[md](abstracts/2609.03717.md)|
 |**2026-09-01**|**Phase Switchable Photocatalytic Water Splitting via a Paraelectric-Ferroelectric Transition in Zr2Ge2S6 Monolayer: A Comprehensive Theoretical Insights**|Jubair Hossan Abir et al.|[2609.00724](http://arxiv.org/abs/2609.00724)|[md](abstracts/2609.00724.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Aqueous Chemistry and Solvation
 
@@ -623,12 +623,13 @@
 |**2026-04-28**|**Interplay of ion availability and mobility in the loss of cation selectivity for CaCl\textsubscript{2} in negatively charged nanopores: molecular dynamics using scaled-charge models**|Salman Shabbir et al.|[2602.10600](http://arxiv.org/abs/2602.10600)|[md](abstracts/2602.10600.md)|
 |**2026-04-28**|**DFT-assisted natural abundance 13C zero-field NMR via optical magnetometry**|Blake Andrews et al.|[2604.26071](http://arxiv.org/abs/2604.26071)|[md](abstracts/2604.26071.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Origin of Life and Prebiotic Mineral Catalysis
 
 |Publish Date|Title|Authors|arXiv|Abstract|
 |---|---|---|---|---|
+|**2026-12-10**|**The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections**|J. Stadler et al.|[2612.17295](http://arxiv.org/abs/2612.17295)|[md](abstracts/2612.17295.md)|
 |**2026-12-04**|**Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks**|Zhenyu Cai et al.|[2612.08202](http://arxiv.org/abs/2612.08202)|[md](abstracts/2612.08202.md)|
 |**2026-12-04**|**Quaoar's Shape and Gravity: Constraints on Differentiation and Nonhydrostatic Support**|Csaba Kiss et al.|[2612.08295](http://arxiv.org/abs/2612.08295)|[md](abstracts/2612.08295.md)|
 |**2026-11-25**|**The Price of Quantum Advantage in Computational Chemistry**|Haejung Koh et al.|[2611.34889](http://arxiv.org/abs/2611.34889)|[md](abstracts/2611.34889.md)|
@@ -678,9 +679,8 @@
 |**2026-05-23**|**White dwarf planetary systems in the ultraviolet**|Jamie Williams et al.|[2605.26152](http://arxiv.org/abs/2605.26152)|[md](abstracts/2605.26152.md)|
 |**2026-05-20**|**Microwave-Stimulated Serpentinization of Olivine for Geological Hydrogen Production**|Ansan Pokharel et al.|[2605.21790](http://arxiv.org/abs/2605.21790)|[md](abstracts/2605.21790.md)|
 |**2026-05-15**|**Could life have been transferred from Mars to Earth? Laboratory and computational simulations of Martian ejecta**|Gregory M. Davis et al.|[2605.15595](http://arxiv.org/abs/2605.15595)|[md](abstracts/2605.15595.md)|
-|**2026-05-14**|**Effect of startup modes on cold start performance of PEM fuel cells with different cathode flow fields**|Wenzhe Zhang et al.|[2605.14951](http://arxiv.org/abs/2605.14951)|[md](abstracts/2605.14951.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:DFT water, defects
 
@@ -697,7 +697,7 @@
 |**2025-01-27**|**Strongly correlated states of transition metal spin defects: the case of an iron impurity in aluminum nitride**|Leon Otis et al.|[2501.16280](http://arxiv.org/abs/2501.16280)|[md](abstracts/2501.16280.md)|
 |**2024-11-27**|**GPU-Accelerated Solution of the Bethe-Salpeter Equation for Large and Heterogeneous Systems**|Victor Wen-zhe Yu et al.|[2409.15116](http://arxiv.org/abs/2409.15116)|[md](abstracts/2409.15116.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Adsorption and Ion Transport
 
@@ -727,7 +727,7 @@
 |**2024-12-07**|**Recent advances in hydrogen production using sulfide-based photocatalysts**|Suresh Chandra Baral et al.|[2412.05658](http://arxiv.org/abs/2412.05658)|[md](abstracts/2412.05658.md)|
 |**2024-11-06**|**Single-domain imaging in topological insulator Bi2Te3 thin films**|David H. Yi et al.|[2410.21735](http://arxiv.org/abs/2410.21735)|[md](abstracts/2410.21735.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:neural network potentials
 
@@ -745,7 +745,7 @@
 |**2025-01-29**|**Accuracy of Charge Densities in Electronic Structure Calculations**|Moritz Gubler et al.|[2410.17866](http://arxiv.org/abs/2410.17866)|[md](abstracts/2410.17866.md)|
 |**2024-11-01**|**Machine Learning Potentials for Heterogeneous Catalysis**|Amir Omranpour et al.|[2411.00720](http://arxiv.org/abs/2411.00720)|[md](abstracts/2411.00720.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:ACE potentials
 
@@ -765,7 +765,7 @@
 |**2024-11-06**|**Charge-constrained Atomic Cluster Expansion**|Matteo Rinaldi et al.|[2411.04062](http://arxiv.org/abs/2411.04062)|[md](abstracts/2411.04062.md)|
 |**2024-11-05**|**Adaptive-precision potentials for large-scale atomistic simulations**|David Immel et al.|[2411.03002](http://arxiv.org/abs/2411.03002)|[md](abstracts/2411.03002.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Atomistic Modeling of Sulfides
 
@@ -822,7 +822,7 @@
 |**2025-03-01**|**Post-Transition Metal Sn-Based Chalcogenide Perovskites: A Promising Lead-Free and Transition Metal Alternative for Stable, High-Performance Photovoltaics**|Surajit Adhikari et al.|[2409.16657](http://arxiv.org/abs/2409.16657)|[md](abstracts/2409.16657.md)|
 |**2025-02-27**|**Electronic Structure, mass fluctuation, and Localized Bond Properties of two-dimensional double-layer transition metal chalcogenide MX$_2$ (M = Mo, W; X = S, Se, Te) Calculated Based on Density Functional Theory and BBC model**|Yaorui Tan et al.|[2412.00792](http://arxiv.org/abs/2412.00792)|[md](abstracts/2412.00792.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:AIMD, proton transfer
 
@@ -831,7 +831,7 @@
 |**2025-11-18**|**Resolving the Nature of the Lowest-Frequency Raman Mode of Liquid Water**|Florian Pabst et al.|[2511.14940](http://arxiv.org/abs/2511.14940)|[md](abstracts/2511.14940.md)|
 |**2024-11-20**|**When Theory Meets Experiment: What Does it Take to Accurately Predict $^1$H NMR Dipolar Relaxation Rates in Neat Liquid Water from Theory?**|Dietmar Paschek et al.|[2411.12545](http://arxiv.org/abs/2411.12545)|[md](abstracts/2411.12545.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:ENVIRON, Quantum-ESPRESSO solvation
 
@@ -841,7 +841,7 @@
 |**2025-10-08**|**Coupling all-electron full-potential density functional theory with grid-based continuum embeddings**|Jakob Filser et al.|[2507.17672](http://arxiv.org/abs/2507.17672)|[md](abstracts/2507.17672.md)|
 |**2024-11-26**|**Density-Functionalized QM/MM Delivers Chemical Accuracy For Solvated Systems**|Xin Chen et al.|[2411.17844](http://arxiv.org/abs/2411.17844)|[md](abstracts/2411.17844.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:metadynamics, AIMD
 
@@ -854,7 +854,7 @@
 |**2025-04-03**|**The need to implement FAIR principles in biomolecular simulations**|Rommie Amaro et al.|[2407.16584](http://arxiv.org/abs/2407.16584)|[md](abstracts/2407.16584.md)|
 |**2024-12-10**|**From Biased to Unbiased Dynamics: An Infinitesimal Generator Approach**|Timothée Devergne et al.|[2406.09028](http://arxiv.org/abs/2406.09028)|[md](abstracts/2406.09028.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:MLIPs, water, free energy
 
@@ -872,7 +872,7 @@
 |**2024-12-19**|**Latent Ewald summation for machine learning of long-range interactions**|Bingqing Cheng|[2408.15165](http://arxiv.org/abs/2408.15165)|[md](abstracts/2408.15165.md)|
 |**2024-12-19**|**Learning charges and long-range interactions from energies and forces**|Dongjin Kim et al.|[2412.15455](http://arxiv.org/abs/2412.15455)|[md](abstracts/2412.15455.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Fe-Ni-S Mineral Surfaces
 
@@ -887,7 +887,7 @@
 |**2025-04-02**|**One-dimensional conduction channels in the correlated Mott NiS2 arising from obstructed Wannier charges**|Mikel Iraola et al.|[2504.02063](http://arxiv.org/abs/2504.02063)|[md](abstracts/2504.02063.md)|
 |**2024-12-07**|**Recent advances in hydrogen production using sulfide-based photocatalysts**|Suresh Chandra Baral et al.|[2412.05658](http://arxiv.org/abs/2412.05658)|[md](abstracts/2412.05658.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Sulfidation and Phase Stability
 
@@ -934,7 +934,7 @@
 |**2025-01-17**|**Phase and sulfur vacancy engineering in cadmium sulfide for boosting hydrogen production from catalytic plastic waste photoconversion**|Thanh Tam Nguyen et al.|[2501.10015](http://arxiv.org/abs/2501.10015)|[md](abstracts/2501.10015.md)|
 |**2024-12-07**|**Recent advances in hydrogen production using sulfide-based photocatalysts**|Suresh Chandra Baral et al.|[2412.05658](http://arxiv.org/abs/2412.05658)|[md](abstracts/2412.05658.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:MACE author
 
@@ -947,7 +947,7 @@
 |**2025-04-14**|**Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE**|Jesun Firoz et al.|[2504.10700](http://arxiv.org/abs/2504.10700)|[md](abstracts/2504.10700.md)|
 |**2024-12-21**|**BoostMD: Accelerating molecular sampling by leveraging ML force field features from previous time-steps**|Lars L. Schaaf et al.|[2412.18633](http://arxiv.org/abs/2412.18633)|[md](abstracts/2412.18633.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:PIMD, MLIPs, water
 
@@ -974,7 +974,7 @@
 |**2025-03-24**|**Fast and flexible long-range models for atomistic machine learning**|Philip Loche et al.|[2412.03281](http://arxiv.org/abs/2412.03281)|[md](abstracts/2412.03281.md)|
 |**2025-01-24**|**Adaptive energy reference for machine-learning models of the electronic density of states**|Wei Bin How et al.|[2407.01068](http://arxiv.org/abs/2407.01068)|[md](abstracts/2407.01068.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Machine-Learned Potentials for Sulfides
 
@@ -994,7 +994,7 @@
 |**2025-05-14**|**Copper delocalization leads to ultralow thermal conductivity in chalcohalide CuBiSeCl2**|Yuzhou Hao et al.|[2412.03976](http://arxiv.org/abs/2412.03976)|[md](abstracts/2412.03976.md)|
 |**2025-02-07**|**Octahedral tilt-driven phase transitions in BaZrS$_3$ chalcogenide perovskite**|Prakriti Kayastha et al.|[2411.14289](http://arxiv.org/abs/2411.14289)|[md](abstracts/2411.14289.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:prebiotic synthesis, RNA world
 
@@ -1003,7 +1003,7 @@
 |**2025-10-25**|**Diffusion-Driven Two-Stage Active Learning for Low-Budget Semantic Segmentation**|Jeongin Kim et al.|[2510.22229](http://arxiv.org/abs/2510.22229)|[md](abstracts/2510.22229.md)|
 |**2025-02-27**|**Uncertainty Herding: One Active Learning Method for All Label Budgets**|Wonho Bae et al.|[2412.20644](http://arxiv.org/abs/2412.20644)|[md](abstracts/2412.20644.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:GAP, MACE, ACE
 
@@ -1026,7 +1026,7 @@
 |**2025-03-12**|**A practical guide to machine learning interatomic potentials -- Status and future**|Ryan Jacobs et al.|[2503.09814](http://arxiv.org/abs/2503.09814)|[md](abstracts/2503.09814.md)|
 |**2025-02-07**|**Many-Body Coarse-Grained Molecular Dynamics with the Atomic Cluster Expansion**|Yangshuai Wang et al.|[2502.04661](http://arxiv.org/abs/2502.04661)|[md](abstracts/2502.04661.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:DFT catalysis, GPAW
 
@@ -1037,7 +1037,7 @@
 |**2025-04-16**|**Anharmonic infrared spectra of cationic pyrene and superhydrogenated derivatives**|Zeyuan Tang et al.|[2504.11898](http://arxiv.org/abs/2504.11898)|[md](abstracts/2504.11898.md)|
 |**2025-03-31**|**$Δ$-model correction of Foundation Model based on the models own understanding**|Mads-Peter Verner Christiansen et al.|[2502.21179](http://arxiv.org/abs/2502.21179)|[md](abstracts/2502.21179.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:M3GNet, CHGNet
 
@@ -1049,7 +1049,7 @@
 |**2025-03-06**|**A Foundational Potential Energy Surface Dataset for Materials**|Aaron D. Kaplan et al.|[2503.04070](http://arxiv.org/abs/2503.04070)|[md](abstracts/2503.04070.md)|
 |**2025-03-05**|**Materials Graph Library (MatGL), an open-source graph deep learning library for materials science and chemistry**|Tsz Wai Ko et al.|[2503.03837](http://arxiv.org/abs/2503.03837)|[md](abstracts/2503.03837.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:catalysis DFT, kinetic Monte Carlo
 
@@ -1062,7 +1062,7 @@
 |**2025-05-26**|**Machine Learning the Energetics of Electrified Solid/Liquid Interfaces**|Nicolas Bergmann et al.|[2505.19745](http://arxiv.org/abs/2505.19745)|[md](abstracts/2505.19745.md)|
 |**2025-03-10**|**Advancing our Understanding of Optoionic Effects for the Design of Solar Batteries: A Theoretical Perspective**|Matteo Rinaldi et al.|[2503.07460](http://arxiv.org/abs/2503.07460)|[md](abstracts/2503.07460.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:iron oxide / sulfide geochemistry
 
@@ -1071,7 +1071,7 @@
 |**2025-04-09**|**Data-Driven Insights into Rare Earth Mineralization: Machine Learning Applications Using Functional Material Synthesis Data**|Juejing Liu et al.|[2504.07007](http://arxiv.org/abs/2504.07007)|[md](abstracts/2504.07007.md)|
 |**2025-03-19**|**Molecular Insights into Yb(III) Speciation in Sulfate-Bearing Hydrothermal Fluids from X-ray Absorption Spectra Informed by ab initio Molecular Dynamics**|Xiaodong Zhao et al.|[2503.14816](http://arxiv.org/abs/2503.14816)|[md](abstracts/2503.14816.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:proton transport, MS-EVB
 
@@ -1080,7 +1080,7 @@
 |**2025-04-09**|**Adversarial Training for Dynamics Matching in Coarse-Grained Models**|Yihang Wang et al.|[2504.06505](http://arxiv.org/abs/2504.06505)|[md](abstracts/2504.06505.md)|
 |**2025-04-03**|**The need to implement FAIR principles in biomolecular simulations**|Rommie Amaro et al.|[2407.16584](http://arxiv.org/abs/2407.16584)|[md](abstracts/2407.16584.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:mineral-water interface DFT
 
@@ -1088,7 +1088,7 @@
 |---|---|---|---|---|
 |**2025-04-02**|**Revealing the Low Temperature Phase of FAPbI$_3$ using A Machine-Learned Potential**|Sangita Dutta et al.|[2503.23974](http://arxiv.org/abs/2503.23974)|[md](abstracts/2503.23974.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:prebiotic photochemistry, atmospheric chem
 
@@ -1098,7 +1098,7 @@
 |**2025-06-30**|**Prebiosignatures with the Habitable Worlds Observatory (HWO)**|Sukrit Ranjan et al.|[2507.00165](http://arxiv.org/abs/2507.00165)|[md](abstracts/2507.00165.md)|
 |**2025-04-05**|**Bioverse: Potentially Observable Exoplanet Biosignature Patterns Under the UV Threshold Hypothesis for the Origin of Life**|Martin Schlecker et al.|[2504.04261](http://arxiv.org/abs/2504.04261)|[md](abstracts/2504.04261.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:iron sulfide, mineral surfaces
 
@@ -1109,7 +1109,7 @@
 |**2025-04-24**|**The need for statistical physics in Africa: perspective and an illustration in drug delivery problems**|Mtabazi G. Sahini et al.|[2504.17452](http://arxiv.org/abs/2504.17452)|[md](abstracts/2504.17452.md)|
 |**2025-04-07**|**Realizing Scalable Chemical Vapour Deposition of Monolayer Graphene Films on Iron with Concurrent Surface Hardening by in situ Observations**|Bernhard Fickl et al.|[2504.05417](http://arxiv.org/abs/2504.05417)|[md](abstracts/2504.05417.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:ReaxFF, electrochemistry, CO2RR
 
@@ -1118,7 +1118,7 @@
 |**2025-07-05**|**OrbitAll: A Unified Quantum Mechanical Representation Deep Learning Framework for All Molecular Systems**|Beom Seok Kang et al.|[2507.03853](http://arxiv.org/abs/2507.03853)|[md](abstracts/2507.03853.md)|
 |**2025-05-09**|**Can electrostatic stresses affect charged water structures in weakly ionized plasmas?**|Efstratios M. Kritikos et al.|[2505.06429](http://arxiv.org/abs/2505.06429)|[md](abstracts/2505.06429.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:origin of life biochemistry, autotrophy
 
@@ -1128,7 +1128,7 @@
 |**2025-10-09**|**GTP before ATP: The energy currency at the origin of genes**|Natalia Mrnjavac et al.|[2403.08744](http://arxiv.org/abs/2403.08744)|[md](abstracts/2403.08744.md)|
 |**2025-06-09**|**Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy**|Yu Liu et al.|[2506.08073](http://arxiv.org/abs/2506.08073)|[md](abstracts/2506.08073.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:AIMD, proton transfer in water
 
@@ -1137,7 +1137,7 @@
 |**2026-04-20**|**Accuracy and Efficiency Benchmarks of Pretrained Machine Learning Potentials for Molecular Simulations**|Peter Eastman et al.|[2601.16331](http://arxiv.org/abs/2601.16331)|[md](abstracts/2601.16331.md)|
 |**2025-08-26**|**Two-dimensional electronic spectroscopy in the condensed phase using equivariant transformer accelerated molecular dynamics simulations**|Joseph Kelly et al.|[2503.22583](http://arxiv.org/abs/2503.22583)|[md](abstracts/2503.22583.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:vent geochemistry, pH gradients
 
@@ -1146,7 +1146,7 @@
 |**2025-08-14**|**Unraveling energy flow mechanisms in semiconductors by ultrafast spectroscopy: Germanium as a case study**|Grazia Raciti et al.|[2508.10544](http://arxiv.org/abs/2508.10544)|[md](abstracts/2508.10544.md)|
 |**2025-08-13**|**Phonon interference effects in GaAs-GaP superlattice nanowires**|Chaitanya Arya et al.|[2508.09556](http://arxiv.org/abs/2508.09556)|[md](abstracts/2508.09556.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:electrocatalysis DFT
 
@@ -1155,7 +1155,7 @@
 |**2025-10-28**|**Low-N Protein Activity Optimization with FolDE**|Jacob B. Roberts et al.|[2510.24053](http://arxiv.org/abs/2510.24053)|[md](abstracts/2510.24053.md)|
 |**2025-08-17**|**Investigating the Kinematics of Molecular Gas in Cometary Globule L1616**|Puja Porel et al.|[2508.12246](http://arxiv.org/abs/2508.12246)|[md](abstracts/2508.12246.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:vdW, ML force fields
 
@@ -1170,7 +1170,7 @@
 |**2025-11-26**|**AI4X Roadmap: Artificial Intelligence for the advancement of scientific pursuit and its future directions**|Stephen G. Dale et al.|[2511.20976](http://arxiv.org/abs/2511.20976)|[md](abstracts/2511.20976.md)|
 |**2025-10-23**|**aims-PAX: Parallel Active eXploration for the automated construction of Machine Learning Force Fields**|Tobias Henkes et al.|[2508.12888](http://arxiv.org/abs/2508.12888)|[md](abstracts/2508.12888.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:Grotthuss mechanism, AIMD
 
@@ -1180,7 +1180,7 @@
 |**2026-04-15**|**MolCryst-MLIPs: A Machine-Learned Interatomic Potentials Database for Molecular Crystals**|Adam Lahouari et al.|[2604.13897](http://arxiv.org/abs/2604.13897)|[md](abstracts/2604.13897.md)|
 |**2025-12-19**|**Automated Machine Learning Pipeline: Large Language Models-Assisted Automated Dataset Generation for Training Machine-Learned Interatomic Potentials**|Adam Lahouari et al.|[2509.21647](http://arxiv.org/abs/2509.21647)|[md](abstracts/2509.21647.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:prebiotic chemistry
 
@@ -1188,7 +1188,7 @@
 |---|---|---|---|---|
 |**2026-03-06**|**Global Abiotic Sulfur Cycling on Earth-like Terrestrial Planets**|Rafael Rianço-Silva et al.|[2603.06124](http://arxiv.org/abs/2603.06124)|[md](abstracts/2603.06124.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:JDFTx, electrochemistry-DFT, solvation
 
@@ -1196,7 +1196,7 @@
 |---|---|---|---|---|
 |**2026-04-01**|**Development of machine-learned interatomic potentials to predict structure, transport, and reactivity in platinum-based fuel cells**|Kamron Fazel et al.|[2505.01963](http://arxiv.org/abs/2505.01963)|[md](abstracts/2505.01963.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## via:author-whitelist:prebiotic CO2 fixation, autocatalysis
 
@@ -1204,4 +1204,4 @@
 |---|---|---|---|---|
 |**2026-05-07**|**Intermediate stages in the origin of metabolism at a phosphorylating hydrothermal vent**|Natalia Mrnjavac et al.|[2510.08410](http://arxiv.org/abs/2510.08410)|[md](abstracts/2510.08410.md)|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>

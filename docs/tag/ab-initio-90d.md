@@ -112,6 +112,12 @@ current_window: 90d
 <td><a href="http://arxiv.org/abs/2612.06242">2612.06242</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="active-learning-90d.html">active-learning</a> · <a href="aimd-90d.html">aimd</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="grotthuss-90d.html">grotthuss</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-02</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.03238.html">Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation</a></div><div class="paper-tags"><a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Stefano Paolo Villani et al.</td>
@@ -764,11 +770,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13939.html">Towards a Metal-Organic Framework with Pore-Confined Electrons</a></div><div class="paper-tags"><a href="adsorption-90d.html">adsorption</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
 <td>Julia H. Baratta et al.</td>
 <td><a href="http://arxiv.org/abs/2609.13939">2609.13939</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.13542.html">Local Response Theory of Electrified Interfaces from Screened Effective Charges</a></div><div class="paper-tags"><a href="electrochemical-interfaces-90d.html">electrochemical-interfaces</a></div></td>
-<td>Nicolas G. Hörmann et al.</td>
-<td><a href="http://arxiv.org/abs/2609.13542">2609.13542</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mace — 30d</h1>
-  <span class="paper-count">31 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <strong>30d</strong> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a></div></td>
+<td>Oskar G. Soulas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15932">2612.15932</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
@@ -26,6 +32,12 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15193.html">Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="adsorption-30d.html">adsorption</a> · <a href="mlip-30d.html">mlip</a> · <a href="water-adsorption-30d.html">water-adsorption</a></div></td>
 <td>Aditya Karande et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15193">2612.15193</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-09</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div></td>
+<td>Linda Ungerboeck et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-06</td>
@@ -194,11 +206,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.15603.html">Are Scaling Laws of Universal MLIPs Universal?</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="m3gnet-30d.html">m3gnet</a> · <a href="mlip-30d.html">mlip</a></div></td>
 <td>Theo Keane et al.</td>
 <td><a href="http://arxiv.org/abs/2611.15603">2611.15603</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-10</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.13898.html">Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="active-learning-30d.html">active-learning</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Zain Ul Abideen et al.</td>
-<td><a href="http://arxiv.org/abs/2611.13898">2611.13898</a></td>
 </tr>
 </tbody></table>

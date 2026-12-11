@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>solvation-thermodynamics — 360d</h1>
-  <span class="paper-count">18 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><a href="solvation-thermodynamics-7d.html">7d</a> <a href="solvation-thermodynamics-30d.html">30d</a> <a href="solvation-thermodynamics-90d.html">90d</a> <strong>360d</strong> <a href="solvation-thermodynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,11 +116,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2603.04651.html">Anomalous Ion Confinement Penalties and Giant Ion-Screening Effects in One-Dimensional Nanopores</a></div><div class="paper-tags"><a href="ion-water-interactions-360d.html">ion-water-interactions</a></div></td>
 <td>Kevin Leung</td>
 <td><a href="http://arxiv.org/abs/2603.04651">2603.04651</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13579.html">Machine-Learned Electrostatic Potentials for Accurate Hydration Free Energy Calculations</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Mathias Hilfiker et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13579">2512.13579</a></td>
 </tr>
 </tbody></table>

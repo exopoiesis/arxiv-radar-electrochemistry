@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>molecular-dynamics — all</h1>
-  <span class="paper-count">1047 papers</span>
+  <span class="paper-count">1048 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -116,6 +116,12 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06242.html">Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="aimd-all.html">aimd</a> · <a href="vacancies-all.html">vacancies</a></div></td>
 <td>Shanshan Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06242">2612.06242</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="active-learning-all.html">active-learning</a> · <a href="aimd-all.html">aimd</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="grotthuss-all.html">grotthuss</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>

@@ -16,6 +16,24 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15932.html">TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a></div></td>
+<td>Oskar G. Soulas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15932">2612.15932</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17003.html">Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$</a></div></td>
+<td>Muhammad Arief Mulyana et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17003">2612.17003</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17205.html">Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark</a></div></td>
+<td>Gabriel S. Gusmão et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17205">2612.17205</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14339.html">Theory of STM-Induced Hydrogen Desorption from Diamond</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Lachlan Oberg et al.</td>
@@ -152,6 +170,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.06648.html">Conducting electrodes in neural classical density functional theory</a></div><div class="paper-tags"><a href="electrochemical-interfaces-360d.html">electrochemical-interfaces</a></div></td>
 <td>Dominic P. W. Thomas et al.</td>
 <td><a href="http://arxiv.org/abs/2612.06648">2612.06648</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-03</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15586.html">Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="active-learning-360d.html">active-learning</a> · <a href="aimd-360d.html">aimd</a> · <a href="grotthuss-360d.html">grotthuss</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Moin Uddin Maruf et al.</td>
+<td><a href="http://arxiv.org/abs/2612.15586">2612.15586</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-02</td>
@@ -5132,29 +5156,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.14850.html">Kagome Topology in Two-Dimensional Noble-Metal Monolayers</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Carlos M. O. Bastos et al.</td>
 <td><a href="http://arxiv.org/abs/2512.14850">2512.14850</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13263.html">An End-to-End Neural Network Transceiver Design for OFDM System with FPGA-Accelerated Implementation</a></div></td>
-<td>Yi Luo et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13263">2512.13263</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13579.html">Machine-Learned Electrostatic Potentials for Accurate Hydration Free Energy Calculations</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="solvation-thermodynamics-360d.html">solvation-thermodynamics</a></div></td>
-<td>Mathias Hilfiker et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13579">2512.13579</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13843.html">CrSe_2 and CrTe_2 Monolayers as Efficient Air Pollutants Nanosensors</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
-<td>Hakkim Vovusha et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13843">2512.13843</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13930.html">Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="adsorption-360d.html">adsorption</a></div></td>
-<td>Samuel Rothfarb et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13930">2512.13930</a></td>
 </tr>
 </tbody></table>

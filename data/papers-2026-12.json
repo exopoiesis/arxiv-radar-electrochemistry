@@ -1877,5 +1877,246 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-09"
+ },
+ "2612.15586": {
+  "abstract": "Transition states and reaction barriers govern the rates of chemical transformations, yet they remain among the most difficult features of the potential energy surface (PES) for machine learning interatomic potentials (MLIPs) to reproduce. Trained mostly on near-equilibrium configurations, MLIPs tend to underestimate the energies of the distorted, bond-breaking and bond-forming structures that control reactivity. Here, we show that uncertainty-driven dynamics with active learning (UDD-AL), which biases molecular dynamics toward configurations on which an ensemble of MLIPs disagrees, efficiently generates the data needed to describe transition states. For Li$^+$ migration in the solid electrolyte Li$_3$OCl, MLIPs trained on ab initio molecular dynamics (AIMD) data underestimate the migration barrier unless trained at 700 K, whereas UDD-AL samples the relevant configurations even at 300 K, reducing the barrier error relative to density functional theory from 53.8% to 2.6% and improving the transition-state geometry. Selecting uncertain structures that are also diverse, through farthest point sampling, further reduces the number of active learning iterations required. For the deprotonation of benzotriazole (BTAH) on Cu(111), which couples proton transfer with Cu-N bond formation and molecular reorientation, the uncertainty bias alone is insufficient, but seeding the biased dynamics from images interpolated between reactant and product reproduces the barrier to within 0.05 eV with fewer training structures and iterations. The improved PES also yields MD trajectories that track AIMD more closely. These results show that UDD-AL mitigates the systematic softening of MLIPs and offers a data-efficient route to modeling reaction pathways and the PES away from equilibrium.",
+  "authors": [
+   "Moin Uddin Maruf",
+   "Sungmin Kim",
+   "Zeeshan Ahmad"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": "35 pages, 6 Figures + 13 pages of Supporting Information",
+  "first_author": "Moin Uddin Maruf",
+  "pdf_url": "http://arxiv.org/pdf/2612.15586",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-03",
+  "tags": [
+   "ab-initio",
+   "active-learning",
+   "aimd",
+   "density-functional-theory",
+   "grotthuss",
+   "molecular-dynamics"
+  ],
+  "title": "Learning Transition States and Reaction Barriers Efficiently through Uncertainty-Driven Dynamics with Machine Learning Interatomic Potentials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-03"
+ },
+ "2612.15672": {
+  "abstract": "We present the chemical characterisation of 17 targets observed within the Global Architecture of Planetary Systems (GAPS) programme for planet atmosphere studies and investigate what the stellar abundance ratios reveal about planet formation and composition. We analysed HARPS-N spectra to derive atmospheric parameters and abundances of C, N, O, Mg, Si, S, Ti, Fe, and Ni, with O also derived from the 7770 Å triplet in archival CARMENES spectra. Combined with previous GAPS analyses, they form a homogeneous sample of 55 stars; three representative stars were used as boundary conditions for population synthesis simulations. All stars with measured C and O have C/O < 0.8, indicating silicate-dominated solids in their discs, and 63% have Mg/Si > 1, indicating an olivine- and pyroxene-dominated mineralogy. [O/Fe], O/Si, and O/S decrease and C/O increases with total planetary mass, but these trends appear to weaken or vanish when the common dependence on [Fe/H] is controlled for, and do not appear significant without the young-star subsample. Comparing stellar and planetary C/O, N/O, and C/N for nine star-planet pairs gives qualitative indications of where and how the planetary envelopes were accreted, but uncertainties and the assumption that stellar N scales with O for some systems prevent firm conclusions. Simulations show that the stellar composition, together with the stellar and disc masses, sets the disc solids reservoir: richer reservoirs form giant planets more efficiently, with more super-Jovians and brown dwarfs, and poorer ones mainly sub-Jovians. Metallicity emerges as one of the dominant factors in the observed abundance-planet mass trends, while in the simulations the stellar composition acts together with the stellar and disc masses. The large star-to-star spread in abundance ratios shows that solar-scaled compositions are inadequate for modelling individual systems.",
+  "authors": [
+   "Martina Baratella",
+   "Katia Biazzo",
+   "Danai Polychroni",
+   "Diego Turrini",
+   "Aldo S. Bonomo",
+   "Silvano Desidera",
+   "Daniela Sicilia",
+   "Francesca Manni",
+   "Francesco Borsa",
+   "Valerio Nascimbeni",
+   "Elenia Pacetti",
+   "Eugenio Schisano",
+   "Paolo M. Simonetti",
+   "Stavro Lambrov Ivanovski",
+   "Gaetano Scandariato",
+   "Francesco Amadori",
+   "Giulia Piccinini",
+   "Andrea Bignamini",
+   "Salvatore Colombo",
+   "Adriano Ghedina",
+   "Rosario Cosentino"
+  ],
+  "categories": [
+   "astro-ph.SR",
+   "astro-ph.EP"
+  ],
+  "comment": "Accepted for publication in A&A, 18 pages in total, 14 figures",
+  "first_author": "Martina Baratella",
+  "pdf_url": "http://arxiv.org/pdf/2612.15672",
+  "primary_category": "astro-ph.SR",
+  "published": "2026-12-09",
+  "tags": [],
+  "title": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation",
+  "topics": [
+   "Sulfide Electrocatalysts"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15846": {
+  "abstract": "We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary controlled model, we compare four adaptation strategies--full fine-tuning, training from scratch, and two frozen-parameter variants--across diverse molecular domains and data regimes. We further conduct targeted validation experiments using the PaiNN-based HydraGNN GFM2026 and MACE-MP-0, including fresh-head adaptation, pretrained-decoder reuse, full fine-tuning, and LoRA. Our experiments reveal that transfer effectiveness depends strongly on the alignment between pretraining and downstream data distributions, as well as the downstream property, model architecture, adaptation strategy, and available training data. Within GFM2024, full fine-tuning generally provides the strongest performance and data-efficiency gains in well-aligned regimes, including optimized molecular structures and molecular-dynamics configurations, while providing more limited benefits for transition-state structures. However, the cross-model results show that these trends are not universal. GFM2024 performs best on the selected QM9 properties and atomization energy, whereas GFM2026 and MACE-MP-0 perform substantially better on MD17, and MACE-MP-0 performs best on Transition1x. These findings provide task-dependent guidance for selecting pretrained models and fine-tuning strategies for molecular property prediction.",
+  "authors": [
+   "Linda Ungerboeck",
+   "Arindam Chowdhury",
+   "Massimiliano Lupo Pasini",
+   "Prasanna Balaprakash"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG"
+  ],
+  "comment": "41 pages, including appendix",
+  "first_author": "Linda Ungerboeck",
+  "pdf_url": "http://arxiv.org/pdf/2612.15846",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-09",
+  "tags": [
+   "mace"
+  ],
+  "title": "A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-09"
+ },
+ "2612.15932": {
+  "abstract": "Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. With suitable training data, they can describe systems ranging from solvated proteins to interfaces and crystalline or disordered solids. However, even with a trained potential, the time and memory needed to evaluate forces at every step limit how far a simulation can reach. Here, we present TurboMACE, an inference engine for trained MACE potentials that allows rapid simulation of systems containing millions of atoms on a single GPU, vastly pushing the boundary of scale. The engine precomputes distance-dependent interactions, generates model-specific code for angular interactions, and reuses memory across successive groups of atoms. Batching and tiling also make better use of the GPU in ASE and i-PI workflows, enabling nuclear quantum simulations at scale. In a 32-bead water simulation, native bead batching delivered 14.5x the throughput of the fastest i-PI setup tested. For a SrTiO3 test system, on one A100 80 GB card and 65.89 GB of pinned host memory, TurboMACE completed three consecutive energy, force, and stress evaluations for 25.74 million atoms, 2.9 times as many atoms as tiled Symmetrix-XL handled under the same criterion. In contrast, mace-torch accelerated with cuEquivariance only reached 61,000 atoms. By using compute resources more efficiently, TurboMACE brings much larger systems within reach. At the same time, faster force calculations let researchers follow atomic motion over longer physical times within the same computing budget.",
+  "authors": [
+   "Oskar G. Soulas",
+   "Louie Slocombe",
+   "George E. H. Smith",
+   "David O. Scanlon"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "14 pages, 6 figures, plus 10 pages of supporting information",
+  "first_author": "Oskar G. Soulas",
+  "pdf_url": "http://arxiv.org/pdf/2612.15932",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-10",
+  "tags": [
+   "density-functional-theory",
+   "mace"
+  ],
+  "title": "TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.16155": {
+  "abstract": "Interfacial superconductivity in KTaO3 offers a superior platform for exploring two-dimensional quantum states, yet deterministic Tc enhancement remains challenging. Here, we emonstrate Tc enhancement across all principal KTaO3 orientations by incorporating a manganite buffer layer. We achieve a record midpoint Tc of 3.85 K on (111), triple Tc to 3.0 K on (110), and induce superconductivity at the previously inactive (001) interface. Intriguingly, this enhancement is decoupled from the sheet carrier density, which remains nearly constant. Our comparative experiments suggest that this enhancement is associated with an extrinsic electric double layer formed above the KTaO3 channel. Our results indicate that the buffer acts as a tunable charge sink with a Mn-valence-governed scavenging capacity. The resulting charge accumulation can induce a reciprocal screening charge that deepens and sharpens the KTaO3 potential well. Consistent with enhanced spatial confinement, the effective superconducting thickness is reduced to < 2 nm for the (111) and (110) orientations-reaching ~1.3 nm in SrMnO3-buffered (111) interfaces. The enhanced transition temperatures push oxide interface superconductivity into the liquid-helium-4 window.",
+  "authors": [
+   "Zhengshuai Yang",
+   "Ming Qin",
+   "Chunwen Wang",
+   "Zhanqi Zhou",
+   "Yishuai Wang",
+   "He Tian",
+   "Meng Zhang",
+   "Wu Zhou",
+   "Yanwu Xie"
+  ],
+  "categories": [
+   "cond-mat.supr-con"
+  ],
+  "comment": "5 figures",
+  "first_author": "Zhengshuai Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.16155",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-10",
+  "tags": [
+   "electric-double-layer"
+  ],
+  "title": "Enhanced superconductivity at KTaO3 interfaces with manganite buffer layers",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17003": {
+  "abstract": "We evaluate whether a 64 GB desktop workstation running the Julia code DFTK can perform a certified DFT+$U$ study of a correlated oxide. Modelling a Zn impurity in antiferromagnetic, electron-doped $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$ across paired 28-126-atom supercells (up to 1174 electrons and 705 bands), we certify 23 PBE+$U$ calculations as unmodified Kohn-Sham fixed points in 409 h. Two improvements enable this. First, while steady-state storage requires $\\sim 7$ wavefunction blocks per spin-resolved $k$-point, peak memory is set by a $k$-independent first-step spike of $\\sim 30$ blocks caused by a full-FFT-grid buffer in DFTK's $k$-point interpolation. Removing this buffer preserves all results, cuts the 112-atom peak from 44.6 to 27.9 GiB, and keeps 126-atom runs within 35-39 GiB. Second, a certified solver workflow combining joint density-occupation Anderson mixing, spin-translation projection, mixed-state checkpoints, tight preconditioner solves, and fixed-spin-moment root search converges a stalled 126-atom Zn cell, using tolerances tight enough to withstand $19.5\\times$ residual amplification during verification. Eigensolver cost scales as $N^{2.75}$; the local electronic structure around Zn converges, whereas single-$k$-star sampling locks the magnetic moment onto discrete branches. The memory fix extends certified DFT+$U$ on a 64 GB desktop to $\\sim 135$-atom supercells, where SCF convergence stability sets the total runtime.",
+  "authors": [
+   "Muhammad Arief Mulyana",
+   "Daffa Syafiq Shiddiq",
+   "Budi Adiperdana",
+   " Risdiana"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.str-el"
+  ],
+  "comment": "24 pages, 7 figures, 12 tables. DFTK fork and memory fix available at https://github.com/physarief78/DFTK.jl/tree/fractional-electrons",
+  "first_author": "Muhammad Arief Mulyana",
+  "pdf_url": "http://arxiv.org/pdf/2612.17003",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-10",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17205": {
+  "abstract": "Kinetic models are central to understanding mechanisms in heterogeneous catalysis, but a model that fits measured data well can still return the wrong barriers. With a real catalyst this cannot be checked, because the true values are unknown. Here, we generate noisy synthetic data typical of kinetic experiments (outlet gas composition, infrared bands and isotope-switch transients) from two mechanisms with known kinetics and DFT-derived energetics: three-step CO oxidation on Pt and seven-step reverse water-gas shift (RWGS) on Rh(211). A traceable pipeline regenerates every result from public notebooks and can create new synthetic experiments. Comparing fits with the truth shows which barriers each setup recovers. Steady-state gas composition determines only the barrier of the rate-controlling step: the RWGS CO$_2^*$ dissociation barrier is recovered to within 0.003 eV, while the water and hydroxyl dissociation barriers end up to 0.6 eV below their true values at an equally good fit. Where the data are collected matters: catalyst loadings concentrated near the CO depletion front carry 3.48-6.77 times more information about the O$_2$ dissociation barrier than the same number spread over the bed. Infrared bands help only where coverage is not saturated. An isotope switch reports surface kinetics only if the labeled surface pool is large and exchanges slowly relative to gas washout; otherwise it measures the residence time of the cell. When the switch does report the kinetics, moving four spectra from the plateau to the rise of the label reduces the error in the desorption rate constant by 43-53%. From these results we derive a checklist for choosing conditions and sampling times and a simple test of whether a reported barrier is determined by the data. The results illustrate that synthetic experiments and identifiability analysis can show what a measurement will reveal before it is made.",
+  "authors": [
+   "Gabriel S. Gusmão",
+   "Neung-Kyung Yu",
+   "Andrew J. Medford"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.data-an"
+  ],
+  "comment": "33 pages, 7 figures, 9 tables; Supporting Information (14 pages) appended. Code, data and the notebooks that regenerate every number and figure: https://github.com/TransientCatalysis/tcat-campaign-identifiability (doi:10.5281/zenodo.25062512)",
+  "first_author": "Gabriel S. Gusmão",
+  "pdf_url": "http://arxiv.org/pdf/2612.17205",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-10",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17295": {
+  "abstract": "Complex organic molecules (COMs) are considered fundamental precursors in prebiotic chemistry. The detection of oxygen-bearing COMs in Class II protoplanetary disks remains rare, mainly due to observational sensitivity limits and because they are commonly locked up in ices. We search for molecular line emission in deep ALMA Band 6 observations of the richly structured transition disk around the luminous Herbig spectroscopic binary HD 34700A, which is potentially shaped by late-stage gas infall. Line emission signatures are identified via Keplerian line shifting and stacking, together with matched filtering of the visibilities. We identify six molecular lines, specifically one transition of the simplest COM methanol ($\\rm CH_3OH$) and three para-transitions of formaldehyde (p-$\\rm H_2CO$), spatially coinciding with the disk's continuum crescent. Applying the rotational diagram analysis across three emitting regions, we derive a peak $\\rm H_2CO$ column density of $\\log N_{\\rm T}=13.6\\pm0.2\\,\\mathrm{cm}^{-2}$ with a temperature of $T_{\\rm rot}\\approx 100 \\mathrm{K}$ enclosing the $\\rm CH_3OH$ emission peak. Assuming common excitation temperatures, we determine a peak column density ratio of ${\\rm CH_3OH/H_2CO=4.9^{+1.8}_{-1.3}}$. The elevated formaldehyde excitation temperature at the $\\rm CH_3OH$ emission peak suggests sublimation of both $\\rm H_2CO$ and $\\rm CH_3OH$ from icy grain mantels at this location. As methanol is a major constituent of interstellar ices, unlike $\\rm H_2CO$, the above-unity ${\\rm CH_3OH/H_2CO}$ abundance ratio further supports thermal desorption, even though it remains below the values reported for other Herbig disks. This discrepancy could be resolved if the excitation temperature of $T_\\mathrm{rot}(\\mathrm{CH_3OH})>T_\\mathrm{rot}(\\mathrm{H_2CO})$, for which further observations of additional $\\rm CH_3OH$ transitions are needed.",
+  "authors": [
+   "J. Stadler",
+   "C. Hernández-Vera",
+   "M. Benisty",
+   "F. Zagaria",
+   "J. Bae",
+   "A. S. Booth",
+   "S. Facchini",
+   "D. Fasano",
+   "A. F. Izquierdo",
+   "G. Ricciardi",
+   "J. Speedie",
+   "R. Teague",
+   "A. J. Winter",
+   "L. Wölfer"
+  ],
+  "categories": [
+   "astro-ph.EP",
+   "astro-ph.GA",
+   "astro-ph.SR"
+  ],
+  "comment": "10 pages, 8 figures, accepted for publication in Astronomy and Astrophysics on December 8, 2026",
+  "first_author": "J. Stadler",
+  "pdf_url": "http://arxiv.org/pdf/2612.17295",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-10",
+  "tags": [
+   "origin-of-life"
+  ],
+  "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-10"
  }
 }

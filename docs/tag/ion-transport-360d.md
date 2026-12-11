@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ion-transport — 360d</h1>
-  <span class="paper-count">96 papers</span>
+  <span class="paper-count">95 papers</span>
   <nav class="window-nav"><a href="ion-transport-7d.html">7d</a> <a href="ion-transport-30d.html">30d</a> <a href="ion-transport-90d.html">90d</a> <strong>360d</strong> <a href="ion-transport-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -584,11 +584,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22427.html">The Role of THz Phonons in the Ionic Conduction Mechanism of $Li_7La_3Zr_2O_{12}$ Polymorphs</a></div><div class="paper-tags"><a href="impedance-spectroscopy-360d.html">impedance-spectroscopy</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Amy K. Lin et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22427">2512.22427</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.13225.html">Combining Molecular Dynamics and Experimental Methods for the Parametrization of Binary Carbonate-Based Electrolytes</a></div></td>
-<td>Lukas Lehnert et al.</td>
-<td><a href="http://arxiv.org/abs/2512.13225">2512.13225</a></td>
 </tr>
 </tbody></table>
