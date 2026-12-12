@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>adsorption — 360d</h1>
-  <span class="paper-count">213 papers</span>
+  <span class="paper-count">211 papers</span>
   <nav class="window-nav"><a href="adsorption-7d.html">7d</a> <a href="adsorption-30d.html">30d</a> <a href="adsorption-90d.html">90d</a> <strong>360d</strong> <a href="adsorption-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1280,17 +1280,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16020.html">Transient Surface Oxides Form on Pt(111) - But Vanish During Ammonia Oxidation</a></div></td>
 <td>David Simonne et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16020">2512.16020</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.18283.html">Sulfur and sulfur-oxide compounds as potential optically active defects on SWCNTs</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Tina N. Mihm et al.</td>
-<td><a href="http://arxiv.org/abs/2409.18283">2409.18283</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.08360.html">Adsorption Barrier Limits the Ice Inhibition Activity of Glycan-Rich Antifreeze Glycoproteins</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-stability-360d.html">phase-stability</a></div></td>
-<td>Wentao Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2509.08360">2509.08360</a></td>
 </tr>
 </tbody></table>
