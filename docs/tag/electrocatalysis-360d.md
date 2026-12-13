@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electrocatalysis — 360d</h1>
-  <span class="paper-count">33 papers</span>
+  <span class="paper-count">32 papers</span>
   <nav class="window-nav"><a href="electrocatalysis-7d.html">7d</a> <a href="electrocatalysis-30d.html">30d</a> <a href="electrocatalysis-90d.html">90d</a> <strong>360d</strong> <a href="electrocatalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -206,11 +206,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.11034.html">Implicit Nucleation and Competitive Dynamics of Electrogenerated Hydrogen Nanobubbles</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Nima Shakourifar et al.</td>
 <td><a href="http://arxiv.org/abs/2601.11034">2601.11034</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.15124.html">Silver electrodes are highly selective for CO in CO$_2$ electroreduction due to interplay between voltage dependent kinetics and thermodynamics</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="formate-360d.html">formate</a></div></td>
-<td>Michele Re Fiorentin et al.</td>
-<td><a href="http://arxiv.org/abs/2408.15124">2408.15124</a></td>
 </tr>
 </tbody></table>
