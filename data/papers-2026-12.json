@@ -2118,5 +2118,340 @@
    "Origin of Life and Prebiotic Mineral Catalysis"
   ],
   "updated": "2026-12-10"
+ },
+ "2612.17575": {
+  "abstract": "Materials design requires balancing target properties with phase stability under operating conditions. For molten-salt electrolytes, this means combining high ionic conductivity and low viscosity with a low liquidus temperature. We construct phase-property maps across the full LiF-NaF-KF composition range using moment tensor potentials trained on density functional theory data, Bayesian free-energy reconstruction, and Gaussian process models of density, viscosity, and ionic conductivity. The reconstruction resolves asymmetric solid solutions and equilibria involving up to four phases. The maps quantify statistical uncertainty and support composition selection under liquidus-temperature constraints. For the liquidus limits considered, the highest predicted conductivity within the liquid region occurs on the LiF-NaF cotectic, a valley in the liquidus surface. With a liquidus-temperature limit of 823 K, the selected mixture is predicted to have approximately 33% higher conductivity and only 0.6% higher viscosity than the calculated ternary eutectic composition, both evaluated at 823 K. Without fitting to experiment, liquidus boundaries agree with measurements and density is reproduced within a few percent on average. Conductivity agrees well for measured ternary mixtures except eutectic FLiNaK, where deviations are larger. These maps connect phase stability and competing properties to guide the selection of compositions and operating temperatures.",
+  "authors": [
+   "Danil Bortok",
+   "Irina Yarysheva",
+   "Timofei Miryashkin",
+   "Mikhail Polovinkin",
+   "Nikita Rybin",
+   "Alexander Shapeev"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "17 pages, 12 figures; 39 pages of supplementary information appended",
+  "first_author": "Danil Bortok",
+  "pdf_url": "http://arxiv.org/pdf/2612.17575",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-10",
+  "tags": [
+   "density-functional-theory",
+   "phase-stability"
+  ],
+  "title": "Bayesian phase-property maps for molten salt design: Application to LiF-NaF-KF",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17754": {
+  "abstract": "The development of foundation potentials (FPs) has accelerated high-throughput materials design and discovery by providing near-DFT accuracy at orders of magnitude lower computational cost. However, the zero-shot transferability of these bulk-trained potentials on surfaces remains an open question. We performed an extensive benchmark of the MACE family of FPs on surface thermodynamics across ~2,500 unique bulk oxide compositions, ~12,500 unique surface terminations, and ~1.35 million surface configurations. Bulk-trained FPs were found to generalize well to static estimates of surface energies, achieving mean absolute errors on the order of ~10 meV/$\\unicode{x212B}^2$ compared with DFT. When FPs were used to relax nonequilibrium surface structures, disagreements between the FP-predicted and DFT-calculated potential energy surfaces manifested in an underestimation of FP-relaxed surface energies, but average errors remained low. Beyond the energies of individual surface compositions, accurate surface thermodynamics depends on the ranking of competing surface structures originating from the same parent bulk structure. The mathematics of surface stability is such that small cleavage energy errors are magnified by small changes in surface composition. For the FPs tested here, errors in the transition chemical potential between competing surfaces were found to be on the order of ~1 eV, leading to large errors in predicted transition temperatures and oxygen pressures. When FPs were instead tasked with ranking stoichiometric surface reconstructions, where stability depends only on relative cleavage energies at fixed composition, FPs preserve the DFT-computed relative energy rankings with high fidelity. These results confirm the immediate utility of FPs as low-cost high-throughput screening tools but highlight the very high accuracies required for accurate surface phase transition predictions.",
+  "authors": [
+   "Kyle Noordhoek",
+   "Christopher Akiki",
+   "Armand J. Lannerd",
+   "Christopher J. Bartel"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Kyle Noordhoek",
+  "pdf_url": "http://arxiv.org/pdf/2612.17754",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-10",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "phase-transitions"
+  ],
+  "title": "Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-10"
+ },
+ "2612.17995": {
+  "abstract": "Electrochemical interfaces are governed by the coupled response of electrode electrons, solvent polarization, and mobile ionic screening. In periodic density functional theory, capturing this coupling requires self-consistent electronic-electrolyte convergence, smooth energy derivatives for forces, and a well-defined liquid-phase electrode-potential reference. To this end, we present ICE-CP2K, a variational continuum-electrolyte implementation in the Gaussian and plane wave (GPW) framework of CP2K. When reaction fields are reused, we re-solve the Poisson-Boltzmann (PB) equation at the current density to check the first orbital gradient and PB residual, falling back to strict solves if a trial fails. Piecewise $C^2$ smoothing regularizes cavity-area derivatives near zero gradient, while a dual-window electrolyte reference supports constant-potential calculations with analytic reference-response forces. For clean and water-covered MgO(100), endpoint energies agree to within $4.17\\times 10^{-9}$ and $5.15\\times 10^{-10}$ Ha, respectively, with reference calculations employing strict PB solves at every evaluation. In a complementary test, cavity-area smoothing eliminates a period-two self-consistent-field oscillation in mirror-symmetric Li. For constant-potential calculations on Al(100), both electrolyte windows satisfy the flatness, agreement, and ion-accessibility criteria, and the window-corrected surface-normal force agrees with Richardson-extrapolated finite differences to within $1.8\\times 10^{-8}$ Ha/bohr. The full analytic forces also yield a converged fixed-cell BFGS relaxation of the Al(100) slab.",
+  "authors": [
+   "Yichen Zhang",
+   "Jiawen Li",
+   "Hantao Zeng",
+   "Heng Qu",
+   "Zhiao Yu"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Yichen Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.17995",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "density-functional-theory",
+   "electrochemical-interfaces"
+  ],
+  "title": "ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18044": {
+  "abstract": "Identifying the most stable configuration for a given adsorbate-catalyst system is crucial for catalyst design. Traditional methods rely on computationally expensive density functional theory computations. Although geometric deep learning has emerged as an efficient alternative, its high computational cost for processing complex 3D structures limits scalability in high-throughput screening. This work proposes an optimal transport-based framework that learns a mapping from textual descriptors to geometric structures, enabling geometry-free inference at test time for high-throughput screening. Specifically, we formulate the mapping between textual descriptor distributions and geometry distributions as an optimal transport problem. We propose a refined optimal transport approach that operates at both the group level and the sample level, enabling high-precision one-to-one mapping from textual descriptors to geometries. Once trained, our model predicts relaxed adsorption energies of configurations directly from textual descriptors alone, allowing rapid energy prediction across numerous candidate configurations and identifying the optimal one. On the initial structure-to-relaxed-energy task, the proposed method achieves comparable accuracy while being more than 12x faster than geometric models.",
+  "authors": [
+   "Yipeng Su",
+   "Yujie Yang",
+   "Yujiao Yang",
+   "Xiaojing Liu",
+   "Shihua Huang",
+   "Zhenzhong Wang"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": "Accepted at the AAAI Conference on Artificial Intelligence (AAAI-27). This is the extended version including the technical appendix",
+  "first_author": "Yipeng Su",
+  "pdf_url": "http://arxiv.org/pdf/2612.18044",
+  "primary_category": "cs.AI",
+  "published": "2026-12-11",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "density-functional-theory"
+  ],
+  "title": "GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18089": {
+  "abstract": "A driven chemical cycle can reverse its direction of circulation. We ask whether this reversal is a nonequilibrium phase transition, with the cycle current as the order parameter. An example is the tricarboxylic acid (Krebs) cycle, whose reversal by elevated \\COtwo{} can appear switch-like. We model the cycle as an open autocatalytic ring with feed, leakage and a reducing drive. At fixed rates, the convexity of the large-deviation rate function excludes the coexistence of states with opposite cycle currents. This conclusion holds at any coupling strength when a stable slow variable is eliminated adiabatically. Each reductive turn adds one intermediate to the ring. At steady state, the cycle therefore runs reductively when leakage exceeds the feed and oxidatively when the feed exceeds leakage. We prove that the steady state is unique at fixed drive, and a numerical parameter sweep finds a single steady state and no hysteresis. In this model, the reversal is a smooth crossover, not a phase transition. The reaction currents change sign in succession, and the \\COtwo{} level at which the cycle current vanishes scales as the $-3/2$ power of the reducing drive.",
+  "authors": [
+   "Sahraoui Chaieb",
+   "Romain Attal"
+  ],
+  "categories": [
+   "cond-mat.stat-mech",
+   "physics.bio-ph",
+   "q-bio.MN"
+  ],
+  "comment": "22 pages, 5 figures",
+  "first_author": "Sahraoui Chaieb",
+  "pdf_url": "http://arxiv.org/pdf/2612.18089",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-11",
+  "tags": [
+   "autocatalysis",
+   "phase-transitions"
+  ],
+  "title": "Statistical mechanics of the Krebs cycle reversal",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18175": {
+  "abstract": "Machine-learning interatomic potentials now describe long-range electrostatics in two settings: charges fixed by the local chemical environment, and electrodes coupled to an electron reservoir. Crystals built from metallic subsystems, such as the layers of the superconductors LaFeAsO and CaFeAsF, belong to neither: the subsystems exchange charge with each other at fixed total charge until their electronic chemical potentials align. We show that energies and forces of neutral cells fix the capacitance between the subsystems but leave the charge transfer undetermined in both magnitude and direction, while including atomic partial charges as training targets repairs only the direction. We find that the electronic chemical potential of each subsystem provides the essential supervision for this charge transfer. Our training scheme reproduces the charge transfer of density-functional theory to within 5% and the chemical-potential difference to within 2%, with unchanged accuracy in energies and forces. Because the labels belong to single subsystems, they transfer to combinations never seen in training. From a pool of twelve labelled layers, a model trained on eight pairings predicts the direction of charge transfer in all thirteen unseen pairings with a sizeable driving force, and its magnitude within 10% of density-functional theory in nine of them, whereas models trained on energies and forces alone fail. The cost of supervision therefore grows with the number of building blocks, not with the number of their combinations.",
+  "authors": [
+   "Zhenzhu Li"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhenzhu Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.18175",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "Hidden Freedom in Machine-Learned Charges: Subsystem Chemical Potential Fixes Charge Transfer",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18180": {
+  "abstract": "The ruby lattice, the Archimedean (3.4.6.4) tiling, is among the rarest lattice types realized in crystalline solids. Here we report Cs$_2$Cr$_6$Te$_7$ (observed composition Cs$_{2+$x$}$Cr$_{6-4$x$}$Te$_{7-2$x$}$, $x \\approx 0.18$), a layered chromium telluride in which the Cr atoms form a ruby lattice with nearly uniform Cr--Cr distances of 2.72$-$2.88 $\\mathring{\\mathrm{A}}$. The lattice is built from edge- and face-sharing CrTe$_5$} square pyramids, a structural fingerprint of Jahn--Teller-active $d^4$ Cr$^{2+}$. We further show that in the structurally related phases $A_4$Cr$_7$Te$_{10}$ ($A$ = Rb, Cs) the same square-pyramidal units form a ruby lattice fragmented by octahedrally coordinated Cr bridges. All three phases are obtained by lowering the Cr:Te ratio below that of the known CrTe$_2$-based alkali chromium tellurides, which leads to new coordination polyhedra, new connectivity, and hence new magnetic lattices. All three phases order magnetically between 113 and 128 K, with spontaneous moments an order of magnitude below the ordered moment. Neutron diffraction on both $A_4$Cr$_7$Te$_{10}$ phases shows that the ground state is not ferromagnetic but modulated, with the commensurate propagation vector $\\mathbf{k}$ = (0, 2/3, 2/3). Cs$_2$Cr$_6$Te$_7$ is the first chalcogenide and the first Cr$^{2+}$ realization of the ruby lattice, and this system offers a chemically defined platform for studying magnetic interactions on this frustrated lattice. Furthermore, we expect the same synthetic approach to provide access to further coordination motifs and magnetic lattices in chalcogen-poor alkali transition-metal chalcogenides.",
+  "authors": [
+   "Kai D. Röseler",
+   "Felix Eder",
+   "Vladimir Pomjakushin",
+   "Samuel Moody",
+   "Harald O. Jeschke",
+   "Fabian O. von Rohr"
+  ],
+  "categories": [
+   "cond-mat.str-el",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Kai D. Röseler",
+  "pdf_url": "http://arxiv.org/pdf/2612.18180",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-11",
+  "tags": [
+   "chalcogenides"
+  ],
+  "title": "A ruby-lattice chromium telluride: Cr$^{2+}$ square pyramids and modulated magnetic order in Cs$_2$Cr$_6$Te$_7$ and $A_4$Cr$_7$Te$_{10}$ ($A$ = Rb, Cs)",
+  "topics": [
+   "Sulfide Electrocatalysts"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18523": {
+  "abstract": "Understanding irradiation-induced defect evolution at elevated temperatures is essential for assessing the irradiation resistance of refractory high-entropy alloys for fusion applications. In this work, the irradiation response of tungsten and a near-equiatomic WTaCrV alloy was investigated under 2.5 MeV He-irradiation at 800 and 1000°C. In WTaCrV, increasing He fluence at 800°C resulted in gradual bubble growth while the bubbles remained isolated. In contrast, irradiation at 1000°C promoted extensive bubble coalescence, leading to the formation of large faceted bubbles and elongated cavities. Under the same conditions, W exhibited only fine, isolated He bubbles. The evolution of irradiation-induced dislocation structures showed an opposite trend. In W, increasing temperature and He fluence promoted the evolution of fine dislocation loops into larger and interconnected structures. In WTaCrV, dislocation remained predominantly localized around the damage peak, with fine 1/2<111> loops dominating and an increased contribution of <100> loops at 1000 °C. Molecular dynamics simulations revealed distinct residual defect configurations and showed that chemical complexity modifies the spatial distribution and clustering of irradiation-induced defects. These results demonstrate the enhanced resistance of WTaCrV to the formation of extended dislocation structures; however, pronounced He bubble coarsening at elevated temperatures raises concerns regarding its long-term resistance to He-induced damage.",
+  "authors": [
+   "D. Kalita",
+   "K. Mulewska",
+   "M. Fedorov",
+   "G. Schoumacher",
+   "B. Tyburska-Pueschel",
+   "F. J. Dominguez-Gutierrez",
+   "I. Jozwik"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "D. Kalita",
+  "pdf_url": "http://arxiv.org/pdf/2612.18523",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18720": {
+  "abstract": "Asteroid Bennu samples comprised of lithological domains with distinct mineralogy and composition, provide insights into aqueous processing that is unique to small bodies. A thermochemical model based on an immiscible aqueous multiphase system (AMPS) that provides a self-consistent description of the parent body processes, conditions and the reported petrology of the Bennu samples, is proposed. The model, while enabling the characterization of the asteroidal thermodynamic setting and the aqueous phenomena, predicts elemental partitioning within an AMPS, which subsequently led to the mineral assemblages reported in hummocky, angular and mottled particles. Among its predictions, a particularly notable example is the elucidation of the observed partitioning of the rare earth elements (REE) across particle types. The C-rich and C-poor immiscible aqueous-system primarily driven by CO2-ice reproduces the equilibrium REE-partitioning as well as its correlation to other elements such as phosphorus. Similarly, within the closed system framework, the calculated Eh-pH diagrams of the fluids of the AMPS revealed the conditions for the precipitation of the major mineralogy of the samples. While serpentinization - evidenced by the formation of serpentine and magnetite - anchors a reducing and alkaline environment, the mineralization can be described to proceed from Eh(pH) -0.25 V (~8) to -0.5 V (~12). The model also predicts inhomogeneous evolution of total inorganic carbon (and total inorganic orthophosphate) across different fluid types within the AMPS, indicating a heterogeneous distribution of measured organic matter. This proof-of-AMPS model emphasizes the behavior that led to the reported complex texture and mineralogy of the returned samples in a qualitative way.",
+  "authors": [
+   "V. R. Manga",
+   "M. K. Kontogiannis",
+   "M. C. Benner",
+   "L. M. Chaves",
+   "B. S. Prince",
+   "N. Kerrison",
+   "P. Haenecour",
+   "S. A. Eckley",
+   "A. J. Ryan",
+   "Z. Gainsforth",
+   "A. J. King",
+   "N. V. Almeida",
+   "P-M. Zanetta",
+   "J. A. Nuth",
+   "L. P. Keller",
+   "D. Hogan",
+   "D. Loy",
+   "R. Maier",
+   "S. S. Russell",
+   "T. J. Zega"
+  ],
+  "categories": [
+   "astro-ph.EP"
+  ],
+  "comment": "23 pages with the manuscript and supplementary information combined! The figures are shown in the pdf document. References of the manuscript and supplementary information are given separately in the respective sections",
+  "first_author": "V. R. Manga",
+  "pdf_url": "http://arxiv.org/pdf/2612.18720",
+  "primary_category": "astro-ph.EP",
+  "published": "2026-12-11",
+  "tags": [
+   "serpentinization"
+  ],
+  "title": "Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry",
+  "topics": [
+   "Mineral Surfaces and Geochemistry",
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18783": {
+  "abstract": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluated on one of the first commercially available photonic processors, for proton transfer in a water cluster, lithium diffusion in a solid electrolyte and a ring-closing reaction. Networks distilled from foundation models into the operations of the photonic processor reproduce the structure, dynamics and free energies of the same networks on a CPU, mostly within statistical noise. We show that the precision of current photonic hardware meets the error tolerance of molecular dynamics, for a global descriptor once the few products amplified by the chain rule stay on the CPU. The time per call of the photonic processor already meets the requirement for a speed-up, and we determine the throughput at which future photonic processors that evaluate the whole network would accelerate atomistic simulations, several-fold for single networks and by more than an order of magnitude for committees of networks.",
+  "authors": [
+   "Pascal Friederich"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "cs.ET",
+   "cs.LG",
+   "physics.chem-ph"
+  ],
+  "comment": "25 pages, 6 figures, 2 tables; Supplementary Information (11 pages, 6 figures, 3 tables) included. Code: https://github.com/aimat-lab/photonic-mlip (doi:10.5281/zenodo.25096983), data: doi:10.5281/zenodo.24792432",
+  "first_author": "Pascal Friederich",
+  "pdf_url": "http://arxiv.org/pdf/2612.18783",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "grotthuss",
+   "molecular-dynamics"
+  ],
+  "title": "Machine-learned molecular dynamics on a photonic processor",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.18831": {
+  "abstract": "Quantum advantage for linear solvers is usually argued from query complexity, but the decisive quantities lie elsewhere. The quantum cost factorizes into shots, queries, and gates per query, and the shots, which read out the state, are not algorithmic. We prove that sampling $D$ components to accuracy $ε$ takes $Ω(D_{\\rm eff}/(p_{\\rm succ} fε^2))$ repetitions, for post-selection probability $p_{\\rm succ}$, register share $f$ and effective length $D_{\\rm eff}\\le D$; with the solver's inverse, the best known readout costs $\\sqrt{D D_{\\rm eff}/(p_{\\rm succ} f)}/ε$. Against the classical cost, this gives a two-stage criterion for advantage, necessary but not sufficient, usable before any algorithm exists: an exponent gate, then a constant-factor test, reduced to one number, the break-even price $r^*$, the classical operations a logical gate may cost, to set against hardware roadmaps. It originates in AC power flow, where our Carleman lift removes the per-iteration readout seen as the main obstacle. Power flow still fails, structurally: on grids of up to 9,241 buses, readout and data access grow at least as fast as the classical solve, and much faster with conditioning. The criterion discriminates: a claimed exponential speedup for elastic waves is at most polynomial and fails, while the coupled oscillators it builds on pass, as does a 3D Poisson functional with linear elements and closed-form source. As consistency checks, it reproduces and sharpens three published verdicts by other groups. For the disputed nitrogenase (FeMoco) benchmark, the price alone decides: $r^*\\approx10^{10}$ per logical Toffoli lies between a gate's cost in qubit-cycles and in equivalent exascale operations, and, for a non-decaying initial-state overlap, we predict the quantum route beats an exascale machine at $N=404$ orbitals only if classical cost grows faster than $N^7$ to $N^8$.",
+  "authors": [
+   "Julien Baglio"
+  ],
+  "categories": [
+   "quant-ph",
+   "eess.SY",
+   "physics.chem-ph"
+  ],
+  "comment": "36 pages, 7 figures, 3 tables; data and code: doi:10.5281/zenodo.24982622. Comments are welcome",
+  "first_author": "Julien Baglio",
+  "pdf_url": "http://arxiv.org/pdf/2612.18831",
+  "primary_category": "quant-ph",
+  "published": "2026-12-11",
+  "tags": [],
+  "title": "A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19028": {
+  "abstract": "The Mpemba effect, in which a system prepared farther from its steady state relaxes toward it faster than one prepared closer, has emerged as a ubiquitous feature of anomalous relaxation. Many systems of interest are nonlinear, yet an exact theory of the effect has so far been available only for linear dynamics. Here we derive an exact necessary-and-sufficient criterion for the thermomajorization Mpemba effect in fully nonlinear master equations, for relaxation to equilibrium and nonequilibrium steady states alike, subsuming known criteria as limiting cases. The criterion reveals a competition between two relaxation features: a nonlinear clock and phase assigned to each preparation by a Koopman eigenfunction, and a geometric cost set by the steady state and the orientation of its slowest relaxation mode. This competition determines whether the initial ordering is reversed simultaneously in every monotone. For driven spiral steady states, the rotating phase gives rise to recurrent Mpemba windows with no equilibrium counterpart. An exactly solvable chemical reaction network shows how catalyst memory produces nonequilibrium Mpemba effects that linear theory misses.",
+  "authors": [
+   "Jonas Berx",
+   "Tan Van Vu",
+   "Carlos E. Fiore"
+  ],
+  "categories": [
+   "cond-mat.stat-mech"
+  ],
+  "comment": "7 pages, 2 figures",
+  "first_author": "Jonas Berx",
+  "pdf_url": "http://arxiv.org/pdf/2612.19028",
+  "primary_category": "cond-mat.stat-mech",
+  "published": "2026-12-11",
+  "tags": [
+   "reaction-networks"
+  ],
+  "title": "Nonlinear Relaxation Clocks and the Mpemba Effect",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-11"
  }
 }

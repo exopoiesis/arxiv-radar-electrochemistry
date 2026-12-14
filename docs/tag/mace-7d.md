@@ -22,6 +22,12 @@ current_window: 7d
 <td><a href="http://arxiv.org/abs/2612.15932">2612.15932</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-10</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17754.html">Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
+<td>Kyle Noordhoek et al.</td>
+<td><a href="http://arxiv.org/abs/2612.17754">2612.17754</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Abhishek Ojha et al.</td>
@@ -38,11 +44,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div></td>
 <td>Linda Ungerboeck et al.</td>
 <td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.09268.html">Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="corrosion-7d.html">corrosion</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Abibat Adekoya-Olowofela et al.</td>
-<td><a href="http://arxiv.org/abs/2612.09268">2612.09268</a></td>
 </tr>
 </tbody></table>

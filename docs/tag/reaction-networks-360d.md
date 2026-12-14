@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19028.html">Nonlinear Relaxation Clocks and the Mpemba Effect</a></div></td>
+<td>Jonas Berx et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19028">2612.19028</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-07</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.12157.html">Correlations, magnetism, and lattice distortion in CrN from DFT+DMFT</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
 <td>Tomás Rojas Solorzano et al.</td>
@@ -260,11 +266,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16515.html">The Universe Learning Itself: On the Evolution of Dynamics from the Big Bang to Machine Intelligence</a></div><div class="paper-tags"><a href="origin-of-life-360d.html">origin-of-life</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
 <td>Pradeep Singh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16515">2512.16515</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16151.html">Artificial Intelligence-Enabled Holistic Design of Catalysts Tailored for Semiconducting Carbon Nanotube Growth</a></div></td>
-<td>Liu Qian et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16151">2512.16151</a></td>
 </tr>
 </tbody></table>

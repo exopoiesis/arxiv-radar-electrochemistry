@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18089.html">Statistical mechanics of the Krebs cycle reversal</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
+<td>Sahraoui Chaieb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.18089">2612.18089</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-08</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13113.html">Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints</a></div></td>
 <td>Philippe Dague</td>
@@ -284,11 +290,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18438.html">Life as Non-Normal Chemical Accelerator</a></div></td>
 <td>Didier Sornette et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18438">2512.18438</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16288.html">Explosive dispersal of non-motile microbes through metabolic buoyancy</a></div></td>
-<td>Jimreeves David et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16288">2512.16288</a></td>
 </tr>
 </tbody></table>
