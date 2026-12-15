@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div></td>
+<td>Umang Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21271">2612.21271</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a></div></td>
+<td>Limin Lai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21314">2612.21314</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="adsorption-energy-7d.html">adsorption-energy</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="neb-7d.html">neb</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21819.html">From electrofreezing to quantum destabilization of MB-pol water under electric fields</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a> · <a href="grotthuss-7d.html">grotthuss</a></div></td>
+<td>Richa Rashmi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21819">2612.21819</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div></td>
+<td>Felipe Hawthorne et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="active-learning-7d.html">active-learning</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="grotthuss-7d.html">grotthuss</a> · <a href="mace-7d.html">mace</a></div></td>
+<td>Vishwajit Rajesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18523.html">Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten</a></div></td>
@@ -26,6 +62,18 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="grotthuss-7d.html">grotthuss</a></div></td>
 <td>Pascal Friederich</td>
 <td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
+<td>Rumana Hasan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19501.html">Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries</a></div><div class="paper-tags"><a href="surface-reconstruction-7d.html">surface-reconstruction</a></div></td>
+<td>Roberta Pascazio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19501">2612.19501</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -62,23 +110,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.13461.html">Molecular-scale control of organic adsorption and mobility by clay basal-surface chemistry</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a></div></td>
 <td>Rixin Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2612.13461">2612.13461</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10416.html">Machine-learning-assisted simulated annealing for two-level systems in superconducting qubits</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="neb-7d.html">neb</a></div></td>
-<td>Yosep Park et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10416">2612.10416</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10576.html">Ensemble-dependent interfacial capacitance of Pt(111) from fixed-charge atomistic simulations</a></div><div class="paper-tags"><a href="explicit-solvation-7d.html">explicit-solvation</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Nicolas G. Hörmann et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10576">2612.10576</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.10709.html">Glass Formation of Two-Dimensional Carbide</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a></div></td>
-<td>Zhongyong Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.10709">2612.10709</a></td>
 </tr>
 </tbody></table>

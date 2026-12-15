@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20545.html">Robust RKKY-like Magnetism in a Dense-Moment Metal with Nonmagnetic-Site Disorder</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
+<td>Wenbo Han et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20545">2612.20545</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-09</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14339.html">Theory of STM-Induced Hydrogen Desorption from Diamond</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
 <td>Lachlan Oberg et al.</td>
@@ -1244,11 +1250,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19391.html">Ab initio prediction of strain-tunable spin defects in quasi-1D TiS3 and NbS3 nanowires</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Jordan Chapman et al.</td>
 <td><a href="http://arxiv.org/abs/2512.19391">2512.19391</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17867.html">Interplay of Defects and the Charge Density Wave State in Hf-Doped ZrTe$_{3}$</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Ghilles Ainouche et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17867">2512.17867</a></td>
 </tr>
 </tbody></table>

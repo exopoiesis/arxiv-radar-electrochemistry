@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 90d</h1>
-  <span class="paper-count">154 papers</span>
+  <span class="paper-count">159 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <strong>90d</strong> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 90d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div></td>
+<td>Umang Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21271">2612.21271</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a></div></td>
+<td>Limin Lai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21314">2612.21314</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-90d.html">adsorption</a> · <a href="adsorption-energy-90d.html">adsorption-energy</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="neb-90d.html">neb</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21819.html">From electrofreezing to quantum destabilization of MB-pol water under electric fields</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a> · <a href="grotthuss-90d.html">grotthuss</a></div></td>
+<td>Richa Rashmi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21819">2612.21819</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div></td>
+<td>Felipe Hawthorne et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="active-learning-90d.html">active-learning</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="grotthuss-90d.html">grotthuss</a> · <a href="mace-90d.html">mace</a></div></td>
+<td>Vishwajit Rajesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18523.html">Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten</a></div></td>
@@ -26,6 +62,18 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="grotthuss-90d.html">grotthuss</a></div></td>
 <td>Pascal Friederich</td>
 <td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
+<td>Rumana Hasan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19501.html">Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries</a></div><div class="paper-tags"><a href="surface-reconstruction-90d.html">surface-reconstruction</a></div></td>
+<td>Roberta Pascazio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19501">2612.19501</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -920,23 +968,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19469.html">DFT GGA based datasets for H$_2$O potential energy surfaces, permanent moment and polarizability tensors</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
 <td>Anoop Ajaya Kumar Nair et al.</td>
 <td><a href="http://arxiv.org/abs/2609.19469">2609.19469</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16749.html">Electric-Field-Switchable Altermagnetism via Ligand Rotation in a d0 Metal-Organic Framework</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a></div></td>
-<td>Hongjing Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2609.16749">2609.16749</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.16783.html">Room-temperature 1/3 suppression of diffusive shot noise</a></div><div class="paper-tags"><a href="redox-cycles-90d.html">redox-cycles</a></div></td>
-<td>Henri Vo Van Qui et al.</td>
-<td><a href="http://arxiv.org/abs/2609.16783">2609.16783</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-15</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.19192.html">Comprehensive First-Principles Investigation of the Structural, Mechanical, Electronic, and Optical Properties of Homoelemental Phase T-GaN Monolayer</a></div><div class="paper-tags"><a href="ab-initio-90d.html">ab-initio</a> · <a href="aimd-90d.html">aimd</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
-<td>Djardiel S. Gomes et al.</td>
-<td><a href="http://arxiv.org/abs/2609.19192">2609.19192</a></td>
 </tr>
 </tbody></table>

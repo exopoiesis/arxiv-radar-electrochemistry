@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">570 papers</span>
+  <span class="paper-count">575 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,42 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21271.html">Capturing the phonon-defect interaction with femtosecond electron diffuse scattering</a></div></td>
+<td>Umang Agarwal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21271">2612.21271</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21314.html">Tungsten-based bulk metallic glasses</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a></div></td>
+<td>Limin Lai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21314">2612.21314</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="neb-360d.html">neb</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21819.html">From electrofreezing to quantum destabilization of MB-pol water under electric fields</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="grotthuss-360d.html">grotthuss</a></div></td>
+<td>Richa Rashmi et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21819">2612.21819</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22351.html">Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers</a></div></td>
+<td>Felipe Hawthorne et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22351">2612.22351</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="grotthuss-360d.html">grotthuss</a> · <a href="mace-360d.html">mace</a></div></td>
+<td>Vishwajit Rajesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18523.html">Comparative study of high-temperature He irradiation effects in WTaCrV refractory high entropy alloy and tungsten</a></div></td>
@@ -26,6 +62,18 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18783.html">Machine-learned molecular dynamics on a photonic processor</a></div><div class="paper-tags"><a href="grotthuss-360d.html">grotthuss</a></div></td>
 <td>Pascal Friederich</td>
 <td><a href="http://arxiv.org/abs/2612.18783">2612.18783</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
+<td>Rumana Hasan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19501.html">Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries</a></div><div class="paper-tags"><a href="surface-reconstruction-360d.html">surface-reconstruction</a></div></td>
+<td>Roberta Pascazio et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19501">2612.19501</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-09</td>
@@ -3416,23 +3464,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18420.html">Simulating alternating bias assisted annealing of amorphous oxide tunnel junctions</a></div></td>
 <td>Alexander C. Tyner et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18420">2512.18420</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.14850.html">Beyond Force Metrics: Pre-Training MLFFs for Stable MD Simulations</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a></div></td>
-<td>Shagun Maheshwari et al.</td>
-<td><a href="http://arxiv.org/abs/2506.14850">2506.14850</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21647.html">Automated Machine Learning Pipeline: Large Language Models-Assisted Automated Dataset Generation for Training Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="mace-360d.html">mace</a> · <a href="mlip-360d.html">mlip</a></div></td>
-<td>Adam Lahouari et al.</td>
-<td><a href="http://arxiv.org/abs/2509.21647">2509.21647</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.14606.html">Modeling Diffusion and Permeation Across the Stratum Corneum Lipid Barrier</a></div></td>
-<td>Rinto Thomas et al.</td>
-<td><a href="http://arxiv.org/abs/2510.14606">2510.14606</a></td>
 </tr>
 </tbody></table>

@@ -7,9 +7,24 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>dft-u — 7d</h1>
-  <span class="paper-count">0 papers</span>
+  <span class="paper-count">2 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="dft-u-30d.html">30d</a> <a href="dft-u-90d.html">90d</a> <a href="dft-u-360d.html">360d</a> <a href="dft-u-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
 
-_No papers in this window._
+<table class="papers">
+<thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
+<tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22082.html">Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="phase-stability-7d.html">phase-stability</a></div></td>
+<td>Daniel S. Lambert et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22082">2612.22082</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22398.html">Detection of Competing Antiferromagnetic Interlayer Coupling in Bulk Ferromagnetic CrSiTe3 via ESR</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
+<td>Shibnath Mandal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22398">2612.22398</a></td>
+</tr>
+</tbody></table>

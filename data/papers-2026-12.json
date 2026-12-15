@@ -2453,5 +2453,637 @@
    "Redox and Autocatalytic Electrochemical Networks"
   ],
   "updated": "2026-12-11"
+ },
+ "2612.19205": {
+  "abstract": "Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three high-dimensional neural network potentials (HDNNPs) based on atom-centered symmetry functions for amorphous Si/graphene interfaces, graphene, and bulk Si, trained on DFT and ab initio molecular dynamics reference data. The datasets comprise 4811, 5346, and 4200 configurations, respectively, sampled between 300 and 1600 K. Sequential five-stage hyperparameter screening reveals system-dependent optimal angular exponents, symmetry-function scaling, cutoff functions and radii, and Kalman-filter parameters. The potentials achieve respective test root-mean-square errors of 0.989, 0.724, and 4.268 meV/atom for energies and 155.0, 66.2, and 128.2 meV $Å^{-1}$ for forces, with small generalization gaps. Validation on independent structures shows that test-level accuracy is retained for configurations whose local environments are represented in the reference data, whereas larger deviations arise for multilayer graphene, double interfaces, and new defect combinations that are absent from the training data. These results provide a foundation for large-scale atomistic simulations at near-DFT accuracy within the reference domain and suggest that the HDNNPs can be improved by expanding the reference datasets without modifying the network architecture.",
+  "authors": [
+   "Rumana Hasan",
+   "Dibakar Datta"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "Code and configurations are available at https://github.com/mana121/MLIAP_HDNNP.git",
+  "first_author": "Rumana Hasan",
+  "pdf_url": "http://arxiv.org/pdf/2612.19205",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "density-functional-theory",
+   "molecular-dynamics"
+  ],
+  "title": "High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19392": {
+  "abstract": "Continuous monitoring with edge AI hardware requires temporal signal processing with limited device count, and readout complexity. Physical reservoir computing (PRC) uses intrinsic material dynamics to process temporal signals, but how much computational capability a single device can provide before additional reservoir becomes necessary remains unclear. Here, we combine experiments and physics-based modeling to investigate the capability and limits of single-device reservoirs based on dual-gate WSe2 and MoS2 electric double layer transistors. An auxiliary gate adjusts the operating point within the voltage range for volatile operation, while ionic accumulation and relaxation provide nonlinear conductance modulation and fading memory. For ECG arrhythmia classification, matching the input timing to the reservoir relaxation increases experimental accuracy from approximately 76% to 97%, using one physical device, one sampled state per input and readout weight applied at every time step. Accelerating the reservoir dynamics enables processing at the selected acquisition rate with approximately 95% accuracy in an emulated edge-sensing scenario. We further introduce single-device physical reservoir computing for detecting neuron faults in a separate spiking neural network, achieving experimental accuracies near 99% for normal-versus-faulty SNN spike sequences applied to the device. Simultaneously distinguishing all faulty activity is more challenging for the present single-device implementation, while modeling shows that additional reservoir responses can improve class separation. These results demonstrate that a single device with a simple readout can provide high classification accuracy for selected physiological sensing and neuromorphic fault-monitoring tasks, supporting compact implementations with limited reservoir and readout resources.",
+  "authors": [
+   "Nithil Harris Manimaran",
+   "Dnyanesh Deepak Sarawate",
+   "Kevin Nikhilkumar Modi",
+   "Zehua Liang",
+   "Gavin Heil",
+   "Jiaxin Li",
+   "Osita Ukwuaba",
+   "Susan K. Fullerton-Shirey",
+   "Cory Merkel",
+   "Ke Xu"
+  ],
+  "categories": [
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Nithil Harris Manimaran",
+  "pdf_url": "http://arxiv.org/pdf/2612.19392",
+  "primary_category": "physics.app-ph",
+  "published": "2026-12-11",
+  "tags": [
+   "electric-double-layer"
+  ],
+  "title": "Single-Device Physical Reservoir Computing for Physiological Sensing and Neuromorphic Hardware Monitoring",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19501": {
+  "abstract": "Cathode degradation is known to limit cycle life in sodium-ion batteries (NIBs). At high operating voltages and elevated temperatures, oxygen loss contributes to this degradation by driving surface reconstruction, for example, from a layered cathode structure to resistive rock-salt or spinel phases. Protective coatings provide a strategy to mitigate this issue. Ideally, a coating should be simultaneously electrochemically and chemically stable, block O2- loss, and exhibit fast Na+ transport. To this end, we perform a high-throughput computational screening of over 200,000 candidate compounds from the Materials Project, applying sequential electrochemical stability and thermodynamic compatibility filters against representative NIB cathode and electrolyte compositions to identify promising coating chemistries. We use machine learning molecular dynamics (ML-MD) to evaluate Na+ and O2- diffusivity in promising materials and compare their performance to target diffusivity thresholds derived at practical coating thicknesses (1-10 nm) and oxygen-reservoir conditions. We find that polyanionic oxides bind O2- while leaving Na+ largely free to move. Among the materials investigated, those with the most favorable transport properties fall short of the oxidation stability threshold, revealing a trade-off between electrochemical stability and oxygen blocking.",
+  "authors": [
+   "Roberta Pascazio",
+   "Vir Karan",
+   "Bryant Li",
+   "Kristin A. Persson"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Roberta Pascazio",
+  "pdf_url": "http://arxiv.org/pdf/2612.19501",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-11",
+  "tags": [
+   "molecular-dynamics",
+   "surface-reconstruction"
+  ],
+  "title": "Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-11"
+ },
+ "2612.19609": {
+  "abstract": "Ionically gated graphene electrochemical random-access memory (ECRAM) devices are in development as synaptic elements for neuromorphic computing and biosensing, but their integration into larger circuits requires compact models that capture their transient, history-dependent conductance. Existing graphene field-effect transistor and ECRAM models are quasi-static and do not address pulse-driven potentiation, depression, and retention. In this work, we develop an equivalent electrical model for graphene-ionic ECRAM synaptic elements and validate it against experimentally measured device behavior. A physics-based compact circuit model is implemented in Keysight Advanced Design System, and model parameters are fit to devices fabricated using two ionic polymer membranes of different thickness to validate the model's ability to reproduce thickness-dependent changes in conductance modulation and temporal response. Rather than explicitly modeling ion transport at the microscopic or atomistic level, the model provides an electrical equivalent of the experimentally observed device dynamics. These results establish a practical framework for incorporating graphene-ionic synaptic devices into circuit simulations and evaluating their integration into larger computing and sensing architectures. In addition to enabling system level analysis of the synaptic elements, the model also provides design guidance by predicting how changes in device geometry affect conductance modulation during programming.",
+  "authors": [
+   "Shaan Sidhwani",
+   "Utkarsh Misra",
+   "Philip Varkey",
+   "Deji Akinwande",
+   "Jean Anne C. Incorvia"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "physics.app-ph"
+  ],
+  "comment": "Manuscript is 8 pages with 5 figures, and supplementary materials is 4 pages with 1 additional figure. Submitted to IEEE Transactions on Electron Devices",
+  "first_author": "Shaan Sidhwani",
+  "pdf_url": "http://arxiv.org/pdf/2612.19609",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-12",
+  "tags": [
+   "ion-transport"
+  ],
+  "title": "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.19646": {
+  "abstract": "We introduce a drillhole-centred, geophysically informed formulation for the exploration of massive sulfide mineralization in which conventional assay-based positive prospectivity labels are contrasted with geologically characterized false-conductor negative labels. Non-target conductive materials, such as graphitic horizons, can produce electromagnetic anomalies resembling those associated with mineralization. Our task is to incorporate these geologically characterized false conductors as negative training labels for the purpose of copper prospectivity ranking. We utilize a large language model-assisted workflow that converts historical mineral assessment reports into traceable drillhole labels, including geologically verified false conductors such as graphitic horizons, and links them to local airborne electromagnetic and magnetic raster neighbourhoods. Therefore, the resulting classifier operates on a geophysically informed prospectivity problem involving contrasting geological drilling outcomes. A compact convolutional neural network trained on these labels was able to effectively discriminate between copper-enriched and false-conductor drillhole settings using local electromagnetic, magnetic, and structural raster data. The model achieved a pooled out-of-fold ROC-AUC of 0.733 under spatially grouped cross-validation, with a spatial-group bootstrap 95% confidence interval of 0.645 to 0.806. Results of this study demonstrate that in the context of local massive sulfide exploration, a classifier can distinguish potentially overlapping geophysical responses when provided with local geophysical observations linked to geological evidence. The workflow provided in this study forms a basis for future priority ranking of detected electromagnetic anomalies to support informed decision making in mineral exploration.",
+  "authors": [
+   "Arya Kimiaghalam",
+   "Mohammad Parsa",
+   "Andrei Swidinsky"
+  ],
+  "categories": [
+   "physics.geo-ph",
+   "cs.AI"
+  ],
+  "comment": "The authors acknowledge the support of the Critical Mineral and Geoscience Data (CMGD) Program of the Geological Survey of Canada for providing funding for this research",
+  "first_author": "Arya Kimiaghalam",
+  "pdf_url": "http://arxiv.org/pdf/2612.19646",
+  "primary_category": "physics.geo-ph",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20012": {
+  "abstract": "Modeling early solid-electrolyte interphase formation on graphite requires interatomic potentials that suppress unphysical charge leakage across the electrolyte while capturing electron transfer and bond-breaking energetics at lithiated interfaces. Building on qNEP's long-range electrostatics in GPUMD, we implemented GPU-accelerated global and split-charge equilibration (QEq and SQE) for the neuroevolution potential (NEP) in GPUMD, at 6-37 times the cost of short-range NEP at 4380 atoms (8.8 and 55ms/step for learned QEq and SQE) and tested up to 35 040 atoms. A 30 ns simulation with tabulated NEP-QEq sampled primary ethyl methyl carbonate cleavage and secondary H transfer between fragments, yet on 28 common reaction paths the trajectory potential underestimated 25 sampled energy maxima against PBE-D3 (mean absolute error 1.51 eV). Fixed-geometry controls isolate three distinct demands on charge models: as guaranteed by construction, split-charge equilibration preserved the net charge of disconnected ethylene carbonate under a 0 to 6V source change while retaining dipolar polarization; during ring opening at two LiC6 contacts, all tested NEP-QEq and NEP-SQE fits still predicted much smaller charge changes than DDEC6; and prescribing neutral and reduced regional states avoided the large overshoot of global QEq on contacts excluded from the targeted fit, but predicted near-zero ring-opening energies and still missed the PBE-D3 ordering. Together, these benchmarks separate blocking field-driven leakage from recovering interfacial electron transfer and charge-state energetics -- the bottlenecks that must be resolved to move from sampling reaction cascades to predicting interfacial reactivity.",
+  "authors": [
+   "Daniil S. Alekseev",
+   "Ilya V. Chepkasov",
+   "Alexander G. Kvashnin",
+   "Alexey S. Galushko",
+   "Viktor S. Baidyshev",
+   "Mikhail N. Khrizanforov",
+   "Vladimir Ya. Lee",
+   "Valentine P. Ananikov"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Daniil S. Alekseev",
+  "pdf_url": "http://arxiv.org/pdf/2612.20012",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-12",
+  "tags": [],
+  "title": "Benchmarking Charge-Aware Neuroevolution Potentials for Reactive Molecular Dynamics at Graphite-Electrolyte Interfaces",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20132": {
+  "abstract": "The Grotthuss mechanism transports excess protons by reorganizing hydrogen-bond networks, but its response to local solvation changes and ion association in water-ethanol electrolytes remains incompletely resolved. We simulate water-ethanol cells with $[\\mathrm{HCl}]=[\\mathrm{NaCl}]\\approx 0.79$ - $0.92\\ \\mathrm{M}$ using molecular dynamics with an equivariant MACE potential fine-tuned to revPBE-D3 data over three active-learning rounds. Validation includes held-out structures, 84 DFT single points from the model's trajectories, 34 targeted DFT single points of water-starved hydronium environments, and 99 DFT points along frozen water-to-ethanol transfer coordinates. Across $x_{\\mathrm{EtOH}}=0$ - $0.7301$, sampled with 45 trajectories (eight one-proton cells and one four-proton cell per composition), the mean water-to-water hopping rate falls from $1.64\\pm 0.05$ to $0.59\\pm 0.22$ ps$^{-1}$ per proton (four-proton cells: $1.45$ to $0.54$ ps$^{-1}$), about 2.8-fold; because the high-ethanol cells are bimodal, the finite-sample slowdown plausibly spans 1.7-fold to 8-fold. The fraction of time in host-chloride contact rises from $0.05\\pm 0.01$ to $0.62\\pm 0.12$, and the hydronium first shell exchanges water (3.2 to 0.7 neighbors) for ethanol (0 to 1.6). At $x_{\\mathrm{EtOH}}=0.7301$, all mobile cells retain about one or more first-shell waters, whereas the nearly trapped cells remain persistently water-starved, averaging at most 0.4; chloride contact alone does not separate them. Because a water-to-water hop requires a nearby water acceptor, the low-water end of this relation is partly definitional, and the data do not establish whether contact causes water loss. Ethanol hosts the proton only transiently ($0.12\\pm 0.05$ of the time at highest ethanol). Frozen transfer scans show lower ethanol-side energies nearer transfer but provide no free-energy barrier.",
+  "authors": [
+   "Vishwajit Rajesh",
+   "Shiladitya Sengupta",
+   "Nandlal Pingua"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.soft",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Vishwajit Rajesh",
+  "pdf_url": "http://arxiv.org/pdf/2612.20132",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-12",
+  "tags": [
+   "active-learning",
+   "density-functional-theory",
+   "grotthuss",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes",
+  "topics": [
+   "Electrochemical Interfaces and Solvation",
+   "Ion Transport, Gradients, and Membranes",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20220": {
+  "abstract": "Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.",
+  "authors": [
+   "Can Polat",
+   "Mustafa Kurban",
+   "Erchin Serpedin",
+   "Hasan Kurban"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Can Polat",
+  "pdf_url": "http://arxiv.org/pdf/2612.20220",
+  "primary_category": "cs.LG",
+  "published": "2026-12-12",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-12"
+ },
+ "2612.20545": {
+  "abstract": "In metallic magnets, vacancies and substitutions on nonmagnetic sites modify the electronic states that mediate exchange between local moments. Theories directly addressing disorder-modified RKKY exchange have largely focused on dilute moments, leaving collective order on a dense and intact moment lattice less understood. To examine this regime, we study single crystals of GdGa$_{0.32}$Ge$_{1.39}$, in which the Gd sublattice remains fully occupied while the nonmagnetic framework contains substantial Ga substitution and a nominal vacancy concentration of 14.5\\%. Despite substantial nonstoichiometry, GdGa$_{0.32}$Ge$_{1.39}$ remains a weak-scattering metal with robust magnetic phases and ordering scales comparable to those of other metallic Gd--Ga--Ge compounds. Density functional theory calculations reveal how local structural relaxation accommodates these defects while preserving dispersive states at the Fermi level. These results provide an experimental benchmark for the dense-moment limit and strongly constrain theoretical models of nonmagnetic disorder in RKKY magnets.",
+  "authors": [
+   "Wenbo Han",
+   "Xuhao Zhang",
+   "Ziming Wu",
+   "Mengyu Gao",
+   "Yunong Wang",
+   "Gang Li",
+   "Han Ge",
+   "Liusuo Wu",
+   "Jie-Xiang Yu",
+   "Zhenzhong Shi"
+  ],
+  "categories": [
+   "cond-mat.str-el"
+  ],
+  "comment": "6 pages, 4 figures",
+  "first_author": "Wenbo Han",
+  "pdf_url": "http://arxiv.org/pdf/2612.20545",
+  "primary_category": "cond-mat.str-el",
+  "published": "2026-12-13",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Robust RKKY-like Magnetism in a Dense-Moment Metal with Nonmagnetic-Site Disorder",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.20653": {
+  "abstract": "Reliable measurement of equivalent series resistance (ESR) is essential for the characterization and use of Electric Double-Layer Capacitors (EDLCs). This study examines ESR measurement accuracy from an electrical engineering and metrological perspective. Time-domain ESR estimates obtained from the voltage change across a current transition are compared with RC-corrected estimates that account for the capacitive voltage change accumulated during the transition. This comparison quantifies the effect of neglecting the capacitive contribution under the adopted RC model. The effects of instrumentation, sampling time and four-terminal Kelvin connections, including terminal handling, are also discussed. ESR determined by Electrochemical Impedance Spectroscopy (EIS) is examined using the Havriliak-Negami (HN) model. For the device investigated, the HN model provides a better fit to the measured impedance magnitude than a simple series RLC model. Finally, the ESR determination by EIS and its dependence on the supercapacitor's (SC) State of Charge (SoC) is highlighted. The results quantify the order of magnitude of the deviation associated with neglecting the capacitive contribution and show how practical measurement factors affect ESR accuracy and repeatability. The findings provide guidance for obtaining and interpreting reliable ESR measurements of SCs.",
+  "authors": [
+   "Mauro Zucca",
+   "Mattia Bazzani",
+   "Helko van den Brom",
+   "Bengu Getiren Sevinc",
+   "Aldo Girimonte",
+   "Melika Hassanzadeh",
+   "René Kalbitz",
+   "Daniela Istrate",
+   "Houda Yahyaoui",
+   "Wei Zhao",
+   "Gert Rietveld"
+  ],
+  "categories": [
+   "physics.ins-det"
+  ],
+  "comment": "Submitted to IEEE Transactions on Instrumentation and Measurement (21 pages, 14 figures)",
+  "first_author": "Mauro Zucca",
+  "pdf_url": "http://arxiv.org/pdf/2612.20653",
+  "primary_category": "physics.ins-det",
+  "published": "2026-12-13",
+  "tags": [
+   "impedance-spectroscopy"
+  ],
+  "title": "ESR Measurement Accuracy in EDL Supercapacitors: RC Approximation and Method-Dependent Effects",
+  "topics": [
+   "Electrochemical Interfaces and Solvation",
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21153": {
+  "abstract": "Molecular interactions arise from extended electron distributions, yet point-atom potentials typically model local bonding and long-range interactions separately. We introduce TUCIP (Tunable Unbound Clouds for Interatomic Potentials), a conservative $O(3)$-equivariant potential that learns both from energies and forces alone. Each atom anchors one anisotropic Gaussian cloud and carries $k$ mobile valence clouds whose shared geometry determines local overlap, electrostatic screening, and dispersion. With one mobile cloud per atom, TUCIP achieves state-of-the-art energy and force accuracy across molecular and protein benchmarks. A linear probe of the frozen model shows that retaining the learned cloud positions reduces dipole error on unseen molecules by 15.5% relative to placing the same charges on the nuclei. With only the anchored clouds, TUCIP evaluates energies and forces for a 2,002-atom solvated protein using less than 5 GiB of memory on a single consumer GPU.",
+  "authors": [
+   "Can Polat",
+   "Mustafa Kurban",
+   "Erchin Serpedin",
+   "Hasan Kurban"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.LG",
+   "physics.comp-ph",
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Can Polat",
+  "pdf_url": "http://arxiv.org/pdf/2612.21153",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-13",
+  "tags": [],
+  "title": "Tunable Unbound Clouds for Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-13"
+ },
+ "2612.21271": {
+  "abstract": "Scattering of lattice vibrations by static defects is a fundamental process that governs energy transport in crystalline materials. Yet direct observation of how individual phonons interact with defects has remained elusive, requiring femtosecond resolution of their dynamics in momentum space. Here, we report ultrafast electron diffuse scattering measurements unveiling phonon-defect interactions in femtosecond laser-excited tungsten containing implanted point defects. We resolve nonequilibrium phonon dynamics in both time and momentum space and observe large-wavevector phonons scattering into smaller-wavevector modes of the same frequency. This redistribution conserves energy but not crystal momentum, directly revealing the two-phonon elastic scattering channel opened by defects. Molecular dynamics simulations reproduce our observations, providing microscopic insight into defect-mediated phonon scattering and its role in controlling energy transport in defective materials.",
+  "authors": [
+   "Umang Agarwal",
+   "Erki Metsanurk",
+   "Zhijiang Chen",
+   "Ling Wang",
+   "Mungo Frost",
+   "Nicholas J. Hartley",
+   "Fuhao Ji",
+   "Silvia Pandolfi",
+   "Alexander H. Reid",
+   "Peihao Sun",
+   "Xiaozhe Shen",
+   "Yongqiang Wang",
+   "Xijie Wang",
+   "Siegfried Glenzer",
+   "Alfredo A. Correa",
+   "Artur Tamm",
+   "Mianzhen Mo"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.app-ph",
+   "physics.atom-ph"
+  ],
+  "comment": null,
+  "first_author": "Umang Agarwal",
+  "pdf_url": "http://arxiv.org/pdf/2612.21271",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Capturing the phonon-defect interaction with femtosecond electron diffuse scattering",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21314": {
+  "abstract": "Bulk metallic glasses span diverse alloy families, but alloys based on tungsten (W)-the metal with the highest melting temperature-have remained a conspicuous exception because of their poor glass-forming ability. Here we report the first family of W-based bulk metallic glasses, discovered through an a priori alloy-design strategy guided by an icosahedral-rich Frank-Kasper phase. The resulting W-Co-Ta-B glasses combine record-breaking glass transition temperatures approaching 1,200K with high stiffness, hardness, and exceptional wear resistance up to 1,073K. Electron nanodiffraction, neutron diffraction, and ab initio molecular dynamics reveal pronounced five-fold order and diverse distorted motifs. Geometric frustration, efficient atomic packing, and diverse local environments increase the topological and chemical complexity of crystallization, establishing Frank-Kasper phases as structural and compositional prototypes for discovering new glass-forming alloys.",
+  "authors": [
+   "Limin Lai",
+   "Shengbiao Zhang",
+   "Chenyang Li",
+   "Carter Francis",
+   "Jian Liu",
+   "Joerg C. Neuefeind",
+   "Ke An",
+   "Paul M. Voyles",
+   "Wei Chen",
+   "Shengfeng Guo",
+   "Wen Chen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Limin Lai",
+  "pdf_url": "http://arxiv.org/pdf/2612.21314",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics"
+  ],
+  "title": "Tungsten-based bulk metallic glasses",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21401": {
+  "abstract": "We present CatHamIP, a single equivariant graph neural network for heterogeneous catalysis that predicts energy, forces, stress, and spin-polarized Kohn--Sham Hamiltonian matrices of multielement periodic systems in an atomic orbital basis. We pretrained CatHamIP on energies, forces, and stresses from a large-scale density-functional theory (DFT) dataset and on spin-independent Hamiltonian matrices distilled from a general-purpose machine-learning Hamiltonian model, and fine-tuned it on spin-polarized DFT data, mainly for metal surfaces and adsorbates. On surface test structures, CatHamIP predicted adsorption energies, band energies, and d-band centers with accuracy close to that of two standalone models trained separately, one on energy, forces, and stress only and the other on Hamiltonian matrices and magnetic moments. It also reproduced the well-known correlation between the adsorption energy and the d-band center on metals and alloys. For the H$_2$ dissociative adsorption on Cu(111), the activation energy relative to gas-phase H$_2$ and the clean surface agreed well with DFT calculations along the reaction path. The occupation of the anti-bonding $σ^*$ orbital of H$_2$, obtained from the predicted Hamiltonian matrices, increased sharply before the transition state, as in DFT, capturing the weakening and cleavage of the H--H bond in terms of electronic structure. In molecular dynamics of O on Co(0001), the d-band exchange splitting of O-bonded Co atoms correlated positively with the Co--O distance, again reproducing the DFT results. CatHamIP enables electronic structure analysis to be integrated directly into geometry optimization, reaction path searches, and molecular dynamics simulations.",
+  "authors": [
+   "Taishiro Wakamiya",
+   "Atsushi Ishikawa"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Taishiro Wakamiya",
+  "pdf_url": "http://arxiv.org/pdf/2612.21401",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "density-functional-theory",
+   "molecular-dynamics",
+   "neb"
+  ],
+  "title": "CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21444": {
+  "abstract": "What do foundation machine-learned interatomic potentials learn beyond energies and forces? Here we investigate whether the information contained in these models can be used to predict properties for which they were not explicitly trained. We extract atomic embeddings from the energy prediction head of the Universal Model for Atoms (UMA) and use them to construct representations of molecules and materials without retraining the foundation model. Using a common strategy, we predict adsorption energies on metal surfaces, relaxed energies of high-entropy oxides, formation energies and bulk moduli of high-entropy alloys, and electronic properties and bond dissociation energies of fluorinated molecules. We also show that these representations complement conventional chemical and structural descriptors for predicting methane uptake in metal-organic frameworks. The resulting models achieve accuracy comparable to or better than that of models developed specifically for these systems. For high-entropy alloys, accurate predictions across thousands of compositions are obtained using only 100 training structures. Furthermore, distances between latent representations allow us to select representative training structures before their target properties are known, often improving prediction accuracy relative to random selection. These results demonstrate that the chemical information learned by foundation interatomic potentials can be reused to predict diverse properties and guide the selection of structures for subsequent calculations, reducing the need for both property-specific representations and additional reference data.",
+  "authors": [
+   "Liping Liu",
+   "Pranoy Ray",
+   "Andrea Darù",
+   "Hongliang Xin",
+   "Laura Gagliardi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.dis-nn",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Liping Liu",
+  "pdf_url": "http://arxiv.org/pdf/2612.21444",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "adsorption",
+   "adsorption-energy"
+  ],
+  "title": "Beyond Energies and Forces: Latent Representations of Foundation Interatomic Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.21819": {
+  "abstract": "The response of liquid water to intense electric fields couples molecular polarization, cooperative hydrogen-bond (HB) reorganization, and proton transfer. Here, we develop a finite-field implementation of MB-pol to investigate bulk water using classical molecular dynamics (MD) and path-integral molecular dynamics (PIMD), supplemented by ring-polymer molecular dynamics (RPMD) for approximate quantum dynamics. A static homogeneous field progressively aligns the molecular dipoles and enhances their magnitudes, promotes tetrahedral and six-membered-ring order, suppresses HB exchange and translational motion, and produces persistent orientational correlations. At 0.3 V/A, no sustained translational diffusion is resolved over the analyzed time interval, and orientational and HB correlations become long-lived. Analysis of the oxygen structure factor, local environments, crystalline-cluster connectivity, and HB-ring topology reveals extensive, connected ice-like local order in PIMD simulations at 0.4 V/A, consistent with partial crystallization, with nearly 90% of molecules in ice-like environments and \\sim93% of HB rings being six-membered. This state differs from the amorphous ferroelectric glassy water (f-GW) state previously obtained from ab initio molecular dynamics simulations at 0.15 V/A, showing that field-induced arrest can lead to distinct microscopic structures. MB-pol simulations including quantum fluctuations lose stability between 0.4 and 0.5 V/A, compared with approximately 0.9 V/A with classical nuclei. Although MB-pol does not describe molecular dissociation, its PIMD trajectories lose stability at field strengths close to the ionization thresholds reported in field-emitter experiments. This proximity, together with the observed enhancement of proton-sharing fluctuations, suggests that the loss of stability may signal the approach to a dissociative regime.",
+  "authors": [
+   "Richa Rashmi",
+   "Gaetano Denaro",
+   "Ethan F. Bull-Vulpe",
+   "Henry Agnew",
+   "Francesco Paesani",
+   "Giuseppe Cassone"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Richa Rashmi",
+  "pdf_url": "http://arxiv.org/pdf/2612.21819",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "grotthuss",
+   "molecular-dynamics"
+  ],
+  "title": "From electrofreezing to quantum destabilization of MB-pol water under electric fields",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22082": {
+  "abstract": "Recent advances have shown that first-principles DFT+U techniques, such as DFT+U+J with parameters from linear response, are capable of high bandgap accuracy in transition metal oxides at a fraction of the computational cost of hybrid functionals. Extending the use of these functionals to defect calculations could save computational resources, but there is limited knowledge on whether such techniques are capable of reliably modelling defect energies. Furthermore, the use of separate U and J values for the same atomic species in different chemical environments, within the same system, can introduce significant errors into formation energy calculations. In this work, for ZrO2, HfO2, and TiO2, we compare calculated defect properties for PBE, DFT+U+J, and prior results from the literature. For ZrO2 and HfO2, we identify three different practical methods that address the environment-dependent U and J value problem acceptably well, unlike the default naïve approach that yields unphysical defect formation energies. Our proposed techniques all yield formation energies, transition levels and defect concentration predictions that, while not identical to each other, are qualitatively in line with literature values. In TiO2, the formation energies are reasonably accurate, yet the localisation behaviour differs from that of the most reliable literature comparators, indicating a remaining difficulty for DFT+U+J with shallow defect levels.",
+  "authors": [
+   "Daniel S. Lambert",
+   "David D. O'Regan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "Published in RSC Advances on 10 December 2024. https://doi.org/10.1039/d4ra07774a",
+  "first_author": "Daniel S. Lambert",
+  "pdf_url": "http://arxiv.org/pdf/2612.22082",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "dft-u",
+   "phase-stability"
+  ],
+  "title": "Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22351": {
+  "abstract": "Cracks and delamination in solid oxide fuel cells can arise from the stresses that heating and cooling build between the cell materials and at their interfaces, and predicting them requires the stiffness of porous layers at the operating temperature, for which data remain scarce. In this study, we use molecular dynamics to obtain the mechanical properties of porous La${0.6}$Sr${0.4}$Co${0.2}$Fe${0.8}$O$_{3-δ}$ (LSCF), gadolinium-doped ceria (GDC) and their $50/50$ composite. The structures were built by compacting nanoparticles, taken through three thermal cycles and, in separate runs, deformed between $300$ and $1100$~K. The compacted structures retain residual stress that continues to relax: the first heating swells all three irreversibly, and in later cycles their linear expansion coefficient follows the order measured by dilatometry at about half its magnitude. During deformation, this ongoing relaxation causes the stress to drift; a conventional least-squares fit yields a bulk modulus that rises with temperature in LSCF and GDC, whereas simulation-box fluctuations show no such rise, indicating that part of the relaxation is counted as stiffness. To separate these effects, a drift--history regression was developed that fits a stress-drift and a strain-history term alongside the elastic matrix across the six deformation runs, yielding all $21$ elastic constants between $300$ and $1100$~K. At $300$~K, the resulting elastic modulus lies within or just below the range measured on sintered samples, and in all three structures both the elastic and shear moduli are lower at $1100$~K than at $300$~K.",
+  "authors": [
+   "Felipe Hawthorne",
+   "Pedro A. Santos-Florez",
+   "Levy A. Galindo",
+   "Thiago Lopes",
+   "Nigel P. Brandon",
+   "Erich A. Müller",
+   "Cristiano F. Woellner",
+   "Daniela A. Damasceno"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Felipe Hawthorne",
+  "pdf_url": "http://arxiv.org/pdf/2612.22351",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-14",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Separating stress drift from stiffness in molecular dynamics of porous solid oxide fuel cell layers",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22398": {
+  "abstract": "Low-energy interlayer exchange coupling plays a crucial role in stabilizing long- range magnetic order in two-dimensional (2D) van der Waals magnets. Among this class of materials, bulk ferromagnetic CrSiTe3 is particularly notable for its crossover from 2D short-range spin correlations to three-dimensional (3D) long-range magnetic order driven by weak interlayer interactions, although the nature of this coupling remains elusive. Here, we employ high-resolution electron spin resonance (ESR) spec- troscopy up to 300 GHz to investigate the spin dynamics across the magnetic transition. Temperature-dependent ESR measurements reveal the emergence of an additional res- onance mode at approximately 50 K, above the bulk Curie temperature, appearing at 3.65 T at 100 GHz alongside the primary ferromagnetic resonance (FMR) mode at   3.18 T. Frequency-dependent analysis within a coupled-layer resonance model asso- ciates this branch with an out-of-phase collective response characterized by an effective antiferromagnetic interlayer exchange field. DFT+U calculations reveal a microscopic interlayer exchange network containing competing FM and AFM contributions, with the balance shifting toward a stronger AFM component as the temperature decreases. These results establish ESR as a sensitive probe of competing interlayer spin dynamics in CrSiTe3.",
+  "authors": [
+   "Shibnath Mandal",
+   "Oleksii Laguta",
+   "Soumik Das",
+   "Ulkar Jabbarli",
+   "Zdenek Sofer",
+   "Magdalena Birowska",
+   "Petr Neugebauer",
+   "Subhadeep Datta"
+  ],
+  "categories": [
+   "cond-mat.other"
+  ],
+  "comment": null,
+  "first_author": "Shibnath Mandal",
+  "pdf_url": "http://arxiv.org/pdf/2612.22398",
+  "primary_category": "cond-mat.other",
+  "published": "2026-12-14",
+  "tags": [
+   "density-functional-theory",
+   "dft-u"
+  ],
+  "title": "Detection of Competing Antiferromagnetic Interlayer Coupling in Bulk Ferromagnetic CrSiTe3 via ESR",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22484": {
+  "abstract": "A recent experiment reported ambient-pressure superconductivity at 30 K in Fe$_{1.11}$Se [M. Yang et al., J. Am. Chem. Soc. 148, 6695 (2026)], challenging the conventional view that even 3% excess Fe suppresses superconductivity in bulk FeSe. To clarify the relationship between interstitial Fe concentration and superconductivity in Fe$_{1+δ}$Se, we systematically investigate its electronic and magnetic structures for $δ= 0$, 0.0625, 0.1250, and 0.1875 via a closed-loop workflow combining density functional theory (DFT) and an effective Heisenberg spin model, where the DFT-parameterized model enumerates candidate magnetic configurations prior to DFT verification. This approach uncovers a previously unidentified mixed-dimer antiferromagnetic (AFM) state and reveals pronounced AFM fluctuations near $δ= 0.16$, where the uniformly oriented dimer AFM state is nearly degenerate with randomly mixed orthogonal dimer configurations, potentially suppressing the nematic phase in Fe$_{1+δ}$Se. Furthermore, beyond donating electrons to the FeSe layers, interstitial Fe induces an orbital-selective enhancement of the $d_{xy}$ density of states and an emergent $d_{z^2}$ spectral weight near the Fermi level. These findings suggest that at higher concentrations, the interstitial-Fe-promoted magnetic transition and Fermi surface reconstruction may be closely associated with the high-$T_c$ superconductivity in Fe$_{1.11}$Se. Our work indicates that depending on concentration, interstitial Fe acts as a pair-breaking impurity or a multifunctional modulator governing AFM fluctuations and electronic structure, advancing the understanding of superconductivity in iron chalcogenides with excess Fe. This DFT-spin-model framework also establishes an efficient paradigm for exploring complex magnetic landscapes and discovering novel low-energy magnetic states in quantum materials.",
+  "authors": [
+   "Jing Jiang",
+   "Yu-Qi Wang",
+   "Jun Fan",
+   "Zi-Feng Pan",
+   "Zhong-Yi Lu",
+   "Kai Liu"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.mtrl-sci",
+   "cond-mat.str-el"
+  ],
+  "comment": "11 pages, 9 figures, 3 tables",
+  "first_author": "Jing Jiang",
+  "pdf_url": "http://arxiv.org/pdf/2612.22484",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-14",
+  "tags": [
+   "chalcogenides",
+   "density-functional-theory",
+   "surface-reconstruction"
+  ],
+  "title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
+ },
+ "2612.22808": {
+  "abstract": "The electronic band structure is the critical characteristic of crystalline materials, determining their electrical and optical properties. Experimental investigations of electronic energy states are essential for both advancing materials science and driving technological innovation. Here, we introduce van der Waals tunneling spectroscopy as a method for probing the intrinsic electronic band structure of transition metal dichalcogenide heterobilayers. Using vertical Au/hBN/graphene tunnel junctions, we resolve multiple features in the differential conductance of TMD bilayers. For WS2/MoS2, comparison of the sequence and relative spacing of the measured features with the valley-resolved density of states calculated by density functional theory supports assignments to electronic states near Γ, K, M, and Q. In particular, the two prominent positive-bias resonances are consistent with interlayer hybridized valence states near Γ. The TMD bilayer sits on the grounded graphene electrode, outside the hBN tunnel barrier, allowing its electronic states to be probed without a separate electrostatic gate or applying an electric field. The signatures persist up to room temperature and across multiple material combinations, demonstrating the versatility of our approach.",
+  "authors": [
+   "Karolina Łempicka-Mirek",
+   "Jonas D. Ziegler",
+   "Jiang Cao",
+   "Nicolas Vetsch",
+   "Shengyu Shan",
+   "Yang Xu",
+   "Mauro Dossena",
+   "Takashi Taniguchi",
+   "Kenji Watanabe",
+   "Mathieu Luisier",
+   "Lukas Novotny"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci",
+   "physics.optics"
+  ],
+  "comment": "10 pages, 5 figures",
+  "first_author": "Karolina Łempicka-Mirek",
+  "pdf_url": "http://arxiv.org/pdf/2612.22808",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-14",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-14"
  }
 }

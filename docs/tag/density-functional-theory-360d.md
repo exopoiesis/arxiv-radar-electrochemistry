@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">852 papers</span>
+  <span class="paper-count">853 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,48 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="neb-360d.html">neb</a></div></td>
+<td>Taishiro Wakamiya et al.</td>
+<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22082.html">Evaluation of first-principles Hubbard and Hund corrected DFT for defect formation energies in non-magnetic transition metal oxides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-u-360d.html">dft-u</a> · <a href="phase-stability-360d.html">phase-stability</a></div></td>
+<td>Daniel S. Lambert et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22082">2612.22082</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22398.html">Detection of Competing Antiferromagnetic Interlayer Coupling in Bulk Ferromagnetic CrSiTe3 via ESR</a></div><div class="paper-tags"><a href="dft-u-360d.html">dft-u</a></div></td>
+<td>Shibnath Mandal et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22398">2612.22398</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22484.html">Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a> · <a href="surface-reconstruction-360d.html">surface-reconstruction</a></div></td>
+<td>Jing Jiang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22484">2612.22484</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-14</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.22808.html">Hybridized electronic states in TMD heterobilayers revealed by van der Waals tunneling spectroscopy</a></div></td>
+<td>Karolina Łempicka-Mirek et al.</td>
+<td><a href="http://arxiv.org/abs/2612.22808">2612.22808</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-13</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20545.html">Robust RKKY-like Magnetism in a Dense-Moment Metal with Nonmagnetic-Site Disorder</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>
+<td>Wenbo Han et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20545">2612.20545</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-12</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.20132.html">Persistent Water-Starved Hydronium States Accompany Slow Grotthuss Hopping in HCl/NaCl Water-Ethanol Electrolytes</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a> · <a href="grotthuss-360d.html">grotthuss</a> · <a href="mace-360d.html">mace</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Vishwajit Rajesh et al.</td>
+<td><a href="http://arxiv.org/abs/2612.20132">2612.20132</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-11</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17995.html">ICE-CP2K: Variational Coupling and Dual-Window Potential Referencing for Implicit Continuum Electrolytes in Gaussian and Plane Wave DFT</a></div><div class="paper-tags"><a href="electrochemical-interfaces-360d.html">electrochemical-interfaces</a></div></td>
@@ -26,6 +68,12 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.18044.html">GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a></div></td>
 <td>Yipeng Su et al.</td>
 <td><a href="http://arxiv.org/abs/2612.18044">2612.18044</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-11</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.19205.html">High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Rumana Hasan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.19205">2612.19205</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-10</td>
@@ -5084,47 +5132,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18887.html">Field-Selective Adsorption of Saccharin on Nickel: Mechanistic DFT Insights into Solvation, Protonation, and Coating Morphology</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="hydration-shell-360d.html">hydration-shell</a></div></td>
 <td>Aylar G. M. Ghashghaei et al.</td>
 <td><a href="http://arxiv.org/abs/2512.18887">2512.18887</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.21647.html">Automated Machine Learning Pipeline: Large Language Models-Assisted Automated Dataset Generation for Training Machine-Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Adam Lahouari et al.</td>
-<td><a href="http://arxiv.org/abs/2509.21647">2509.21647</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.15078.html">Superconductivity suppression and bilayer decoupling in Pr substituted YBa$_2$Cu$_3$O$_{7-δ}$</a></div></td>
-<td>Jinming Yang et al.</td>
-<td><a href="http://arxiv.org/abs/2510.15078">2510.15078</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17405.html">Magnetic, Structural, and Electronic Properties of CrOCl with the PBE Functional</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>Brahim Marfoua et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17405">2512.17405</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17467.html">Design Guidelines for Plasmon-Enhanced CsSn$_x$Ge$_{1-x}$I$_3$ Perovskite LEDs: A DFT-Informed FDTD Study</a></div></td>
-<td>Shoumik Debnath et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17467">2512.17467</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17625.html">Theoretical study on the electronic properties and multiorbital models of La$_3$Ni$_2$O$_7$ thin films on SrLaAlO$_4$ (001)</a></div></td>
-<td>Guanlin Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17625">2512.17625</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.17867.html">Interplay of Defects and the Charge Density Wave State in Hf-Doped ZrTe$_{3}$</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>
-<td>Ghilles Ainouche et al.</td>
-<td><a href="http://arxiv.org/abs/2512.17867">2512.17867</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18029.html">Long-range electrostatics for machine learning interatomic potentials is easier than we thought</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Dongjin Kim et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18029">2512.18029</a></td>
 </tr>
 </tbody></table>

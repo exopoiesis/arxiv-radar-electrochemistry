@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>corrosion — 7d</h1>
-  <span class="paper-count">2 papers</span>
+  <span class="paper-count">1 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="corrosion-30d.html">30d</a> <a href="corrosion-90d.html">90d</a> <a href="corrosion-360d.html">360d</a> <a href="corrosion-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -20,11 +20,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14783.html">Conditions for the growth of high-quality Ti-Al-N films by atom-by-atom growth simulations</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Hassan Ataalite et al.</td>
 <td><a href="http://arxiv.org/abs/2612.14783">2612.14783</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-07</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.11853.html">Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
-<td>Chenglong Qin et al.</td>
-<td><a href="http://arxiv.org/abs/2612.11853">2612.11853</a></td>
 </tr>
 </tbody></table>
