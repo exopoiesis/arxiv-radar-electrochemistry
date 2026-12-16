@@ -3085,5 +3085,153 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-14"
+ },
+ "2612.23511": {
+  "abstract": "The interplay of dispersion, charge transfer, and exchange repulsion defines the equilibrium adsorption structure, the formation energy curve, and the electrostatic properties of molecular adsorbates at surfaces. Many combinations of density functional approximations and dispersion corrections are available for modelling hybrid inorganic/organic interfaces with density functional theory. Here, we investigate a range of such combinations and their ability to predict consistent formation energy curves and electrostatic properties for conjugated polyaromatic molecules at metal surfaces. We identify characteristic features of charge-transfer processes, notably in the form of kinks in the formation energy curve and non-monotonic regions in the work function change. Some functional combinations provide unbalanced descriptions, leading to artificial adsorption wells for weakly bonded adsorbates. For adsorbates bound close to the substrate surface, unbalanced descriptions can lead to inconsistent representations of charge transfer and the pillow effect. While these effects do not necessarily materialise in errors in adsorption height, they lead to incorrect electrostatic properties, such as the change in work function. We find that the HSE06 functional with the MBD-NL dispersion correction provides the most consistent description for the tested systems and functionals. Clearly, further high-level validation and new density-consistent long-range corrected functionals are needed in the future.",
+  "authors": [
+   "Henry Thake",
+   "Lukas Hörmann",
+   "Matthew Stoodley",
+   "Reinhard J. Maurer"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Henry Thake",
+  "pdf_url": "http://arxiv.org/pdf/2612.23511",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "adsorption",
+   "density-functional-theory",
+   "phase-stability"
+  ],
+  "title": "Artefacts in binding energy curves of conjugated molecules adsorbed at metal surfaces: Balancing exchange repulsion and long-range dispersion",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23782": {
+  "abstract": "Adapting universal machine-learned interatomic potentials requires both accurate predictions and reliable behavior in atomistic simulations. Here we revisit delta-learning as a simple adaptation strategy, adding an independent, lightweight moment tensor correction to a frozen pretrained MACE potential. We compare this approach with five fine-tuning strategies through benchmarks spanning the thermodynamic and transport properties of liquid water, defect and dislocation behavior in tungsten, and equations of state and phase transitions in silica. Delta-learning achieves competitive accuracy across these diverse applications. Both delta-learning and replay-based fine-tuning successfully complete all tested calculations, whereas the other strategies exhibit instabilities or convergence difficulties in some simulation settings despite improved held-out prediction errors. Analysis of failure pathways further shows that delta-learning can retain the base model's physically reasonable energy response beyond the adaptation data. These results establish lightweight delta-learning as a strong practical baseline that combines predictive accuracy with simulation reliability without requiring pretraining-data replay. They also demonstrate the importance of evaluating adapted potentials through application-level properties and simulation outcomes, alongside held-out errors.",
+  "authors": [
+   "Wenwen Li",
+   "Nontawat Charoenphakdee",
+   "Yuta Tsuboi",
+   "So Takamoto"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "39 pages (27 pages of main text with 9 figures and 2 tables, plus 12 pages of Supplementary Information with 1 figure and 12 tables)",
+  "first_author": "Wenwen Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.23782",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "mace",
+   "phase-transitions"
+  ],
+  "title": "Revisiting delta-learning for reliable adaptation of universal interatomic potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.23832": {
+  "abstract": "Machine learning interatomic potentials (MLIPs) have substantially advanced atomistic simulations of bulk materials, yet their application to lithium-ion battery solid-electrolyte interfaces (SEIs) remains challenging. Electrochemical reactions involve charge transfer, interfacial polarization, and variable ionic charge states, thus demanding an explicitly long-range electrostatic interaction formulation, whereas existing electrostatic MLIPs rely either on arbitrary partial-charge partitioning or on latent charges without self-consistent charge equilibration. Here we introduce FACTO-ACKS2, a charge-density-informed framework that couples a local equivariant FACTO model with our proposed core-valence Atom-Condensed Kohn-Sham DFT Approximated to Second Order (ACKS2) nonlocal self-consistent electrostatic module. The framework is trained end-to-end against smeared reciprocal-space charge densities together with total energies and atomic forces, without requiring partition-derived atomic charge labels. We further construct a dataset containing more than 124 thousand interfacial configurations for metallic Li, lithiated graphite, and lithiated silicon anodes, paired with electrolyte formulations covering 3 common lithium salts, 20 primary electrolyte solvents, and 20 additives. Extensive evaluations demonstrate that FACTO-ACKS2 not only achieves high accuracy within explored formulation spaces, but also generalizes robustly across long-timescale reactive trajectories, large-size interfacial systems, and even solvent and additive molecules unseen in our training set. Overall, by integrating reciprocal-space charge density, energy, and force supervision, FACTO-ACKS2 enables predictive, first-principles-accurate simulations of complex electrochemical interfaces while maintaining explicit electronic fidelity.",
+  "authors": [
+   "Taiping Hu",
+   "Runze Liu",
+   "Li Fu",
+   "Chang Han",
+   "Siyuan Liu",
+   "Tianze Zheng",
+   "Sheng Gong",
+   "Bin Jin",
+   "Xinyan Wang",
+   "Wen Yan",
+   "Kuang Yu",
+   "Shenzhen Xu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Taiping Hu",
+  "pdf_url": "http://arxiv.org/pdf/2612.23832",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "electrochemical-interfaces"
+  ],
+  "title": "FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24245": {
+  "abstract": "Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as the test system. Reference data are computed with Quantum ESPRESSO at the PBE+D4 level, which reproduce the site ordering of all-electron results. Seven representative architectures, namely GAP, DeePMD-kit, ALIGNN-FF, NequIP, Allegro, MACE and SevenNet, are trained from scratch on a narrow 81-frame dataset and evaluated with comparable protocols. All potentials reproduce the adsorption geometries to within 0.05 Å, whereas adsorption energies deviate by up to 55 meV. The spread is traced to sparse sampling of the dissociation limit rather than to the architectures. For weakly bound heavy-element adsorbates, coverage of the desorption coordinate in the reference data therefore matters more than the choice of model. The openly available workflow provides a validated starting point for developing targeted MLIPs for SHEs.",
+  "authors": [
+   "Shiladitya Karmakar",
+   "Miroslav Iliaš",
+   "Dipayan Sen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Shiladitya Karmakar",
+  "pdf_url": "http://arxiv.org/pdf/2612.24245",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "adsorption",
+   "adsorption-energy",
+   "density-functional-theory",
+   "mace",
+   "mlip"
+  ],
+  "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.24278": {
+  "abstract": "Schrödingerization embeds non-unitary transport dynamics into unitary evolution, offering a route to quantum simulation of radiation transport. We numerically validate Schrödingerization for three-dimensional proton dose calculation in patient CT geometries and assess the limits of dose recovery and quantum readout. Our deterministic model of primary proton transport uses the continuous slowing-down and small-angle Fokker-Planck approximations to the linear Boltzmann equation. Across 8,640 beamlets from eight patients, the model's classical steady-state solution reduced the mean absolute error in high-dose regions relative to Geant4 Monte Carlo from 3.13% with the Hong pencil beam algorithm to 1.81%. We evaluated Schrödingerization in GPU simulations of 25 cropped beamlets spanning 45.6-180.5 MeV, with up to $3.13\\times10^7$ unknowns in the original transport system. For the 20 beamlets at 45.6-72.3 MeV, the median relative $L_2$ dose error was $4.47\\times10^{-5}$ against the classical steady-state solution and $3.72\\times10^{-7}$ against the classical solution at the same evolution time. For the four beamlets at 133.4-180.5 MeV, longer evolution reduced the finite-time error below $10^{-4}$, but shifting the recovery window toward larger auxiliary-coordinate values amplified the auxiliary-grid error. Our readout analysis shows that the same shift exponentially suppresses the geometric factor in the ideal quantum projection probability. Recovery-window placement therefore constrains both the accuracy of the recovered dose and the efficiency of quantum readout.",
+  "authors": [
+   "Mohan Wang",
+   "Kaiwen Weng",
+   "Zheng Ma",
+   "Junpeng Hu",
+   "Tingxin Xie",
+   "Lei Zhang"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Mohan Wang",
+  "pdf_url": "http://arxiv.org/pdf/2612.24278",
+  "primary_category": "quant-ph",
+  "published": "2026-12-15",
+  "tags": [
+   "proton-transport"
+  ],
+  "title": "Schrödingerization as a Quantum Approach to CT-Based Proton Dose Calculation",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-15"
  }
 }

@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>origin-of-life — 360d</h1>
-  <span class="paper-count">69 papers</span>
+  <span class="paper-count">68 papers</span>
   <nav class="window-nav"><a href="origin-of-life-7d.html">7d</a> <a href="origin-of-life-30d.html">30d</a> <a href="origin-of-life-90d.html">90d</a> <strong>360d</strong> <a href="origin-of-life-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -422,11 +422,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16515.html">The Universe Learning Itself: On the Evolution of Dynamics from the Big Bang to Machine Intelligence</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a> · <a href="reaction-networks-360d.html">reaction-networks</a></div></td>
 <td>Pradeep Singh et al.</td>
 <td><a href="http://arxiv.org/abs/2512.16515">2512.16515</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.09737.html">Neutral theory of cooperative dynamics</a></div></td>
-<td>Jordi Piñero et al.</td>
-<td><a href="http://arxiv.org/abs/2506.09737">2506.09737</a></td>
 </tr>
 </tbody></table>

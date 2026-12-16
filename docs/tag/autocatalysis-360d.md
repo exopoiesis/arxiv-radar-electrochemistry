@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>autocatalysis — 360d</h1>
-  <span class="paper-count">46 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="autocatalysis-7d.html">7d</a> <a href="autocatalysis-30d.html">30d</a> <a href="autocatalysis-90d.html">90d</a> <strong>360d</strong> <a href="autocatalysis-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -284,11 +284,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.15662.html">Emergence of spatiotemporal patterns in a fuel-driven coupled cooperative supramolecular system</a></div></td>
 <td>Akta Singh et al.</td>
 <td><a href="http://arxiv.org/abs/2601.15662">2601.15662</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18438.html">Life as Non-Normal Chemical Accelerator</a></div></td>
-<td>Didier Sornette et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18438">2512.18438</a></td>
 </tr>
 </tbody></table>
