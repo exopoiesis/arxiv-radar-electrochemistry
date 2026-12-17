@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">574 papers</span>
+  <span class="paper-count">571 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3440,23 +3440,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20804.html">Towards predictive atomistic simulations of SiC crystal growth</a></div></td>
 <td>Alexander Reichmann et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20804">2512.20804</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18630.html">Smart nudging for efficient routing through networks</a></div><div class="paper-tags"><a href="aimd-360d.html">aimd</a></div></td>
-<td>Pouria M. Oqaz et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18630">2512.18630</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18716.html">Extreme Nanoconfinement Reshapes the Self-Dissociation of Water</a></div></td>
-<td>Chenyu Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18716">2512.18716</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18775.html">Peeling-Induced Rolling and Heterogeneous Adhesion in Blistered Films</a></div></td>
-<td>Amit Kumar Pandey et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18775">2512.18775</a></td>
 </tr>
 </tbody></table>

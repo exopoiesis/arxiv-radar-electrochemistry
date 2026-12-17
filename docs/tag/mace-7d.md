@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mace — 7d</h1>
-  <span class="paper-count">8 papers</span>
+  <span class="paper-count">6 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27006.html">Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay</a></div></td>
+<td>Simin Huo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27006">2612.27006</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23782.html">Revisiting delta-learning for reliable adaptation of universal interatomic potentials</a></div><div class="paper-tags"><a href="phase-transitions-7d.html">phase-transitions</a></div></td>
@@ -44,23 +50,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17754.html">Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
 <td>Kyle Noordhoek et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17754">2612.17754</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.14588.html">Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Abhishek Ojha et al.</td>
-<td><a href="http://arxiv.org/abs/2612.14588">2612.14588</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15193.html">Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="adsorption-7d.html">adsorption</a> · <a href="mlip-7d.html">mlip</a> · <a href="water-adsorption-7d.html">water-adsorption</a></div></td>
-<td>Aditya Karande et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15193">2612.15193</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.15846.html">A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</a></div></td>
-<td>Linda Ungerboeck et al.</td>
-<td><a href="http://arxiv.org/abs/2612.15846">2612.15846</a></td>
 </tr>
 </tbody></table>

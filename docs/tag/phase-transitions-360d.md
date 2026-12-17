@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>phase-transitions — 360d</h1>
-  <span class="paper-count">54 papers</span>
+  <span class="paper-count">53 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <strong>360d</strong> <a href="phase-transitions-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -332,11 +332,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23460.html">False-vacuum decay and flaws in Frampton&#x27;s model of the origin of life</a></div><div class="paper-tags"><a href="origin-of-life-360d.html">origin-of-life</a></div></td>
 <td>Andrzej Czarnecki et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23460">2512.23460</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16515.html">The Universe Learning Itself: On the Evolution of Dynamics from the Big Bang to Machine Intelligence</a></div><div class="paper-tags"><a href="origin-of-life-360d.html">origin-of-life</a> · <a href="reaction-networks-360d.html">reaction-networks</a></div></td>
-<td>Pradeep Singh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16515">2512.16515</a></td>
 </tr>
 </tbody></table>

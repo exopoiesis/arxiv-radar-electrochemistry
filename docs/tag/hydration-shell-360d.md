@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>hydration-shell — 360d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="hydration-shell-7d.html">7d</a> <a href="hydration-shell-30d.html">30d</a> <a href="hydration-shell-90d.html">90d</a> <strong>360d</strong> <a href="hydration-shell-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.04280.html">Robust, High-Contrast, Recyclable Zinc-Based Dynamic Windows via Synergistic Electrolyte and Interfacial Engineering</a></div><div class="paper-tags"><a href="formate-360d.html">formate</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Fei Peng et al.</td>
 <td><a href="http://arxiv.org/abs/2602.04280">2602.04280</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.18887.html">Field-Selective Adsorption of Saccharin on Nickel: Mechanistic DFT Insights into Solvation, Protonation, and Coating Morphology</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Aylar G. M. Ghashghaei et al.</td>
-<td><a href="http://arxiv.org/abs/2512.18887">2512.18887</a></td>
 </tr>
 </tbody></table>

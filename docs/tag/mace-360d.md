@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27006.html">Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay</a></div></td>
+<td>Simin Huo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.27006">2612.27006</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.23782.html">Revisiting delta-learning for reliable adaptation of universal interatomic potentials</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
 <td>Wenwen Li et al.</td>
@@ -1208,11 +1214,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.18020.html">SimplySQS: An Automated and Reproducible Workflow for Special Quasirandom Structure Generation with ATAT</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
 <td>Miroslav Lebeda et al.</td>
 <td><a href="http://arxiv.org/abs/2510.18020">2510.18020</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.11077.html">A probabilistic foundation model for crystal structure denoising, phase classification, and order parameters</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Hyuna Kwon et al.</td>
-<td><a href="http://arxiv.org/abs/2512.11077">2512.11077</a></td>
 </tr>
 </tbody></table>

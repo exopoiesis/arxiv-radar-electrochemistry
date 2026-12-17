@@ -3233,5 +3233,77 @@
    "Ion Transport, Gradients, and Membranes"
   ],
   "updated": "2026-12-15"
+ },
+ "2612.25500": {
+  "abstract": "Solute interactions with crystalline defects govern the macroscopic properties of alloys, yet computing their binding energies across chemical and defect spaces remains expensive. We introduce a framework that predicts solute-defect binding energies from first-principles calculations on defect-free bulk crystals alone. Two linear models using atomic cluster expansion descriptors are trained on density functional theory calculations of dilute solute substitutions in binary intermetallic prototypes, capturing static binding energies and solute-induced forces driving atomic relaxation. We parameterize the framework for 571 combinations of 16 metallic solvents and 36 solute elements. The models reproduce first-principles binding energies at grain boundaries, dislocations, vacancies, and self-interstitials. Predicted yield strengths for Al and Fe binary alloys agree with experiments. Grain-boundary segregation isotherms and solid-solution strengthening can be computed for all these chemistries. Rapid prediction of solute-defect binding energies across multiple defect types enables the simultaneous optimization of several defect-related properties, which we demonstrate by screening dilute tungsten alloys for additions that both resist grain growth and strengthen the grain interior.",
+  "authors": [
+   "Deepak Somani",
+   "Anirudh Raju Natarajan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Deepak Somani",
+  "pdf_url": "http://arxiv.org/pdf/2612.25500",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-15",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Machine-learning solute-defect binding energies across the periodic table",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-15"
+ },
+ "2612.25688": {
+  "abstract": "The realization of two-dimensional electron gases (2DEGs) at perovskite oxide heterointerfaces has emerged as a powerful platform for engineering electronic and magnetic phenomena for spintronic applications. Among these systems, the KTaO3/LaTiO3 heterointerface has attracted considerable attention as a host of orientation-dependent emergent ground states: ferromagnetic ordering at (100)-oriented interfaces and superconductivity at (110) and (111) oriented interfaces, yet the microscopic origin of the ferromagnetic state, its dependence on the LaTiO3 thickness, and its sensitivity to interfacial termination remain poorly understood and largely unexplored. Here, we present systematic first-principles density functional theory (DFT+U) calculations investigating the structural, electronic, and magnetic properties at the KTaO3 (100)/LaTiO3 heterointerface as a function of LaTiO3 thickness and interfacial termination. We demonstrate that the ferromagnetic ordering in the TaO2/LaO-terminated system is of intrinsic interfacial origin, the thickness-dependent TiO6 octahedral reconstruction controls the Ti 3d on-site charge occupation and exchange splitting. The TaO2/LaO-terminated interface exhibits a strongly spin-polarized metallic state with a spin polarization at EF of P(EF) ~ +70.4% and a near-complete spin-up polarization of the occupied Ti 3d states of Pocc ~ +99.2%. Remarkably, switching the interfacial termination to KO/TiO2 drives a reversal of both spatial character and orbital symmetry of the ferromagnetic ordering from interface-driven t2g spin-up to interior-driven eg spin-down polarization with occupied spectral weight of Pocc ~ -88.4%, while the spin polarization at EF reduces to P(EF) ~ +1.3%. These findings establish interfacial termination as a decisive control parameter for engineering ferromagnetic ordering at KTaO3-based oxide heterointerfaces for spintronic devices.",
+  "authors": [
+   "Mostafa I. S. Marzouk"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "This preprint has not undergone peer review or any post-submission improvements or corrections. The Version of Record of this article is published in Journal of Materials Science, and is available online at https://doi.org/10.1007/s10853-026-14240-3",
+  "first_author": "Mostafa I. S. Marzouk",
+  "pdf_url": "http://arxiv.org/pdf/2612.25688",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-16",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "dft-u"
+  ],
+  "title": "Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.27006": {
+  "abstract": "Modern SO(3)- and SE(3)-equivariant graph neural networks compute high-order spherical-tensor features ($l \\ge 2$) in hidden layers, yet rigid-pose decoders on globally pooled descriptors typically project onto first-order vectors ($l=1$ Kabsch/SVD or 6D Gram-Schmidt). We analyze this interface via the second-order rotation Gram matrix $M_{ab}(v^{(l)}) = (L_a v^{(l)})^\\top (L_b v^{(l)})$ of real SO(3) irreps. Linear $l=1$ readouts cannot access $l \\ge 2$ channels (Schur's lemma), while the Riemannian Gauss-Newton Hessian of multi-order alignment equals the weighted Gram matrix $H(R) = R H_0 R^\\top$, enabling a constant-Hessian body-frame solver. Single-channel real irreps stratify across $l=1$ (mandatory blind axis), $l=2$ (Frobenius constancy on $S^4$, motivating $-\\log\\det M$ conditioning), and $l=3,4$, where anticoherent harmonics achieve exact isotropy ($κ=1$). We introduce MOGN, a lightweight decoding head (+64 to +612 parameters) combining Gauss-Newton implicit differentiation, $O_{24}$ multi-start screening, and zero-retraining O(3) parity chirality. On QM9 rotation recovery, MOGN (50.1% Direct, 55.7% $+O_{24}$ $<5^\\circ$) outperforms seven $l=1$ controls ($\\le 12.5$%) and transfers across TFN, Equiformer-3D, and MACE. On unseen-Pfam LOBSTER 2024 cross-scaffold ligand overlay, switching only the rotation head lifts pure-neural ComboTanimoto from 0.617 ($47.9^\\circ$) to 0.816 ($19.2^\\circ$). Warm-starting smooth SE(3) refinement beats Open3DALIGN on 95.0% of flexible $K=10$ pairs ($Δ\\mathrm{Combo}=+0.081$) and matches 24-start ROCS-Grad-24 with 3-4x fewer starts per conformer (at higher per-pair latency). Without retraining, dual-branch O(3) parity reaches 99.93% mirror-inversion accuracy on 253 chiral PDB ligands (72.7% cross-scaffold enantiomer preference).",
+  "authors": [
+   "Simin Huo",
+   "Ning Li"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": null,
+  "first_author": "Simin Huo",
+  "pdf_url": "http://arxiv.org/pdf/2612.27006",
+  "primary_category": "cs.LG",
+  "published": "2026-12-16",
+  "tags": [
+   "mace"
+  ],
+  "title": "Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-16"
  }
 }
