@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">856 papers</span>
+  <span class="paper-count">854 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28535.html">Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations</a></div></td>
+<td>L. Fedina et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28535">2612.28535</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a></div></td>
+<td>Noah J. Hourigan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25688.html">Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-u-360d.html">dft-u</a></div></td>
@@ -5126,29 +5138,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20313.html">Finite-Temperature Thermally-Assisted-Occupation Density Functional Theory, Ab Initio Molecular Dynamics, and Quantum Mechanics/Molecular Mechanics Methods</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Shaozhi Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20313">2512.20313</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.04144.html">Orbital mixing as key ingredient for magnetic order in a van der Waals ferromagnet</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a></div></td>
-<td>Alessandro De Vita et al.</td>
-<td><a href="http://arxiv.org/abs/2507.04144">2507.04144</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.03460.html">&quot;Aftereffects&#x27;&#x27; phenomenon in $^{111}$In($\rightarrow$$^{111}$Cd)-implanted $α$-Al$_2$O$_3$ single crystals: Novel approach integrating experimental double-model analysis with density-functional theory</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
-<td>G. N. Darriba et al.</td>
-<td><a href="http://arxiv.org/abs/2509.03460">2509.03460</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19384.html">Anomalous lattice specific heat and rattling phonon modes in quadruple perovskites</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="dft-u-360d.html">dft-u</a></div></td>
-<td>Valentin Yu. Irkhin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19384">2512.19384</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19916.html">Electronic and magnetic properties of the NdNiO$_2$/SrTiO$_3$ thin films</a></div></td>
-<td>Sajid Sekh et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19916">2512.19916</a></td>
 </tr>
 </tbody></table>

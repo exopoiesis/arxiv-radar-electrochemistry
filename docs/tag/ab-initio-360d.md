@@ -16,10 +16,28 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28723.html">Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a></div></td>
+<td>Imogen Daisy Smith et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28723">2612.28723</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28917.html">Nonreciprocal magnetotransport through unidimensional helical states in crystalline Bismuth Josephson junctions</a></div></td>
+<td>Matthieu Bard et al.</td>
+<td><a href="http://arxiv.org/abs/2612.28917">2612.28917</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-16</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25688.html">Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="dft-u-360d.html">dft-u</a></div></td>
 <td>Mostafa I. S. Marzouk</td>
 <td><a href="http://arxiv.org/abs/2612.25688">2612.25688</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-16</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27486.html">A combined ab initio and crystal-field approach to high-throughput searches for stable rare-earth magnets</a></div></td>
+<td>Vladimir Antropov</td>
+<td><a href="http://arxiv.org/abs/2612.27486">2612.27486</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-15</td>
@@ -2870,23 +2888,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20313.html">Finite-Temperature Thermally-Assisted-Occupation Density Functional Theory, Ab Initio Molecular Dynamics, and Quantum Mechanics/Molecular Mechanics Methods</a></div><div class="paper-tags"><a href="aimd-360d.html">aimd</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Shaozhi Li et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20313">2512.20313</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.03460.html">&quot;Aftereffects&#x27;&#x27; phenomenon in $^{111}$In($\rightarrow$$^{111}$Cd)-implanted $α$-Al$_2$O$_3$ single crystals: Novel approach integrating experimental double-model analysis with density-functional theory</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>G. N. Darriba et al.</td>
-<td><a href="http://arxiv.org/abs/2509.03460">2509.03460</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19384.html">Anomalous lattice specific heat and rattling phonon modes in quadruple perovskites</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="dft-u-360d.html">dft-u</a></div></td>
-<td>Valentin Yu. Irkhin et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19384">2512.19384</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.19906.html">Topological character of the antiferromagnetic EuMg$_{2}$Bi$_{2}$</a></div></td>
-<td>Mazharul Islam Mondal et al.</td>
-<td><a href="http://arxiv.org/abs/2512.19906">2512.19906</a></td>
 </tr>
 </tbody></table>

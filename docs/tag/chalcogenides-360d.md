@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>chalcogenides — 360d</h1>
-  <span class="paper-count">47 papers</span>
+  <span class="paper-count">45 papers</span>
   <nav class="window-nav"><a href="chalcogenides-7d.html">7d</a> <a href="chalcogenides-30d.html">30d</a> <a href="chalcogenides-90d.html">90d</a> <strong>360d</strong> <a href="chalcogenides-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -284,17 +284,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.10370.html">Kinetically accessible 1D magnetic chains of transition-metal chalcogenides and halides on van der Waals surfaces</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
 <td>Canbo Zong et al.</td>
 <td><a href="http://arxiv.org/abs/2507.10370">2507.10370</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.04144.html">Orbital mixing as key ingredient for magnetic order in a van der Waals ferromagnet</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Alessandro De Vita et al.</td>
-<td><a href="http://arxiv.org/abs/2507.04144">2507.04144</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.16387.html">Orbital-related gyrotropic responses in Cu$_2$WSe$_4$ and chirality indicator</a></div></td>
-<td>Kazuki Nakazawa et al.</td>
-<td><a href="http://arxiv.org/abs/2512.16387">2512.16387</a></td>
 </tr>
 </tbody></table>

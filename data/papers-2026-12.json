@@ -3305,5 +3305,142 @@
    "Machine-Learned Potentials for Sulfides and Minerals"
   ],
   "updated": "2026-12-16"
+ },
+ "2612.27486": {
+  "abstract": "We combine ab initio pseudopotential calculations with a single-ion crystal-field model for high-throughput screening of rare-earth magnets. Magnetic 4f-core pseudopotentials retain the exchange field of the localized 4f spin during structural relaxation. We use total energies to assess stability against decomposition and compare magnetic states and defect configurations. The crystal and exchange fields from ground-state density-functional theory split and mix the 4f n multiplets. Thermal averaging over these levels gives the temperature dependence of the 4f magnetization and anisotropy, which ground-state calculations alone cannot provide. For SmCo5 and NdCo5 we follow the levels as the Co magnetization rotates and compare their spacings with neutron excitation energies. In NdCo5 the lowest levels lie closer together along c than in the basal plane. Their thermal occupation weakens the Nd preference for the plane and allows the Co anisotropy to rotate the moment toward c.",
+  "authors": [
+   "Vladimir Antropov"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Vladimir Antropov",
+  "pdf_url": "http://arxiv.org/pdf/2612.27486",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-16",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "A combined ab initio and crystal-field approach to high-throughput searches for stable rare-earth magnets",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-16"
+ },
+ "2612.28535": {
+  "abstract": "The structural evolution of radiation-induced defects in Si, progressing from the initial Watkins divacancy configuration pinned by two self-interstitials (V2-2I) to a new stable hexagonal H-Si113 phase, is investigated using in situ high-resolution transmission electron microscopy (HRTEM) irradiation experiments coupled with extensive HRTEM investigations and image simulations, geometric phase analysis (GPA), and density functional theory (DFT) calculations. We demonstrate that regardless of the implanted ion mass (Er+ vs. O+) or irradiation source (400 keV and 1250 keV electrons), the structural transformation follows a universally identical pathway. The dynamic HRTEM contrast evolution from the pristine V2-I-{113} state to the final H-Si113 structure is consistently described by a distinctive rhombus composed of four high-brightness spots. Notably, two lateral side spots lying along the horizontal axis within this configuration always exhibit enhanced brightness, directly signifying the formation of the Watkins divacancy core. The presence of oxygen decorating the dangling bonds cannot be excluded, as it further amplifies the intensity of these horizontal lateral spots. Strikingly, these bright spots correspond precisely to the atomic chains of the silicon lattice accumulating divacancies, with a localized crystallographic shear (~1.5 A) along <332> serving as the sole distinguishing factor between the evolving structures. This invariance and high thermal stability up to 700 C are rooted in a localized reconstruction mechanism confined entirely within the second coordination sphere of the defect core, where two split self-interstitials systematically shift from their native lattice sites directly into a divacancy configuration to form a pair of four-fold coordinated defects (FFCDs) accommodating stable di-interstitials, and finally the new H-Si113 phase.",
+  "authors": [
+   "L. Fedina",
+   "A. Gutakovskii",
+   "N. Zakharov",
+   "N. Sobolev"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "30 pages, 10 figures, Dedicated to Academician A.L. Aseev on the occasion of his 80th birthday",
+  "first_author": "L. Fedina",
+  "pdf_url": "http://arxiv.org/pdf/2612.28535",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28720": {
+  "abstract": "Molecular diffusion at surfaces underpins processes ranging from heterogeneous catalysis to molecular self-assembly, yet its microscopic mechanisms are often inferred indirectly from macroscopic observables, such as diffusion coefficients. Here, we use benzene as a prototypical molecular adsorbate to investigate diffusion on graphene/Ni(111) and h-BN/Ni(111) using helium spin-echo spectroscopy, van der Waals density functional theory and Green-Kubo calculations. Despite forming the same commensurate molecular overlayer as on graphite, both supported interfaces exhibit thermally activated jump diffusion, in contrast to the previously established continuous Brownian motion on graphite. Moreover, despite nearly identical activation barriers, the two supported 2D materials display contrasting microscopic dynamics, revealing differences in diffusion pathways and intermolecular correlations. On graphene, diffusion is dominated by short-range hopping and pronounced collective correlations associated with repulsive intermolecular interactions, whereas h-BN supports anisotropic motion, longer-range jumps and an additional confined-motion component. Calculations further reveal a substantial influence of the supporting Ni substrate on molecular friction. These findings demonstrate that macroscopic transport properties and activation barriers alone cannot fully describe microscopic diffusion, which instead emerges from the interplay of the adsorption-energy landscape, intermolecular correlations and dissipative coupling.",
+  "authors": [
+   "Noah J. Hourigan",
+   "Louie Slocombe",
+   "Adam P. Motala",
+   "Emanuel Bahn",
+   "Boyao Liu",
+   "Jack Kelsall",
+   "Marco Sacchi",
+   "Anton Tamtögl"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": null,
+  "first_author": "Noah J. Hourigan",
+  "pdf_url": "http://arxiv.org/pdf/2612.28720",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "adsorption",
+   "density-functional-theory"
+  ],
+  "title": "Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28723": {
+  "abstract": "Machine-learned interatomic potentials (MLIPs) offer a route to simulations with ab initio accuracy at orders of magnitude lower computational cost, but their development for condensed-phase applications requires identifying systematic deficiencies in their description of intermolecular interactions. Here, we use MACE-OFF24(M), a short-range transferable force field for organic molecules, to evaluate density, isothermal compressibility, volumetric expansion coefficient, enthalpy of vaporisation and surface tension, starting from a benchmark of 146 neat organic solvents from the Virtual Chemistry database. Comparison with experimental data and an empirical force field through molecular clustering reveals a pronounced dependence of prediction errors on molecular chemistry, with particularly large overestimations of thermodynamic response functions and underestimations of surface tension for halogenated compounds and flexible aliphatics, contrasting with the considerably better description of response functions in polyfunctional hydrogen-bonding liquids. These findings, together with an analysis of the training dataset, motivate chemically targeted sampling of bulk and interfacial configurations, alongside an assessment of the choice of reference electronic structure method and interaction range.",
+  "authors": [
+   "Imogen Daisy Smith",
+   "Marcello Sega"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.soft"
+  ],
+  "comment": "10 pages, 7 figures",
+  "first_author": "Imogen Daisy Smith",
+  "pdf_url": "http://arxiv.org/pdf/2612.28723",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-17",
+  "tags": [
+   "ab-initio",
+   "mace"
+  ],
+  "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.28917": {
+  "abstract": "We investigate nonreciprocal magnetotransport in crystalline bismuth nanowires connected to superconducting electrodes, both in the normal state (above the electrode superconducting critical temperature) and in the proximity-induced superconducting state where a supercurrent flows through the wire. In the induced superconducting state, nonreciprocity takes the form of a Josephson diode effect -- a different critical current for positive and negative current bias. In the normal state, nonreciprocity takes the form of a bilinear magnetoresistance, linear in both current and magnetic field. In the device on which we conducted experiments both in the normal and superconducting states, we find that both nonreciprocal responses display closely matching dependence on the magnetic field orientation, including a sign change at the same in-plane field angle. This suggests a common origin for both responses: a current-induced spin polarization along a well defined crystalline axis. The field dependence of the nonreciprocal critical current is consistent with a situation in which the supercurrent is carried by $\\sim 50-100$ spin-momentum-locked, ballistic one-dimensional helical channels, in agreement with the bulk higher-order crystalline topology of bismuth established in previous works. These measurements are complemented with \\textit{ab initio} calculations of the (nested) Wilson loops and spin-resolved topology of bulk bismuth, surface angular momentum texture, as well as the Rashba-Edelstein response of the crystal facets for different nanowire devices to be published.",
+  "authors": [
+   "Matthieu Bard",
+   "Alexandre Bernard",
+   "Alik Kasumov",
+   "Y. A. Kasumov",
+   "D. Volkov",
+   "Franck Fortuna",
+   "Meydi Ferrier",
+   "Richard Deblock",
+   "François Brisset",
+   "Nathaniel Finding",
+   "Gilles Patriarche",
+   "Sophie Guéron",
+   "Hélène Bouchiat"
+  ],
+  "categories": [
+   "cond-mat.mes-hall"
+  ],
+  "comment": "27 pages, 26 figures, ab initio calculations will be added in a future version",
+  "first_author": "Matthieu Bard",
+  "pdf_url": "http://arxiv.org/pdf/2612.28917",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-17",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Nonreciprocal magnetotransport through unidimensional helical states in crystalline Bismuth Josephson junctions",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
  }
 }
