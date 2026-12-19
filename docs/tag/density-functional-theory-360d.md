@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">854 papers</span>
+  <span class="paper-count">850 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5114,29 +5114,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20358.html">Co$_2$MnZ (Z = Al, Si, Ga, Ge, Sn) Heusler alloys as candidate materials for spintronic and microelectronic applications: Electronic structure, transport, and magnetism</a></div></td>
 <td>Vyacheslav V. Marchenkov et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20358">2512.20358</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.02715.html">Revealing the Electronic Structure of van der Waals Antiferromagnetic NiPS$_3$ through Synchrotron-Based $μ$-ARPES and Alkali Metal Dosing</a></div></td>
-<td>Yifeng Cao et al.</td>
-<td><a href="http://arxiv.org/abs/2407.02715">2407.02715</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2505.03698.html">Bridging constrained random-phase approximation and linear response theory for computing Hubbard parameters</a></div><div class="paper-tags"><a href="dft-u-360d.html">dft-u</a></div></td>
-<td>Alberto Carta et al.</td>
-<td><a href="http://arxiv.org/abs/2505.03698">2505.03698</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20281.html">Localization and coherent control of 25 nuclear spins in Silicon Carbide</a></div></td>
-<td>Pierre Kuna et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20281">2512.20281</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20313.html">Finite-Temperature Thermally-Assisted-Occupation Density Functional Theory, Ab Initio Molecular Dynamics, and Quantum Mechanics/Molecular Mechanics Methods</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Shaozhi Li et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20313">2512.20313</a></td>
 </tr>
 </tbody></table>
