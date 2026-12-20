@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vacancies — 360d</h1>
-  <span class="paper-count">206 papers</span>
+  <span class="paper-count">205 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <strong>360d</strong> <a href="vacancies-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1244,11 +1244,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22369.html">A scanning probe microscopy approach for identifying defects in aluminum oxide</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
 <td>Leah Tom et al.</td>
 <td><a href="http://arxiv.org/abs/2512.22369">2512.22369</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2506.10298.html">GEARS H: Accurate machine-learned Hamiltonians for next-generation device-scale modeling</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Anubhab Haldar et al.</td>
-<td><a href="http://arxiv.org/abs/2506.10298">2506.10298</a></td>
 </tr>
 </tbody></table>
