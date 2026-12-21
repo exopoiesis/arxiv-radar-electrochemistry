@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vacancies — 360d</h1>
-  <span class="paper-count">205 papers</span>
+  <span class="paper-count">210 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <strong>360d</strong> <a href="vacancies-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29862.html">A machine-learned potential for charged defects in chalcogenide semiconductors</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Md Habibur Rahman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29862">2612.29862</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30066.html">PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Shuang Hu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30066">2612.30066</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30303.html">Chlorine- and bromine-vacancy color centers in diamond</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="phase-stability-360d.html">phase-stability</a></div></td>
+<td>Péter Udvarhelyi</td>
+<td><a href="http://arxiv.org/abs/2612.30303">2612.30303</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29459.html">Deep machine learning interatomic potential for vanadium oxide</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="dft-u-360d.html">dft-u</a> · <a href="mlip-360d.html">mlip</a></div></td>
+<td>Jemal Yimer Damte et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29459">2612.29459</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29738.html">Imperfections by Design: The DMX Database of Defect Physics &amp; Chemistry in Monolayer 2D Materials</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
+<td>Addis Fuhr et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29738">2612.29738</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-15</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25500.html">Machine-learning solute-defect binding energies across the periodic table</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>

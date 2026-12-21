@@ -16,6 +16,18 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30060.html">Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy</a></div><div class="paper-tags"><a href="aimd-30d.html">aimd</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Cameron Brady et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30060">2612.30060</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30303.html">Chlorine- and bromine-vacancy color centers in diamond</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="phase-stability-30d.html">phase-stability</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Péter Udvarhelyi</td>
+<td><a href="http://arxiv.org/abs/2612.30303">2612.30303</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28723.html">Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics</a></div><div class="paper-tags"><a href="mace-30d.html">mace</a></div></td>
 <td>Imogen Daisy Smith et al.</td>
@@ -278,17 +290,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28452.html">A Covalent Bonding Network Using p-Block Elements to Stabilize Lithium-Rich Cathode Materials</a></div></td>
 <td>Amelia Zhao et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28452">2611.28452</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27103.html">Axial Thermal Transport in Transition Metal Chalcogenide Nanowires from Machine-Learning Molecular Dynamics Simulations</a></div><div class="paper-tags"><a href="chalcogenides-30d.html">chalcogenides</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Wenwu Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27103">2611.27103</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28279.html">First-Principles Investigation of the {ScSe2} TMDs Monolayer: Structural Stability, Electronic and Optical Properties</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a></div></td>
-<td>Takwa Ben Othman et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28279">2611.28279</a></td>
 </tr>
 </tbody></table>

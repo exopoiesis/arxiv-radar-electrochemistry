@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>density-functional-theory — 30d</h1>
-  <span class="paper-count">81 papers</span>
+  <span class="paper-count">85 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <strong>30d</strong> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29862.html">A machine-learned potential for charged defects in chalcogenide semiconductors</a></div><div class="paper-tags"><a href="chalcogenides-30d.html">chalcogenides</a> · <a href="mlip-30d.html">mlip</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Md Habibur Rahman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29862">2612.29862</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30066.html">PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Shuang Hu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30066">2612.30066</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30303.html">Chlorine- and bromine-vacancy color centers in diamond</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="phase-stability-30d.html">phase-stability</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Péter Udvarhelyi</td>
+<td><a href="http://arxiv.org/abs/2612.30303">2612.30303</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30432.html">Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration</a></div><div class="paper-tags"><a href="mlip-30d.html">mlip</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Linus C. Erhard et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30432">2612.30432</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-18</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.30477.html">Thickness-Dependent Oxidation of 1T-TaS2</a></div></td>
+<td>Iaroslav Lutsyk et al.</td>
+<td><a href="http://arxiv.org/abs/2612.30477">2612.30477</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-17</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28535.html">Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations</a></div></td>
@@ -26,6 +56,18 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a></div></td>
 <td>Noah J. Hourigan et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29459.html">Deep machine learning interatomic potential for vanadium oxide</a></div><div class="paper-tags"><a href="dft-u-30d.html">dft-u</a> · <a href="mlip-30d.html">mlip</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Jemal Yimer Damte et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29459">2612.29459</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-17</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29738.html">Imperfections by Design: The DMX Database of Defect Physics &amp; Chemistry in Monolayer 2D Materials</a></div><div class="paper-tags"><a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Addis Fuhr et al.</td>
+<td><a href="http://arxiv.org/abs/2612.29738">2612.29738</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-16</td>
@@ -482,23 +524,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28754.html">Synthesis Method-dependent Resist-like Behavior of Liquid Crystalline Graphene Oxide Films Under Electron Beam Irradiation</a></div></td>
 <td>A. Sahakyan et al.</td>
 <td><a href="http://arxiv.org/abs/2611.28754">2611.28754</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27037.html">Transition-Metal Substitutions in MOF-5: A Hybrid-DFT Study of Oxygen Electrocatalysis</a></div><div class="paper-tags"><a href="electrocatalysis-30d.html">electrocatalysis</a> · <a href="oxygen-evolution-30d.html">oxygen-evolution</a></div></td>
-<td>Pedro H. Souza et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27037">2611.27037</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.27955.html">Molecular structure breaks universality in screening behavior of electrolyte solutions</a></div></td>
-<td>Anna T. Bui et al.</td>
-<td><a href="http://arxiv.org/abs/2611.27955">2611.27955</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.28279.html">First-Principles Investigation of the {ScSe2} TMDs Monolayer: Structural Stability, Electronic and Optical Properties</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a></div></td>
-<td>Takwa Ben Othman et al.</td>
-<td><a href="http://arxiv.org/abs/2611.28279">2611.28279</a></td>
 </tr>
 </tbody></table>

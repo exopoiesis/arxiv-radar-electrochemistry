@@ -3442,5 +3442,317 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-17"
+ },
+ "2612.29459": {
+  "abstract": "Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expanded through concurrent learning over 300-1200 K. For example, independent phase- and temperature-resolved tests yielded energy RMSE values of 2.70-4.93 meV/atom and force RMSE values of 0.144-0.233 eV/Angstrom for VO2 (R) and (M1), as well as reasonably reproduced lattice parameters, linear thermal expansion coefficients and partial radial distribution functions. Stress-strain simulations performed along all three Cartesian directions yielded Young's moduli of approximately 141 GPa for VO2 (R) and 130 GPa for VO2 (M1). Overall, the developed potential provides an accurate and computationally efficient description of the energetic, structural, thermal, and mechanical behavior of the principal VO2 phases, while calculations for additional VO2 polymorphs and VOx stoichiometries provide broader structural assessments beyond the primary R/M1 validation set.",
+  "authors": [
+   "Jemal Yimer Damte",
+   "Hassan Ataalite",
+   "Jiri Houska"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "20 pages, 5 figures",
+  "first_author": "Jemal Yimer Damte",
+  "pdf_url": "http://arxiv.org/pdf/2612.29459",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "density-functional-theory",
+   "dft-u",
+   "mlip",
+   "vacancies"
+  ],
+  "title": "Deep machine learning interatomic potential for vanadium oxide",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.29738": {
+  "abstract": "Atomic defects in two-dimensional materials can create new functionality or degrade performance in conventional applications. These changes depend on the host chemistry, local coordination, and defect configuration, an interplay that only a dataset spanning these variables systematically can capture. We therefore present the Defects in MX2 (DMX) database, comprising roughly 600 defective configurations derived from approximately 60 semiconducting, metallic, and half-metallic monolayer hosts. In addition to intrinsic defects (vacancies, antisites, interstitials), it includes extrinsic defects (adatoms, dopants), which existing defect databases largely omit. DMX combines semilocal density-functional theory (DFT) for structure, energetics, and chemical bonding; hybrid-functional spin-resolved electronic structure; and spin-orbit coupled DFT for magnetic anisotropy. DMX yields chemical-potential-dependent defect stability, defect-induced changes in electronic character and magnetic anisotropy, and distinct charge-redistribution responses describing chemical bonding. Many trends follow from physical and chemical intuition. Yet, broad distributions within each defect class reveal strong dependence on host chemistry and phase. DMX therefore maps where intuition holds and where it does not, providing both mechanistic insight and a quantitative testbed for predictive models.",
+  "authors": [
+   "Addis Fuhr",
+   "Panchapakesan Ganesh",
+   "Paul R. C. Kent",
+   "Massimiliano Lupo Pasini",
+   "Bobby G. Sumpter"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Addis Fuhr",
+  "pdf_url": "http://arxiv.org/pdf/2612.29738",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-17",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Imperfections by Design: The DMX Database of Defect Physics & Chemistry in Monolayer 2D Materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-17"
+ },
+ "2612.29825": {
+  "abstract": "The pressure-induced $α$(hcp)$\\rightarrowω\\rightarrowβ$(bcc) sequence of zirconium is well established from X-ray diffraction, which probes the average lattice. Here, we follow the local structure and bond-stretching dynamics of the Zr-Zr pairs across the whole sequence by Zr K-edge EXAFS, from 10 to 295 K at ambient pressure and from 2 to 50 GPa at 295 K in a neon-loaded diamond-anvil cell with nano-polycrystalline anvils. At ambient pressure, the first and second shells behave as correlated Einstein oscillators with $θ_E$ = 195(2) and 149(7) K, respectively. Under compression, we anchor the EXAFS geometry to the X-ray equation of state and use the mean-square relative displacement $σ^2$ as a probe of the bond stiffness. Three regimes appear: (i) in $α$-Zr, the bonds soften above $\\approx$6 GPa; at 13.8 GPa, before $ω$ is detectable, the mean first-shell bond is 2.3% longer than the lattice predicts and the distance distribution is non-Gaussian, a local precursor of the martensitic transition; (ii) in $ω$-Zr, the bond Einstein temperature is nearly pressure independent [$γ_E$ = -0.6(7)], far below the thermodynamic Grüneisen parameter; (iii) in $β$-Zr, the bonds stiffen strongly [$γ_E$ = 1.8(7) for the 8 nearest and $\\approx$3.5 for the 6 next-nearest neighbors]. An embedded-atom potential fails to stabilize $ω$ and $β$, whereas the universal machine-learned potential MACE-MPA-0, after correction of its phonon softening, stabilizes all three phases, gives the right magnitude of $σ^2$ and the sign, but not the size, of the $α$ softening, and misses the $ω$ anomaly. These results give a bond-level picture of the phase sequence that diffraction alone does not resolve.",
+  "authors": [
+   "J. E. F. S. Rodrigues",
+   "T. Irifune",
+   "M. M. Ferrer"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "7 pages, 4 figures",
+  "first_author": "J. E. F. S. Rodrigues",
+  "pdf_url": "http://arxiv.org/pdf/2612.29825",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "mace",
+   "mlip"
+  ],
+  "title": "Bond-resolved lattice dynamics across the $α\\rightarrowω\\rightarrowβ$ structural transitions of zirconium probed by EXAFS",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.29862": {
+  "abstract": "Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting from rattled structures, DefectNet relaxations reproduce the defect formation energies and charge transition levels of the PBEsol generalized gradient approximation (GGA) with root-mean-square errors of 0.34 eV and 0.22 eV and vacancy migration energy barriers with an error of 0.08 eV. The same model yields configuration-coordinate diagrams and charge-resolved phonons of a Bi defect complex in CdSe$_{0.06}$Te$_{0.94}$ and screens 76 defect types involving 101,580 relaxations across CdSe$_x$Te$_{1-x}$ and Cd$_{1-y}$Zn$_y$Te alloys. DefectNet could be used to reduce the number of DFT calculations by screening all candidate defects first, followed by targeted DFT and targeted experiments on the dopants, alloy compositions, and annealing conditions that it selects.",
+  "authors": [
+   "Md Habibur Rahman",
+   "Yi Yang",
+   "Brian DeCost",
+   "Arun Mannodi-Kanakkithodi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.data-an"
+  ],
+  "comment": "25 pages, 7 figures, 2 tables; Supplementary Information included (7 figures, 3 tables)",
+  "first_author": "Md Habibur Rahman",
+  "pdf_url": "http://arxiv.org/pdf/2612.29862",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "chalcogenides",
+   "density-functional-theory",
+   "mlip",
+   "vacancies"
+  ],
+  "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30060": {
+  "abstract": "Photoinduced ultrafast structural rearrangements in molecular systems remain difficult to observe because transient isomers often evolve on femtosecond timescales with identical spectral signatures. Here, we combine time-resolved x-ray absorption and photoelectron spectroscopy using an x-ray free-electron laser with ab initio molecular dynamics and multireference electronic structure calculations to follow the isomerization dynamics of the acetonitrile cation directly. The measurements resolve signatures of the complex rearrangement pathways of acetonitrile, including single-hydrogen migration and a transient triangular structure within the first few hundred femtoseconds, as well as implicit evidence of a structure where the carbon and nitrogen have swapped positions. Comparison with theory enables the assignment of the observed spectral features to specific isomers. This work demonstrates the unique ability of element-specific x-ray absorption, which was found to provide substantially greater sensitivity to molecular structure than x-ray photoelectron spectroscopy for distinguishing competing isomerization pathways. These results establish time-resolved x-ray absorption spectroscopy as a powerful probe of ultrafast structural dynamics in molecular cations.",
+  "authors": [
+   "Cameron Brady",
+   "Alen Binu Abraham",
+   "Aaron C. Laforge",
+   "Stefano M. Cavaletto",
+   "Emily Thierstein",
+   "Sandra Beauvarlet",
+   "John T. Walters",
+   "Kurtis Borne",
+   "Razib Obaid",
+   "Mathew Britton",
+   "Erik Isele",
+   "Jun Wang",
+   "Vyacheslav Leshchenko",
+   "Xiang Li",
+   "Amanda Shackelford",
+   "James P. Cryan",
+   "Sergio Diaz-Tendero",
+   "Taran Driver",
+   "Fernando Martin",
+   "Nora Berrah"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Cameron Brady",
+  "pdf_url": "http://arxiv.org/pdf/2612.30060",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics"
+  ],
+  "title": "Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30066": {
+  "abstract": "Computational studies of phonon-related properties face two major challenges: the high computational cost of accounting for anharmonicity even in simple bulk crystals, and the expertise required to obtain physically relevant configurations and reference labels in structurally complex systems. Here, we introduce PhononAgent, a framework that combines few-shot fine-tuning of machine-learned force fields (MLFFs) with a large language model (LLM)-based agent. PhononAgent employs fine-tuned MLFFs for force constant evaluation while autonomously orchestrating and adapting phonon calculation workflows without substantial expert intervention. We first benchmark PhononAgent on bulk AgI for anharmonic properties, including lattice thermal conductivity, anharmonic phonon dispersions, and mode Grueneisen parameters. Few-shot fine-tuning reduces phonon-frequency errors to the order of $10^{-2}$ THz and thermal-conductivity errors to around 1%, while achieving an approximately $10^{2}$-fold speedup over conventional density functional theory (DFT)-based workflows. The agent further diagnoses increased prediction errors under compression and adaptively revises its sampling strategy. To assess operational autonomy in structurally complex systems, we further investigate a silicon supercell containing vacancies and reconstructions and a MoSe$_2$/WS$_2$ heterobilayer. PhononAgent accurately reproduces the phonon spectra in both systems and autonomously addresses system-specific computational challenges, including construction of a dynamically stable Si supercell and resolution of unphysical interlayer separation during molecular dynamics (MD) sampling of MoSe$_2$/WS$_2$. These results demonstrate that combining few-shot MLFF fine-tuning with an LLM-based agent can alleviate both computational and operational barriers to phonon calculations.",
+  "authors": [
+   "Shuang Hu",
+   "Ruoyu Wang",
+   "Yuxiang Gao",
+   "Hongyu Wu",
+   "Fengyu Xie",
+   "Zhicheng Zhong"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "11 pages, 5 figures, 1 table",
+  "first_author": "Shuang Hu",
+  "pdf_url": "http://arxiv.org/pdf/2612.30066",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "density-functional-theory",
+   "molecular-dynamics",
+   "vacancies"
+  ],
+  "title": "PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30303": {
+  "abstract": "Color centers in diamond are promising platforms for quantum technologies, with well-established examples including the nitrogen-vacancy and silicon-vacancy centers. However, the optical properties of many impurity-vacancy complexes remain largely unexplored. Here, we employ first-principles density functional theory calculations to investigate chlorine- and bromine-vacancy complexes in diamond. Our results reveal optically active electronic transitions in several configurations, although strong electron-phonon coupling generally limits their suitability as coherent optical emitters. Among the defects investigated, the negatively charged bromine-vacancy complex emerges as the most promising candidate, combining relatively low formation energy with optical properties comparable to established diamond color centers.",
+  "authors": [
+   "Péter Udvarhelyi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8 pages, 3 figures, 2 tables",
+  "first_author": "Péter Udvarhelyi",
+  "pdf_url": "http://arxiv.org/pdf/2612.30303",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory",
+   "phase-stability",
+   "vacancies"
+  ],
+  "title": "Chlorine- and bromine-vacancy color centers in diamond",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30432": {
+  "abstract": "Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train the model on density functional theory (DFT) calculations with fixed atom-centered external potentials, which can probe the electronic response of both metals and insulators. We show that the model is able to appropriately differentiate between metallic and dielectric response. Finally, we apply this model to two systems, electrified copper--water interfaces and solvated iron ions in water. In molecular dynamics simulations of a water film between two copper electrodes held at a fixed voltage, the model reproduces the characteristic response of the water in contact with the electrodes, which turns its hydrogen atoms toward the negative electrode and chemisorbs on the positive one. Moreover, since the model takes oxidation states as input, it provides separate diabatic potential energy surfaces for $\\mathrm{Fe}^{2+}$ and $\\mathrm{Fe}^{3+}$, which allows us to calculate the reorganization energy of the $\\mathrm{Fe}^{2+}$/$\\mathrm{Fe}^{3+}$ self-exchange reaction.",
+  "authors": [
+   "Linus C. Erhard",
+   "Johannes Schörghuber",
+   "Liangzhao Huang",
+   "Yury Lysogorskiy",
+   "Aleix Comas-Vives",
+   "Ralf Drautz",
+   "Georg K. H. Madsen"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Linus C. Erhard",
+  "pdf_url": "http://arxiv.org/pdf/2612.30432",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-18",
+  "tags": [
+   "density-functional-theory",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30459": {
+  "abstract": "Understanding the relationship between metal-oxygen bonding and the electrochemical behavior of redox-active organic materials is essential for the development of new organic battery chemistries. Here, we investigate the stepwise insertion of Na, Mg, and Ca into poly(1,4-anthraquinone) (P14AQ) using density functional tight binding (DFTB) calculations. We consider all 71 unique P14AQ conformers of a polymer chain with 12 units and systematically insert metal atoms at all available oxygen sites, resulting in more than 29,000 DFTB-optimized structures. Convex hulls of the formation energies provide the thermodynamically relevant insertion states for the calculation of open-circuit voltage (OCV). The calculated voltage profiles reproduce the main features of the galvanostatic charge and discharge experiments, particularly for Na. For Mg and Ca, the calculations reveal an energetic separation between distinct metal-oxygen bonding motifs, which limits the thermodynamically accessible insertion states and accounts for the lower experimentally observed capacities. The corresponding higher-voltage plateau agrees with the experiment for Ca, while the Mg voltage is slightly shifted. Finite-temperature contributions have only a minor effect on the OCV profiles, with vibrational entropy providing the largest contribution and electronic entropy being negligible. Overall, our results establish a link between microscopic metal-oxygen bonding preferences and the voltage and capacity evolution during successive metal insertion, while demonstrating the feasibility of OCV calculations that explicitly account for conformational diversity in organic electrode materials.",
+  "authors": [
+   "Laura Femmer",
+   "Lukas Köbbing",
+   "Juliane Heitkämper",
+   "Sibylle Riedel",
+   "Devran Cay",
+   "Zhirong Zhao-Karger",
+   "Piotr de Silva",
+   "Juan Maria García-Lastra",
+   "Birger Horstmann"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Laura Femmer",
+  "pdf_url": "http://arxiv.org/pdf/2612.30459",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.30477": {
+  "abstract": "We investigate the long-term oxidation dynamics of 1T-TaS2 flakes ranging from monolayer to bulk-like thicknesses on graphene/SiC. By combining multimodal microscopy and spectroscopy with density functional theory (DFT), we identify a pronounced thickness dependence in the oxidation behavior. Few-layer and bulk-like flakes undergo progressive degradation with the formation of Ta2O5 islands, accompanied by localized modification of nearby graphene regions. In contrast, monolayer 1T-TaS2 exhibits a distinct oxidation response, characterized by long-term topographic stability, non-monotonic evolution of the surface potential, and the absence of comparable modification of adjacent graphene. We further demonstrate that scanning tunneling microscopy (STM) enables localized reduction of oxide coverage, providing a route for STM-based nanoscale surface modification, controlled thinning, and preparation of monolayer 1T-TaS2/graphene regions for probing substrate-induced effects. Supported by DFT modeling, we propose a thickness-dependent oxidation model in which dimensionality and substrate-induced modifications contribute to the distinct response of monolayer and multilayer 1T-TaS2. These findings clarify key aspects of the ambient stability of transition metal dichalcogenides (TMDCs) with charge density waves (CDWs) and suggest routes for controlled oxidation and local surface modification in TaS2-based heterostructures.",
+  "authors": [
+   "Iaroslav Lutsyk",
+   "Maciej Rogala",
+   "Karol Szalowski",
+   "Pawel Krukowski",
+   "Michal Piskorski",
+   "Witold Kozlowski",
+   "Wojciech Rys",
+   "Dorota A. Kowalczyk",
+   "Johannes Binder",
+   "Andrzej Wysmolek",
+   "Yuji Kuwahara",
+   "Tomasz Sobol",
+   "Barbara Wolanin",
+   "Edyta Beyer",
+   "Magda Szczepanik",
+   "Anna Mandziak",
+   "Krzysztof Matlak",
+   "Sylwia Smarzewska",
+   "Martin Gmitra",
+   "Pawel J. Kowalczyk",
+   "Pawel Dabrowski"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "Article & SI combined",
+  "first_author": "Iaroslav Lutsyk",
+  "pdf_url": "http://arxiv.org/pdf/2612.30477",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Thickness-Dependent Oxidation of 1T-TaS2",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
  }
 }
