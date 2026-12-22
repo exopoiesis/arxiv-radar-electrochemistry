@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-19</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31966.html">The Conveyor Belt Effect: Lipid Transfer between the Leaflets of Protocells through the Nucleation of Nanopores</a></div></td>
+<td>Sahraoui Chaieb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.31966">2612.31966</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-10</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17295.html">The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections</a></div></td>
 <td>J. Stadler et al.</td>
@@ -92,11 +98,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.13523.html">How Fluctuations Control Chiral Symmetry Breaking in Reacting Mixtures of Chiral Molecules</a></div><div class="paper-tags"><a href="autocatalysis-90d.html">autocatalysis</a></div></td>
 <td>Leonardo Silva-Dias et al.</td>
 <td><a href="http://arxiv.org/abs/2610.13523">2610.13523</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.27031.html">Laboratory Evidence that Methanol-Rich Ice Mantles Lower Methyl Formate Binding Energies</a></div><div class="paper-tags"><a href="adsorption-energy-90d.html">adsorption-energy</a> · <a href="formate-90d.html">formate</a></div></td>
-<td>Rachel E. Gross et al.</td>
-<td><a href="http://arxiv.org/abs/2609.27031">2609.27031</a></td>
 </tr>
 </tbody></table>

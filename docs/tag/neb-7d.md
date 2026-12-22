@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.21401.html">CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="adsorption-energy-7d.html">adsorption-energy</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Taishiro Wakamiya et al.</td>
-<td><a href="http://arxiv.org/abs/2612.21401">2612.21401</a></td>
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33914.html">A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration</a></div></td>
+<td>Rohit Goswami</td>
+<td><a href="http://arxiv.org/abs/2612.33914">2612.33914</a></td>
 </tr>
 </tbody></table>

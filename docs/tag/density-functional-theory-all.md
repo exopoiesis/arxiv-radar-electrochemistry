@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>density-functional-theory — all</h1>
-  <span class="paper-count">1596 papers</span>
+  <span class="paper-count">1600 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: all
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="mace-all.html">mace</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Sukriti Manna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34090">2612.34090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33248.html">A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$</a></div></td>
+<td>Bram Makowski et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33248">2612.33248</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33414.html">Human-AI design of a force-supervised 16-parameter reaction density functional</a></div><div class="paper-tags"><a href="mace-all.html">mace</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
+<td>Longhan Shen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33414">2612.33414</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33718.html">Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
+<td>Parmith Utsho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33718">2612.33718</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29862.html">A machine-learned potential for charged defects in chalcogenide semiconductors</a></div><div class="paper-tags"><a href="chalcogenides-all.html">chalcogenides</a> · <a href="mlip-all.html">mlip</a> · <a href="vacancies-all.html">vacancies</a></div></td>

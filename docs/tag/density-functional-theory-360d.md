@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">853 papers</span>
+  <span class="paper-count">854 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Sukriti Manna et al.</td>
+<td><a href="http://arxiv.org/abs/2612.34090">2612.34090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33248.html">A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$</a></div></td>
+<td>Bram Makowski et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33248">2612.33248</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33414.html">Human-AI design of a force-supervised 16-parameter reaction density functional</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
+<td>Longhan Shen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33414">2612.33414</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-20</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33718.html">Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a></div></td>
+<td>Parmith Utsho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.33718">2612.33718</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29862.html">A machine-learned potential for charged defects in chalcogenide semiconductors</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a> · <a href="mlip-360d.html">mlip</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
@@ -5114,23 +5138,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23120.html">Compositional and Oxygen-Vacancy Effects on Phase Stability and Electronic Properties in Ceria-Based Lanthanide High-Entropy Oxides</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="phase-stability-360d.html">phase-stability</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
 <td>Mary Kathleen Caucci et al.</td>
 <td><a href="http://arxiv.org/abs/2512.23120">2512.23120</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21994.html">CO$_2$ Dissociative Sticking on Cu(110)</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
-<td>Federico J. Gonzalez et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21994">2512.21994</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21996.html">Interplay between electronic and phononic energy dissipation channels in the adsorption of CO on Cu(110)</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a></div></td>
-<td>Carmen A. Tachino et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21996">2512.21996</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-26</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.22369.html">A scanning probe microscopy approach for identifying defects in aluminum oxide</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>
-<td>Leah Tom et al.</td>
-<td><a href="http://arxiv.org/abs/2512.22369">2512.22369</a></td>
 </tr>
 </tbody></table>

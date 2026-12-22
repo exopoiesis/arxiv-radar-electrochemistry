@@ -3754,5 +3754,326 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-18"
+ },
+ "2612.31440": {
+  "abstract": "This paper applies the five questions of the standards of evidence framework developed by Meadows et al. (2022) to eleven biosignature and technosignature claims made between 1906 and 2024. None of the eleven claims has ruled out abiotic sources or been supported by independent lines of evidence. Only the canals of Mars, the radio signal BLC-1, and several Dyson sphere candidates have been refuted, in each case because the signal was inauthentic or misidentified rather than through a test of the hypothesis that life produced it. The other eight claims remain open: five are testable with further observations (the Viking Labeled Release experiment, phosphine on Venus, photographic plate transients, dimethyl sulfide on K2-18 b, and spider pulsars as stellar engines) and three are stranded without any decisive test at present (the Wow! signal, ALH 84001, and 1I/'Oumuamua). Claims with identical answers to the questions show different outcomes, so the original five questions do not indicate whether a claim has been, or can be, resolved. This paper suggests a falsification-based revision of these questions that asks which abiotic sources have been tested and excluded, what observation would refute the claim, and whether the life hypothesis has made a prediction that could have failed. The answers to the last two revised questions distinguish the refuted, testable, and stranded claims in all eleven cases. Many claims of life detection may never be resolved, and disagreement over such claims will continue to reflect subjective priors more than evidence. Stating in advance what observation would refute each future claim can improve the prospects for eventually finding life.",
+  "authors": [
+   "Jacob Haqq-Misra"
+  ],
+  "categories": [
+   "astro-ph.IM",
+   "astro-ph.EP",
+   "physics.soc-ph"
+  ],
+  "comment": "Submitted to the Open Journal of Astrophysics",
+  "first_author": "Jacob Haqq-Misra",
+  "pdf_url": "http://arxiv.org/pdf/2612.31440",
+  "primary_category": "astro-ph.IM",
+  "published": "2026-12-18",
+  "tags": [],
+  "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31586": {
+  "abstract": "Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defect-specific data are available. Notably, MIRAP matches or surpasses well-established MLIPs in accuracy at a fraction of their computational cost, enabling long-timescale molecular dynamics simulations. The resulting simulations reveal thermally activated reorientation of substitutional nitrogen, as well as distinct defect mobilities that govern vacancy capture and defect recombination. Our findings establish physical fidelity as a critical criterion for defect modeling, demonstrating how accurate and efficient MLIPs bridge reliable defect energetics with long-timescale dynamics.",
+  "authors": [
+   "Xiaoya Chang",
+   "Yongchao Wu",
+   "Arsalan Hashemi",
+   "Mikko Karttunen",
+   "Mikko Alava",
+   "Tapio Ala-Nissila"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Xiaoya Chang",
+  "pdf_url": "http://arxiv.org/pdf/2612.31586",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-18",
+  "tags": [
+   "molecular-dynamics",
+   "vacancies"
+  ],
+  "title": "A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-18"
+ },
+ "2612.31966": {
+  "abstract": "We use a simple model to show how nanopores form in a lipid bilayer and why they last. The rim of each pore is lined by a single monolayer. Its bending acts like a line tension that closes large pores, but it opens small ones, and the repulsion between the head-group dipoles adds a small contribution. The resulting metastable pore has a diameter of about half the bilayer thickness. Measured in units of the monolayer thickness, the pore radius depends only on the product of this thickness and the spontaneous curvature of the lipids, an instance of complete similarity. When the two leaflets of a protocell are out of balance, for instance when the inside is warmer or when new lipids are made inside, the pore acts like the end of a conveyor belt, moving lipids from one leaflet to the other much faster than across a membrane without pores. Pores matter for phospholipids, whose direct flip-flop is slow, but not for single-chain amphiphiles, which flip within milliseconds. The temperature difference that can be sustained across a membrane is, however, far too small to reshape a protocell, whereas lipids made inside can drive the conveyor belt. This supports the idea that simple physical processes could have helped early cells grow and divide, which might have been important for the origin of life.",
+  "authors": [
+   "Sahraoui Chaieb",
+   "Romain Attal"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cond-mat.mes-hall",
+   "physics.app-ph",
+   "physics.bio-ph"
+  ],
+  "comment": "51 pages, 12 Figures",
+  "first_author": "Sahraoui Chaieb",
+  "pdf_url": "http://arxiv.org/pdf/2612.31966",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-19",
+  "tags": [
+   "origin-of-life"
+  ],
+  "title": "The Conveyor Belt Effect: Lipid Transfer between the Leaflets of Protocells through the Nucleation of Nanopores",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-19"
+ },
+ "2612.33248": {
+  "abstract": "Organic-inorganic perovskites such as FAPbI$_3$ show great potential for solar applications. They have an experimental band gap close to the ideal band gap for single junction applications that can surpass the Shockley--Queisser efficiency limit. This also makes them potentially interesting materials as a middle cell in triple junction solar cells. Despite this strong interest, their electronic structure, specifically carrier mobilities, remains insufficiently explored. Recent experiments have shown that the formamidinium (FA) orientation in the host lattice becomes nearly isotropic above $285$K, resulting in an ensemble of orientations. In this study, we investigate the electron and hole masses for three distinct FA orientations using Density Functional Theory (DFT). These effective masses give insight into the mobility of the charge carriers as they are inversely related. Our calculations reveal a significant variation in the electron and hole masses depending on both the FA orientation and the high-symmetry direction considered in the Brillouin zone. This combined dependence leads to electron and hole masses for a real system as a weighted average over real and reciprocal space orientations. Furthermore, we show that the conduction band minimum consists of three closely positioned bands, and assume that an electron could also be excited to the higher bands under normal working conditions. We find that the curvature of the bands and their splitting varies with FA orientation, adding to the complexity of calculating electron masses in FAPbI$_3$. Under these considerations, we predict an effective hole mass of $0.272$($0.228$/$0.504$) $m_0$ and electron mass of $0.393$($0.143$/$0.209$) $m_0$ using PBE(+SOC/+SOC+U).",
+  "authors": [
+   "Bram Makowski",
+   "Aslihan Babayigit",
+   "Jonathan Parion",
+   "Bart Vermang",
+   "Danny E. P. Vanpoucke"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "8 pages (+7 SI), 3 figures (+4 SI), 2 tables (+3 SI)",
+  "first_author": "Bram Makowski",
+  "pdf_url": "http://arxiv.org/pdf/2612.33248",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-20",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33414": {
+  "abstract": "In quantum chemistry, machine-learning potentials and neural exchange-correlation functionals rely on massive parameterizations at the expense of transparency, yet remain vulnerable to barrier outliers, open-shell convergence failures, or gas-phase transition-state ordering inversions. Here we show that a language-model agent, given explicit physical constraints and five brief milestone prompts, drives analytical formulation, failure diagnosis, and parameter compression to yield GQC-Rxn-3c: a self-consistent Kohn-Sham composite functional with 16 fitted exact rational parameters and no neural layers inside the SCF cycle. Trained jointly on reaction energies and coupled-cluster path forces via implicit adjoint differentiation, the model underwent three diagnostic redesign cycles--two cutting free parameters (20->17->16)--while force supervision cuts held-out path-force errors by ~40% over matched energy-only refits. Trained on 10 main-group elements and supporting 72 (H-La, Hf-Rn), GQC-Rxn-3c reaches 1.82 kcal/mol MAE on held-out BH9 barriers at 5.1-7.5x single-GPU speedups over triple-zeta $ω$B97M-V and Skala-1.1 on a 45-atom molecule, matching triple-zeta accuracy on zero-metal-training closed-shell organometallics (1.54-1.98 kcal/mol on MOBH28/MOR41). On hundred-atom open-shell Ni(III) catalysts, it achieves 100% convergence (including in continuum solvent, capturing a dielectric sign reversal inaccessible to vacuum MLIPs) and matches composite gas-phase DFT diastereomeric ordering on all 9/9 fixed-geometry pairs. On 160 post-freeze prospective barriers (158 converged), it records 3.47 kcal/mol MAE--ahead of r$^2$SCAN-3c yet behind triple-zeta hybrids (within uncertainty of $ω$B97X-3c and MACE-OMOL-0)--exposing delocalization and polar-bonding limits while showing how constrained human-AI discovery can compress rather than inflate physical theories.",
+  "authors": [
+   "Longhan Shen",
+   "Tong Zhu",
+   "Jinzhe Zeng"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Longhan Shen",
+  "pdf_url": "http://arxiv.org/pdf/2612.33414",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-20",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "phase-transitions"
+  ],
+  "title": "Human-AI design of a force-supervised 16-parameter reaction density functional",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33421": {
+  "abstract": "The development of solid-state electrolytes (SSEs) is increasingly driven by data-centric screening and machine-learning approaches, yet the experimental conductivity record remains difficult to reuse at scale because it is fragmented and often not machine-linkable to a specific crystal structure. Generalist databases such as the Materials Project (MP) provide curated structures and computed descriptors, but typically lack experimentally measured ionic conductivities. Conversely, specialist SSE datasets curate conductivity measurements but frequently provide only coarse or inconsistent structural descriptors (e.g. family labels, space group), leaving it ambiguous which polymorph a reported conductivity pertains to.   We address this bottleneck by harmonizing three open experimental SSE conductivity datasets against MP, creating a merged corpus in which each retained conductivity measurement is linked to a unique MP identifier and annotated with a tiered, transparent confidence label. The resulting dataset comprises 3106 measurements mapped onto 303 distinct MP entries. Of these, 554 entries fall into high-confidence tiers (T1-T3), while a broader set of lower-confidence matches (T4) is retained to preserve chemical coverage.   A statistical analysis shows that the structure-assigned subset is dominated by oxide and sulfide families central to contemporary SSE research, reproduces expected conductivity trends across structural families, and quantifies key limitations. Finally, we demonstrate a retrieval-augmented query interface combining semantic search with deterministic ranking to explore the conductivity landscape in a numerically grounded manner. Overall, we deliver a reusable, structure-anchored SSE conductivity dataset and a generalizable blueprint for converting experimentally reported properties into interoperable, machine-readable links to large-scale materials repositories.",
+  "authors": [
+   "Igor Gabriel Ito Iwakiri",
+   "Luana P. Queiroz",
+   "Rafael Bessa Loureiro",
+   "Nuno M. Delgado",
+   "Amaro G. Barreto",
+   "Erick Giovani Sperandio Nascimento",
+   "Idelfonso B. R. Nogueira"
+  ],
+  "categories": [
+   "cs.DB",
+   "cond-mat.mtrl-sci",
+   "cs.IR",
+   "cs.LG"
+  ],
+  "comment": "25 pages, 13 figures, 2 tables. Data and code: https://github.com/Iwakirito/sse-conductivity-pipeline",
+  "first_author": "Igor Gabriel Ito Iwakiri",
+  "pdf_url": "http://arxiv.org/pdf/2612.33421",
+  "primary_category": "cs.DB",
+  "published": "2026-12-20",
+  "tags": [],
+  "title": "Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG)",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33682": {
+  "abstract": "Accounting for the distribution of local short-range structures, their \"pure phase\" physical properties, and structural inhomogeneities provide a general theory to capture the compositional variations in the effective macroscopic properties. We detail the foundations and restrictions of cluster effective medium (CEM) theory, a theory of macroscopic properties of concentrated electrolytes based on populations of clusters of short-range ion-ion and ion-solvent associations. Additionally, we formalize mean-field associating site thermodynamics (MFAST) theory connecting the populations' local molecular clusters to short-range ion-ion and ion-solvent associations. The bottom-up construction and simple formulation of the theories provide clear interpretations into macroscopic properties creating a MFAST-CEM framework. To validate and illustrate CEM's utility and robustness, we apply the MFAST-CEM framework parameterized by molecular dynamics simulations and experimental data to predict the dielectric permittivity, diffusivity, and cation transference number over a wide range of molalities available in the literature. Furthermore, the MFAST-CEM framework provides insights into how molecular-level interactions give rise to the macroscopic properties. Overall, our formulation allows for the quantitative prediction of the dielectric permittivity and diffusivity consistent with experiments that may be employed to understand and provide design rules for a myriad of electrolyte solutions.",
+  "authors": [
+   "Daniel M. Markiewitz",
+   "Dhyllan A. Skiba",
+   "Betar M. Gallant",
+   "Martin Z. Bazant"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.soft",
+   "physics.atm-clus"
+  ],
+  "comment": null,
+  "first_author": "Daniel M. Markiewitz",
+  "pdf_url": "http://arxiv.org/pdf/2612.33682",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-20",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "Effective Medium Theory for Concentrated Electrolytes based on Clusters of Short-Range Molecular Associations",
+  "topics": [
+   "Aqueous Chemistry and Solvation"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33718": {
+  "abstract": "Lead-free inorganic halide perovskites are attracting growing interest as solar absorbers. Here, first-principles density functional theory was used to examine how compressive and tensile strain from -4 % to +4 % alters the structural, electronic, optical and mechanical properties of the cubic lead-free halide perovskite Ca$_{3}$BiBr$_{3}$. Unstrained Ca$_{3}$BiBr$_{3}$ has a direct PBE band gap of 1.630 eV at $Γ$. Compression lowers the gap to 1.34 eV at -4 %, while tension raises it to 1.82 eV at +4 %. The dielectric function and absorption coefficient show strong visible absorption, 1.3 $\\times$ 10$^{5}$ to 2.6 $\\times$ 10$^{5}$ cm$^{-1}$ between 400 and 550 nm at every strain, in line with the Bi-6p and Ca-3d character of the band edges. The unstrained lattice is dynamically stable, every strained cell meets the Born criteria, and 4 % compression makes the crystal ductile. Al/FTO/CdS/Ca$_{3}$BiBr$_{3}$/Au cells, with CdS as the electron transport layer, were then simulated in SCAPS-1D for different absorber thicknesses, doping levels and defect densities. The best of the five strained cells, at -4 % strain with a 0.8 $μ$m absorber at 300 K, reached a fill factor (FF) of 87.53 %, a short-circuit current density ($J_{SC}$) of 32.61 mA cm$^{-2}$, an open-circuit voltage ($V_{OC}$) of 0.959 V and a power conversion efficiency (PCE) of 27.37 %, compared with 20.32 % for the unstrained cell. These results make compressed Ca$_{3}$BiBr$_{3}$ worth further study as a lead-free absorber for photovoltaic and optoelectronic devices.",
+  "authors": [
+   "Parmith Utsho",
+   "Manik Ibrahim",
+   "Purbita Mahalder"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "28 pages, 19 figures, 10 tables",
+  "first_author": "Parmith Utsho",
+  "pdf_url": "http://arxiv.org/pdf/2612.33718",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-20",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-20"
+ },
+ "2612.33914": {
+  "abstract": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by Oracle Approximating Shrinkage. Any positive-definite metric preserves every stationary point, its Morse index and the barriers entering adaptive kinetic Monte Carlo. The basins of attraction, and with them the saddle a search reaches, depend on it. On two machine-learned interatomic potentials, Riemannian climbing-image nudged elastic bands reach 52/54 certified index-1 saddles with 0.56x (SOAP) to 0.71x (ACE) the Cartesian force calls, against 12/18 concerted saddles for Cartesian bands. With its hand-off measured in the same metric, off-path climbing-image NEB certifies 18/18. It also serves relaxation and multi-saddle search.",
+  "authors": [
+   "Rohit Goswami"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "math.OC",
+   "physics.chem-ph"
+  ],
+  "comment": "6 main figures, 5 Extended Data figures, 3 Extended Data tables, plus Supplementary Information. Code: https://github.com/OmniPotentRPC/rgdesc and https://github.com/HaoZeke/rgdesc_neb_repro. Data: https://huggingface.co/datasets/rgoswami/rgdesc-neb-repro. Archive v1.4.1: https://doi.org/10.5281/zenodo.25469186",
+  "first_author": "Rohit Goswami",
+  "pdf_url": "http://arxiv.org/pdf/2612.33914",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-21",
+  "tags": [
+   "neb"
+  ],
+  "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34090": {
+  "abstract": "Hafnium oxide (HfO2) is a leading silicon-compatible ferroelectric, but which polymorph forms in a device depends on energy differences of a few meV per atom that shift with strain, field, and temperature. Machine-learned interatomic potentials promise to resolve this competition at density-functional accuracy, yet whether that accuracy yields correct phase prediction has rarely been tested. We test it with an equivariant message-passing potential (MACE) trained on density-functional theory (DFT) data from the Perdew-Burke-Ernzerhof (PBE) functional. For structures outside its training set, the model reproduces DFT polymorph energies with a mean absolute error (MAE) of 0.8 meV/atom, phase-crossing pressures under compression and tension to within 0.1 GPa, elastic constants with an MAE of 2.3 GPa, phonon dispersions, and the energy maxima along six transformation paths, including the nearly barrierless tetragonal-to-polar path, to within 0.3 meV/atom. It also matches measured Raman frequencies and elastic moduli. A foundation model and two Gaussian approximation potentials miss the same benchmarks by one to two orders of magnitude. On heating, however, molecular dynamics and thermodynamic integration show monoclinic HfO2 transforming at 2200 K not to the observed tetragonal phase but to the orthorhombic, six-fold coordinated Pbcn phase. We attribute this to the PBE landscape, which the model reproduces: Pbcn lies below the tetragonal phase, and the PBE volume overestimate acts as a tension of a few GPa that favors open phases. Fidelity to a DFT reference is thus necessary but not sufficient for temperature-driven phase selection; in hafnia, the limitation appears to lie in the reference rather than in the fit.",
+  "authors": [
+   "Sukriti Manna",
+   "Shola Folarin",
+   "Sraddha Agrawal",
+   "Abibat Adekoya-Olowofela",
+   "Panchapakesan Ganesh",
+   "Pierre Darancet",
+   "Subramanian K. R. S. Sankaranarayanan"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Sukriti Manna",
+  "pdf_url": "http://arxiv.org/pdf/2612.34090",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Machine-Learned Polymorph Energetics and Phase Selection in Hafnia",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34559": {
+  "abstract": "Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural network potential (5G-HDNNP) based on descriptors which carry explicit information about the electronic structure, making them physically interpretable. The performance of the method, which is implemented as a modular Python library facilitating a combination with many types of MLPs, is illustrated for a series of challenging benchmark systems. 5G-HDNNPs can be used as a computational potentiostat extending simulations to the grand-canonical ensemble.",
+  "authors": [
+   "Alexander L. M. Knoll",
+   "Maite Böhm",
+   "Jörg Behler"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "56 pages, 38 figures",
+  "first_author": "Alexander L. M. Knoll",
+  "pdf_url": "http://arxiv.org/pdf/2612.34559",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-21",
+  "tags": [],
+  "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.34656": {
+  "abstract": "Monolayer-protected metal nanoclusters exhibit diverse structural and functional properties, yet their chemical complexity and limited reference data hinder the development of transferable machine-learning interatomic potentials. Here we introduce MACE-MPC, a transferable short-range machine-learning potential trained on a chemically diverse dataset of Au-, Ag- and Cu-based nanoclusters, heterometallic compositions, and diverse ligand chemistries. Reference configurations were generated with an active-learning workflow that combines machine-learning molecular dynamics with locality-sensitive-hashing selection of structurally distinct configurations. On a held-out test set comprising 98 MPCs, MACE-MPC achieves composition-specific energy and force mean absolute errors of 1.08--2.00 meV/atom and 16.47--26.80 meV/A, respectively. Geometry optimization of 676 experimental MPCs demonstrates transferability from predominantly ligand-truncated training configurations to fully ligated nanoclusters, with metal-core root-mean-square deviations below 0.5 A for most structures. Benchmarking against existing MACE foundation models demonstrates improved predictive accuracy, while comparisons with ab initio molecular dynamics simulations reveal good agreement in local metal-ligand coordination environments. Furthermore, temperature-dependent simulations and enhanced-sampling calculations of nanocluster dimerization illustrate the applicability of MACE-MPC beyond equilibrium structures. MACE-MPC provides a computationally efficient framework for investigating the structural dynamics of chemically diverse ligand-protected metal nanoclusters over extended timescales.",
+  "authors": [
+   "Vikas Tiwari",
+   " Rishu",
+   "Vishwas Tiwari",
+   "Tarak Karmakar"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "37 pages, 8 Figures",
+  "first_author": "Vikas Tiwari",
+  "pdf_url": "http://arxiv.org/pdf/2612.34656",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "ab-initio",
+   "active-learning",
+   "aimd",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
  }
 }
