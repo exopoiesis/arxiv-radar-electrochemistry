@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>ab-initio — 90d</h1>
-  <span class="paper-count">123 papers</span>
+  <span class="paper-count">126 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <strong>90d</strong> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,34 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
+<td>Situo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37106">2612.37106</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37390.html">$T_{\mathrm{c}}$ from real space: first-principles electron-phonon superconductivity in FHI-aims</a></div></td>
+<td>Connor L. Box et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37390">2612.37390</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34656.html">MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters</a></div><div class="paper-tags"><a href="active-learning-90d.html">active-learning</a> · <a href="aimd-90d.html">aimd</a> · <a href="mace-90d.html">mace</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>Vikas Tiwari et al.</td>
 <td><a href="http://arxiv.org/abs/2612.34656">2612.34656</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35383.html">Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure</a></div></td>
+<td>Qiuzaicheng Tian et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35383">2612.35383</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35400.html">Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations</a></div><div class="paper-tags"><a href="density-functional-theory-90d.html">density-functional-theory</a></div></td>
+<td>Adway Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35400">2612.35400</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>
@@ -746,11 +770,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.30574.html">The JWST Proto-PAH project. Computational modeling of the emission carriers</a></div><div class="paper-tags"><a href="aimd-90d.html">aimd</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
 <td>A. Ricca et al.</td>
 <td><a href="http://arxiv.org/abs/2609.30574">2609.30574</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.28013.html">SoLiD26: A First Principles Solid-Liquid Interface Dataset for Machine-learned Interatomic Potentials</a></div><div class="paper-tags"><a href="aimd-90d.html">aimd</a> · <a href="corrosion-90d.html">corrosion</a> · <a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="mace-90d.html">mace</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
-<td>Jonas Busk et al.</td>
-<td><a href="http://arxiv.org/abs/2609.28013">2609.28013</a></td>
 </tr>
 </tbody></table>

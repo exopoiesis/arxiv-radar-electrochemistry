@@ -28,6 +28,12 @@ current_window: 360d
 <td><a href="http://arxiv.org/abs/2612.34656">2612.34656</a></td>
 </tr>
 <tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35239.html">Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Antonio Rivas-Blanco et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35239">2612.35239</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-20</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33414.html">Human-AI design of a force-supervised 16-parameter reaction density functional</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
 <td>Longhan Shen et al.</td>
@@ -1238,11 +1244,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20230.html">Benchmarking Universal Machine Learning Interatomic Potentials on Elemental Systems</a></div></td>
 <td>Hossein Tahmasbi et al.</td>
 <td><a href="http://arxiv.org/abs/2512.20230">2512.20230</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2510.18020.html">SimplySQS: An Automated and Reproducible Workflow for Special Quasirandom Structure Generation with ATAT</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a></div></td>
-<td>Miroslav Lebeda et al.</td>
-<td><a href="http://arxiv.org/abs/2510.18020">2510.18020</a></td>
 </tr>
 </tbody></table>

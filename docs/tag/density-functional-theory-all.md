@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>density-functional-theory — all</h1>
-  <span class="paper-count">1600 papers</span>
+  <span class="paper-count">1605 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -16,10 +16,40 @@ current_window: all
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37047.html">What is the best density functional for adsorption? Assessment on CADS36</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a></div></td>
+<td>Giaan Kler-Young et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37047">2612.37047</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
+<td>Situo Zhang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37106">2612.37106</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="adsorption-energy-all.html">adsorption-energy</a></div></td>
+<td>Christopher Lamb et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="mace-all.html">mace</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Sukriti Manna et al.</td>
 <td><a href="http://arxiv.org/abs/2612.34090">2612.34090</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35239.html">Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure</a></div><div class="paper-tags"><a href="mace-all.html">mace</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
+<td>Antonio Rivas-Blanco et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35239">2612.35239</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-21</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35400.html">Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
+<td>Adway Gupta et al.</td>
+<td><a href="http://arxiv.org/abs/2612.35400">2612.35400</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-20</td>

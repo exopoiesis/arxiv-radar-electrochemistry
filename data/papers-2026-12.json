@@ -4075,5 +4075,315 @@
    "Machine-Learned Potentials for Sulfides and Minerals"
   ],
   "updated": "2026-12-21"
+ },
+ "2612.35239": {
+  "abstract": "Machine-learning potentials for zeolites are usually trained by enumerating many frameworks near ambient pressure, so that the compressibility of each framework has to be inferred from the differences between frameworks. We instead sample the equation of state of a compact and deliberately diverse set of structures: 27 zeolites, from frameworks with strained three-rings and double four-rings to the extra-large-pore HZF (ZEO-5), and four dense polymorphs, relaxed between -0.4 and 1.5 GPa and sampled by molecular dynamics at fixed cell and at constant pressure, with energies, forces and stresses at the r$^2$SCAN+rVV10 level. Fine-tuning MACE-MatPES-r$^2$SCAN on these 26,507 configurations, eleven times fewer than the training data of the specialised DeePMD potential, gives MACE-SiO$_2$. On a DFT benchmark of 941 relaxed states of 199 frameworks at five pressures, MACE-SiO$_2$ reproduces the excess energies with respect to $α$-quartz with a mean absolute error of 1.0 meV/atom and the cell volumes within 1.6%, against 9.2 meV/atom and 2.8% for DeePMD and 45.8 meV/atom and 6.3% for the universal PBE potential MACE-MP-0, which places half of the zeolites below quartz. MACE-SiO$_2$ is as accurate on the 173 frameworks absent from its training set as on those it was trained on, and its errors grow only moderately under compression. The pressure sampling also carries over to collective responses: the model follows the internal relaxation that softens AFI, reproduces the enthalpy difference between the open and collapsed forms of RHO (0.3 meV/atom from 0.2 to 1.1 GPa; crossing at 0.20 against 0.28 GPa) and of PWN, the framework of PST-29, absent from training, and predicts, as DFT does, negative linear compressibility along the channels of the 18MR/3MR zeolite JU-87 (+0.56% against +0.58%), for which DeePMD predicts contraction.",
+  "authors": [
+   "Antonio Rivas-Blanco",
+   "Fátima Ruíz-Ceballos",
+   "A. Rabdel Ruíz-Salvador",
+   "Said Hamad",
+   "Salvador R. G. Balestra"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "51 pages, 6 figures, 2 tables; Supporting Information (29 pages, own reference list) included",
+  "first_author": "Antonio Rivas-Blanco",
+  "pdf_url": "http://arxiv.org/pdf/2612.35239",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35383": {
+  "abstract": "The association between the spatial topology of the charge distribution of interstitial anionic electrons (IAEs) in electride superconductors and electron-phonon coupling (EPC) strength remains poorly understood. Here, we investigate this relationship in lithium-rich sulfides identified through particle swarm optimization combined with first-principles calculations at pressure up to 100 GPa. Several previously unreported metallic phases were uncovered ranging from $\\rm Li_3S$ to $\\rm Li_7S$ with IAEs found in all phases. Interestingly, C2/m $\\rm Li_6S$ exhibits a connected IAE geometry and a predicted critical temperature ($T_{\\rm C}$) of 10.6 K at 50 GPa. Its $T_{\\rm C}$ further increases to 24.6 K at 90 GPa, which is one of the highest $T_{\\rm C}$ values among electride superconductors at this pressure. Our analyses indicate that in C2/m $\\rm Li_6S$ at 50 GPa, strong-EPC phonon modes preferentially involve Li vibrations near connected interstitial regions (IAE3) over those near localized cages (IAE1), demonstrating spatial selectivity among distinct IAE environments. Such spatial selectivity is enhanced following by elevated $T_{\\rm C}$ with increasing pressure. More importantly, the state-resolved EPC strength is positively correlated with the $\\it{k}$-resolved local density of states integrated over the real-space basins of IAE3, but negatively correlated with that integrated over the localized IAE1 basin. Together, these observations highlight the unequal participation of interstitial electrons in superconductivity depending on their spatial topology. Our work provides insights into Li-S electride superconductors below megabar pressures and establishes a quantitative framework to examine the influence of IAE spatial topology on superconductivity in electrides.",
+  "authors": [
+   "Qiuzaicheng Tian",
+   "Wei Nong",
+   "Kostya S. Novoselov",
+   "Kedar Hippalgaonkar"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "Main text plus supplementary material (v1 preprint) with 6 and 19 figures, and 2 and 5 tables",
+  "first_author": "Qiuzaicheng Tian",
+  "pdf_url": "http://arxiv.org/pdf/2612.35383",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-21",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.35400": {
+  "abstract": "Germanium-tin (GeSn) alloys have emerged as a compelling group IV material system for Si-compatible optoelectronic applications, owing to their tunable direct band gap and compatibility with existing complementary metal-oxide-semiconductor (CMOS) platforms. However, standard ground-state density functional theory (DFT) methods fail to correctly describe the electronic structure, necessitating the use of more computationally demanding approaches. Moreover, a rigorous determination of the electronic structure requires that the underlying atomic structures be accurately resolved at the outset, since errors in geometry and atomic configuration propagate directly into band structure predictions. In this work, we present a systematic first-principles investigation of the structural and electronic properties of GeSn alloys across the full composition range. The cluster expansion methodology was employed to generate approximately 200 symmetry-distinct GeSn structures from which 17 ground-state configurations were identified. Their electronic structures were computed using many-body perturbation theory, GW method, with careful benchmarking of pseudopotentials against the experimental band structures and lattice constants of elemental Ge and Sn. The optimized computational scheme correctly reproduces the indirect-to-direct band gap transition at low Sn concentrations and provides quantitative band gap values spanning the full composition range. Notably, our calculations offer a structural rationalization of the recently reported finite band gap observed in GeSn alloys at an elevated Sn fraction of 33%, attributing this behavior to the relative distribution of Ge and Sn atoms within the alloy. Our results provide atomistically resolved insight into the electronic structure of GeSn alloys and contribute towards closing the discrepancy between theoretical and experimental results.",
+  "authors": [
+   "Adway Gupta",
+   "Cody Milne",
+   "Arunima K. Singh"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Adway Gupta",
+  "pdf_url": "http://arxiv.org/pdf/2612.35400",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-21",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-21"
+ },
+ "2612.36047": {
+  "abstract": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activation-Relaxation Technique nouveau plugin (pARTn) for LAMMPS, symmetry-equivalent events are generated with the Symmetry Operation Finder, and cataloged events are mapped onto the current configuration with the Iterative Rotations and Assignments algorithm, then refined to capture local elastic distortions. Only events contributing significantly to the total rate are refined, basins of low-barrier states are resolved on the fly with a first-passage-time method, and calculations can be restricted to local active volumes. Event searches and refinements are distributed through an MPI manager-worker scheme, and a strategy-pattern architecture allows algorithms and energy backends to be swapped. We validate pyKMC against MD for vacancy diffusion in Fe and Cu, self-interstitial diffusion in Cu, vacancy clustering in Fe, and vacancy-interstitial recombination in Si, reaching millisecond time scales at a fraction of the computational cost of MD. On a Ni benchmark, pyKMC runs 39 times faster than its predecessor, the kinetic ART.",
+  "authors": [
+   "Hugo Moison",
+   "Liam Smyth",
+   "Stephen Kerr",
+   "Jake Boudreau",
+   "Eugène Sanscartier",
+   "Rohit Goswami",
+   "Marie-Ève Dussault",
+   "Yihang Liu",
+   "Md. Mijanur Rahman",
+   "T. J. Robotham",
+   "Miha Gunde",
+   "Kevin P. Boyle",
+   "Normand Mousseau",
+   "Laurent Karim Béland"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Hugo Moison",
+  "pdf_url": "http://arxiv.org/pdf/2612.36047",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-22",
+  "tags": [
+   "molecular-dynamics",
+   "vacancies"
+  ],
+  "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36509": {
+  "abstract": "Many biological systems simultaneously use autocatalysis and target search to support their functioning. Although the role of each of them separately is relatively well understood, their interplay and eventual competition remain unclear. We present a minimal theoretical model that allows us to explicitly quantify the coupling between autocatalysis and target search. It is found that, as expected, increasing the autocatalysis rate always accelerates the target search as a result of the increase in the number of searching particles. However, competition between direct target association and catalytic transformations leads to more complex dynamics. Increasing the binding rate from zero initially slows the search when the autocatalysis rate is less than twice the target-detection rate, and it accelerates it when the autocatalysis rate exceeds this threshold. Above the threshold, the mean search time reaches a minimum at a finite binding rate. The theoretical approach presented clarifies some microscopic aspects of complex biological phenomena, providing a convenient quantitative tool for further studies and for the future development of efficient synthetic biological systems.",
+  "authors": [
+   "Denis S. Grebenkov",
+   "Anatoly B. Kolomeisky"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.stat-mech"
+  ],
+  "comment": null,
+  "first_author": "Denis S. Grebenkov",
+  "pdf_url": "http://arxiv.org/pdf/2612.36509",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "autocatalysis"
+  ],
+  "title": "Understanding Mechanisms of Target Search in the Presence of Autocatalytic Replication",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.36583": {
+  "abstract": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects. In defect-free Ge films well above the critical thickness, dislocations nucleated from sufficiently large amorphous regions that spontaneously formed at the surface through thermal agitation. They were predominantly 90$^{\\circ}$ misfit dislocations with a random location, propagating mostly perpendicular to the surface dimer rows. In contrast, amorphous, vacancy-rich, or cavity-type surface defects induced the nucleation of dislocations at smaller film thicknesses, always starting at the defective region. The trigger was a strong distortion of the stress field caused by these defects, which produces intense compressive stress at their bottom and promotes an order-to-disorder transition. The resulting amorphous region acted as a transient high-energy state with enhanced atomic mobility, which favored diffusion toward the film surface and recrystallization into a dislocation half-loop that relaxes the film as it evolved. Localized defects allow for control over the nucleation site and, through defect channels, over the propagation direction, offering a route to deterministic defect engineering in strained epitaxial films.",
+  "authors": [
+   "Luis Martín-Encinar",
+   "Luis A. Marqués",
+   "Lourdes Pelaz"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Luis Martín-Encinar",
+  "pdf_url": "http://arxiv.org/pdf/2612.36583",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-22",
+  "tags": [
+   "molecular-dynamics",
+   "surface-defects",
+   "vacancies"
+  ],
+  "title": "Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37047": {
+  "abstract": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment. This is particularly relevant for adsorption of molecules on surfaces, where the opposing requirements imposed by molecules and solids challenge the reliability of DFAs. However, assessments of DFAs for adsorption remain scattered across the literature, and several modern DFAs that have shown promise in other domains remain unassessed. This work curates two decades of high-accuracy calculations for surface adsorption into a unified reference set, CADS36 (Computed Adsorption on Diverse Surfaces), and evaluates 29 DFAs against its 36 adsorbate-surface combinations. The five best-performing DFAs, with similar performance, are HSE06-D3(0), HSE06-MBDNL, PBE-MBDNL, B86bPBE-XDM and PBE-XDM. While the best-performing DFA is a hybrid, we see no systematic improvement in performance at higher rungs of Jacob's ladder. The best-performing DFAs achieve a mean absolute percentage error (MAPE) of 15-20% and a mean absolute error (MAE) of 55-65 meV. Accuracy varies substantially across systems for all DFAs, as reflected in the sizable standard deviations of absolute errors. Moreover, we find that errors on CADS36 are only moderately correlated with those on two related molecular benchmarks, indicating that CADS36 probes aspects of DFA performance not captured elsewhere. Our findings highlight the need for additional reference data to enable improved assessments of DFA performance for interfaces, and for interacting surfaces to be routinely considered in the design and assessment of DFAs.",
+  "authors": [
+   "Giaan Kler-Young",
+   "Flaviano Della Pia",
+   "Timo Lebeda",
+   "Gábor Csányi",
+   "Fabian Berger",
+   "Angelos Michaelides"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.mtrl-sci",
+   "physics.comp-ph"
+  ],
+  "comment": "15 pages, 7 figures, 1 table; includes supplementary material. The following article has been submitted to The Journal of Chemical Physics. After it is published, it will be found at https://pubs.aip.org/aip/jcp. Structures, input files and evaluation workflow: https://github.com/water-ice-group/CADS36",
+  "first_author": "Giaan Kler-Young",
+  "pdf_url": "http://arxiv.org/pdf/2612.37047",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "adsorption",
+   "density-functional-theory"
+  ],
+  "title": "What is the best density functional for adsorption? Assessment on CADS36",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37106": {
+  "abstract": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.",
+  "authors": [
+   "Situo Zhang",
+   "Xuanze Lin",
+   "Lu Chen",
+   "Xianyang Zhang",
+   "Zichen Zhu",
+   "Hanqi Li",
+   "Bo Chen",
+   "Xueqing Gong",
+   "Yuqiang Li",
+   "Xin Chen",
+   "Kai Yu"
+  ],
+  "categories": [
+   "cs.AI"
+  ],
+  "comment": null,
+  "first_author": "Situo Zhang",
+  "pdf_url": "http://arxiv.org/pdf/2612.37106",
+  "primary_category": "cs.AI",
+  "published": "2026-12-22",
+  "tags": [
+   "ab-initio",
+   "density-functional-theory"
+  ],
+  "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37359": {
+  "abstract": "This work presents a coupled isogeometric boundary element-finite element (BE-FE) framework for the nonlinear electro-elastostatic analysis of carbon nanotube-based nanoelectromechanical switches. These switches exhibit strong coupling between structural deformation, electrostatic loading, and van der Waals (vdW) interactions, making accurate prediction of their switching behavior particularly challenging. The geometrically nonlinear mechanical response of the CNT is described using a Kirchhoff-Love shell formulation, while the electrostatic problem is treated using a boundary element formulation based solely on surface discretization, thereby avoiding volumetric meshing of the surrounding unbounded domain. The main methodological contribution lies in the singularity-aware treatment of the electrostatic boundary integral equation within a fully coupled isogeometric BE-FE formulation employing field-specific approximation spaces. This physical edge singularity is incorporated through an edge-weighted approximation combined with Chebyshev quadrature, while the numerical kernel singularity is treated using the Duffy transformation. Electrostatic convergence studies demonstrate improved mesh robustness of the singular-basis Duffy collocation formulation, which is subsequently adopted for the coupled electromechanical simulations. The proposed formulation is validated against available molecular dynamics results and is then used to investigate the influence of CNT geometry, boundary conditions, electrode gap, and vdW interactions on pull-in, pull-off, hysteresis, switching behavior, and adhesion-induced stiction. The results provide insight into the mechanisms governing CNT switch operation and failure and establish a computational framework for the analysis of electrostatically actuated nanoelectromechanical systems.",
+  "authors": [
+   "Gourav Yadav",
+   "Roger A. Sauer",
+   "Shakti S. Gupta"
+  ],
+  "categories": [
+   "physics.comp-ph"
+  ],
+  "comment": "40 pages, 19 figures",
+  "first_author": "Gourav Yadav",
+  "pdf_url": "http://arxiv.org/pdf/2612.37359",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "An isogeometric boundary element-finite element coupling for carbon nanotube-based electromechanical switches",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37390": {
+  "abstract": "First-principles calculations of phonon-mediated superconductivity are well established in plane-wave DFPT and Wannier-interpolation workflows, but remain demanding for large, low-symmetry cells such as those of disordered, defect-rich, or molecular materials. Here, we present the first superconductivity implementation in the all-electron, numeric atom-centered orbital code FHI-aims. Building on its finite-difference electron-phonon (el-ph) coupling framework, the implementation computes phonon linewidths, the isotropic Eliashberg spectral function $α^2F(ω)$, the coupling constant $λ$, and $T_{\\mathrm{c}}$ within the McMillan-Allen-Dynes formalism, and provides input for Migdal-Eliashberg solvers. The implementation is fully internal to FHI-aims, reducing unnecessary I/O and enabling practical calculations for unit cells with more than two hundred atoms. We benchmark the approach on bcc Nb in supercells of up to 216 atoms against Quantum ESPRESSO, whose $λ$ and $ω_{\\log}$ we reproduce to within a few percent, and against tunneling data. For the 147-atom cell of Mo$_8$Ga$_{41}$, we obtain a gap ratio $2Δ_0/(k_{\\mathrm{B}}T_{\\mathrm{c}})\\simeq4.4$ in agreement with experiment, supporting strong-coupling superconductivity. For the 236-atom cell of the organic superconductor $κ$-(BEDT-TTF)$_2$Cu[N(CN)$_2$]Br, we present the first ab initio $α^2F(ω)$ of a $κ$-(BEDT-TTF)$_2X$ salt. The calculated el-ph coupling is weak ($λ=0.12$--0.19) and insufficient to account for the experimental $T_{\\mathrm{c}}\\approx11.6$ K, lending further support to an unconventional pairing mechanism.",
+  "authors": [
+   "Connor L. Box",
+   "Pedro N. Ferreira",
+   "Eva Kogler",
+   "Reinhard J. Maurer",
+   "Christoph Heil"
+  ],
+  "categories": [
+   "cond-mat.supr-con"
+  ],
+  "comment": "15 pages, 4 figures; Supplemental Material: 11 pages, 6 figures, 1 table",
+  "first_author": "Connor L. Box",
+  "pdf_url": "http://arxiv.org/pdf/2612.37390",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-22",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "$T_{\\mathrm{c}}$ from real space: first-principles electron-phonon superconductivity in FHI-aims",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.37572": {
+  "abstract": "Design of high-performance catalysts requires accurate modeling of complex catalytic behavior at an atomic level, which remains challenging for traditional classical methods like density functional theory and ab-initio numerical techniques. Hybrid quantum-classical algorithms provide a complementary route for tackling this problem. Here, we present a quantum-classical workflow for the analysis of catalytic processes on current noisy quantum hardware. The workflow is benchmarked by computation of the carbon monoxide (CO) binding energy on $Rh_{1}Co_{3}-ZSM-5$, an effective descriptor to probe the hydroformylation behaviors. This calculation entails consistent basis and energy treatments with balanced active-space selection across the isolated CO, the catalyst, and the combined system. Specifically, density functional theory calculations truncate the realistic $Rh_{1}Co_{3}-ZSM-5$ catalyst to the $Rh_{1}Co_{3}$ cluster, which dominantly contributes to the CO binding energy. Classical wavefunction calculations of the truncated system assess the Gaussian-basis model and evaluate the CO binding with ghost-basis counterpoise corrections. Density-difference analysis and coupled-cluster natural orbitals then guide the construction of reduced Hamiltonians suitable for current quantum hardware. The resulting Hamiltonians are analyzed using a hybrid quantum-classical algorithm relying on the Euler-Cartan circuit ansatz. The CO binding energy computed on $\\texttt{ibm_phoenix}$ is found to deviate by only 0.24 eV from the classical complete active-space configuration interaction reference for the same reduced Hamiltonians. This workflow connects a realistic catalyst model to a quantum-hardware calculation, providing a framework for tackling more complex catalysis problems that lie beyond the reach of modern-day classical computers.",
+  "authors": [
+   "Christopher Lamb",
+   "Tianyou Mou",
+   "Layla Hormozi",
+   "Robert M. Konik",
+   "Ping Liu",
+   "Ananda Roy"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": "10 pages, 10 figures",
+  "first_author": "Christopher Lamb",
+  "pdf_url": "http://arxiv.org/pdf/2612.37572",
+  "primary_category": "quant-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "adsorption-energy",
+   "density-functional-theory"
+  ],
+  "title": "Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
  }
 }
