@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>density-functional-theory — 30d</h1>
-  <span class="paper-count">91 papers</span>
+  <span class="paper-count">90 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <strong>30d</strong> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38074.html">Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study</a></div><div class="paper-tags"><a href="reaction-networks-30d.html">reaction-networks</a> · <a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Barsha Bhattacharjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38074">2612.38074</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38883.html">From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3</a></div><div class="paper-tags"><a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Ildiko Cora et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38883">2612.38883</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39015.html">Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design</a></div></td>
+<td>Marcel König et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39015">2612.39015</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39074.html">When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation</a></div><div class="paper-tags"><a href="vacancies-30d.html">vacancies</a></div></td>
+<td>Seifallah Elfetni</td>
+<td><a href="http://arxiv.org/abs/2612.39074">2612.39074</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37047.html">What is the best density functional for adsorption? Assessment on CADS36</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a></div></td>
@@ -530,35 +554,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.33408.html">Computing hydration free energies and crystalline solubility of drug-like molecules with MACE</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="mace-30d.html">mace</a> · <a href="solvation-thermodynamics-30d.html">solvation-thermodynamics</a></div></td>
 <td>J. Harry Moore et al.</td>
 <td><a href="http://arxiv.org/abs/2611.33408">2611.33408</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30066.html">Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery</a></div><div class="paper-tags"><a href="ab-initio-30d.html">ab-initio</a> · <a href="chgnet-30d.html">chgnet</a> · <a href="mace-30d.html">mace</a> · <a href="mlip-30d.html">mlip</a></div></td>
-<td>Harry Sevi et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30066">2611.30066</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30088.html">Valence band, electron correlation, and possible temperature dependent change in the electronic structure near $E_F$ of a candidate of ambient-pressure nickelate superconductors Sr$_3$Ni$_2$O$_5$Cl$_2$</a></div><div class="paper-tags"><a href="adsorption-energy-30d.html">adsorption-energy</a> · <a href="dft-u-30d.html">dft-u</a></div></td>
-<td>Ryota Goban et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30088">2611.30088</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30348.html">Strain-Induced Tetragonal-to-Cubic Transition in MAPbI$_3$ from Machine-Learned Molecular Dynamics</a></div><div class="paper-tags"><a href="molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Daan Holleman et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30348">2611.30348</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.30681.html">Strain-induced non-trivial band topology and large magnetoresistance in epitaxial SrTaO$_3$ thin films</a></div></td>
-<td>Aditya Mehta et al.</td>
-<td><a href="http://arxiv.org/abs/2611.30681">2611.30681</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.31432.html">Current-Dependent Meta-GGA and Local Hybrid Functionals for Relativistic NMR Shifts</a></div></td>
-<td>Yannick J. Franzke et al.</td>
-<td><a href="http://arxiv.org/abs/2611.31432">2611.31432</a></td>
 </tr>
 </tbody></table>

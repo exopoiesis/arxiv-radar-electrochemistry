@@ -4385,5 +4385,292 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-22"
+ },
+ "2612.37942": {
+  "abstract": "Ferroelectric tunnel junctions (FTJs) commonly rely on inequivalent electrodes or interfaces to convert polarization reversal into a conductance contrast. Here we use density-functional theory combined with nonequilibrium Green-function transport calculations to demonstrate finite-bias tunneling electroresistance (TER) in a structurally symmetric graphene/polar bilayer h-BN/graphene junction. Although spatial inversion enforces identical linear-response conductances for opposite polarization states, their nonlinear currents differ at finite bias. For undoped electrodes, the calculated TER changes sign near 0.6 V and reaches approximately 350% at 1 V. Symmetric electron doping enhances the tunneling current, induces negative differential conductance, and reverses the high-bias TER sign without breaking junction symmetry. A WKB tunneling model reveals that these effects originate from the interplay between polarization-dependent barrier transparency and bias-dependent spectral matching of the graphene electrodes. These results identify bias voltage and electrode carrier density as complementary controls of nonlinear ferroelectric transport, with nondestructive readout contingent on maintaining the polarization state under bias.",
+  "authors": [
+   "Kai Huang",
+   "Omar Taha",
+   "Evgeny Y. Tsymbal"
+  ],
+  "categories": [
+   "cond-mat.mes-hall"
+  ],
+  "comment": "8 pages, 5 figures",
+  "first_author": "Kai Huang",
+  "pdf_url": "http://arxiv.org/pdf/2612.37942",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-22",
+  "tags": [],
+  "title": "Voltage-Controlled Tunneling Electroresistance in Symmetric Sliding Ferroelectric Tunnel Junctions",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38060": {
+  "abstract": "In extended-system adaptive biasing force (eABF) calculations, the mean-force histogram grows exponentially with the number of collective variables (CVs). The force-kernel reformulation, FK-eABF, stores local running-average forces in a sparse set of kernels, but its original bias grid limited calculations to three CVs in practice. Our GROMACS/PLUMED and NAMD/Colvars implementations eliminate this grid by evaluating the bias directly from neighboring kernels. For an analytical model, a neural network fitted to free-energy gradients at kernel centers reconstructed the six-dimensional surface with a root-mean-square error of 1.48 kJ/mol. For alanine tripeptide, biasing all six backbone dihedrals reproduced the three-dimensional phi landscape from independent simulations with a root-mean-square deviation below kBT . After 250 ns, six-dimensional FK-eABF used approximately 1 GB of memory,whereas even coarse grids for well-tempered metadynamics-eABF (WTM-eABF) would require 295 GB. Jointly biasing an alchemical parameter and a slow torsion yielded an ibuprofen hydration free energy in agreement with WTM-e/lambdaABF and experiment. For pentaleucine (Leu5), pooling kernels across overlapping strata recovered the free energy of bilayer permeation as a function of insertion depth and backbone radius of gyration. FK-eABF also resolved the argon nucleation barrier as a function of droplet size and free-energy profiles along two distinct chignolin folding paths. Under the conditions tested, FK-eABF converged in less simulation time than the comparison methods for alanine tripeptide, ibuprofen hydration and argon nucleation, whereas relative performance for chignolin depended on the path. These benchmarks establish FK-eABF as a practical method for multidimensional free-energy calculations across geometrical, path and alchemical coordinates.",
+  "authors": [
+   "Christopher Kang",
+   "Alyson Shoji",
+   "Corey E. Febo",
+   "Marlo Zorman",
+   "Radu A. Talmazan",
+   "Christophe Chipot",
+   "Carol K. Hall",
+   "Jim Pfaendtner"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cond-mat.stat-mech",
+   "physics.app-ph"
+  ],
+  "comment": null,
+  "first_author": "Christopher Kang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38060",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-22",
+  "tags": [
+   "solvation-thermodynamics"
+  ],
+  "title": "Beyond the Grid: FK-eABF across Dimensions and Coordinates",
+  "topics": [
+   "Aqueous Chemistry and Solvation"
+  ],
+  "updated": "2026-12-22"
+ },
+ "2612.38074": {
+  "abstract": "TiN and CrN coatings contain native vacancies and may incorporate oxygen and hydrogen during growth or exposure. Density functional theory (DFT) calculations examine how substitutional oxygen affects hydrogen binding and incorporation at metal vacancies ($V_{\\mathrm{TM}}$), nitrogen vacancies ($V_{\\mathrm N}$), and their complexes in bulk and on (001) surfaces. Bulk calculations consider up to six H atoms at nearest-neighbour N sites around a metal vacancy; surface calculations consider up to five H atoms at an $L0$ vacancy. In bulk, oxygen strongly associates with metal vacancies, particularly in CrN, but has little effect on single-H binding. Stronger binding at $V_{\\mathrm{Cr}}$ than at $V_{\\mathrm{Ti}}$ reflects a more favourable H-host interaction. Upon successive H addition, $V_{\\mathrm{Ti}}+V_{\\mathrm N}$ forms a short H-H pair at four H atoms, whereas the other bulk environments retain atomic H through six additions. At surfaces, oxygen strengthens single-H binding by 0.7-0.8 eV and can reverse the ordering of competing $V_{\\mathrm{TM}}+\\mathrm{O}_{\\mathrm N}$ configurations after H incorporation. In TiN, H$_2$ forms at two, four, and five H atoms for $V_{\\mathrm{Ti}}$, $V_{\\mathrm{Ti}}+\\mathrm{O}_{\\mathrm N}$, and $V_{\\mathrm{Ti}}+V_{\\mathrm N}$, respectively. In CrN, H$_2$ forms only at $V_{\\mathrm{Cr}}+\\mathrm{O}_{\\mathrm N}$, at five H atoms. These results provide atomistic insight into how vacancy type, oxygen association, and surface coordination influence hydrogen retention and H$_2$ formation in TiN and CrN coatings.",
+  "authors": [
+   "Barsha Bhattacharjee",
+   "Emilia Olsson"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Barsha Bhattacharjee",
+  "pdf_url": "http://arxiv.org/pdf/2612.38074",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "density-functional-theory",
+   "reaction-networks",
+   "vacancies"
+  ],
+  "title": "Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38193": {
+  "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+  "authors": [
+   "Jack Yang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": "24 pages, 18 figures",
+  "first_author": "Jack Yang",
+  "pdf_url": "http://arxiv.org/pdf/2612.38193",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "ab-initio",
+   "corrosion",
+   "molecular-dynamics"
+  ],
+  "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+  "topics": [
+   "Aqueous Chemistry and Solvation",
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38802": {
+  "abstract": "Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates. Digital quantum simulation offers a programmable and potentially fault-tolerant path into this low-energy regime. Here, using the Derby-Klassen compact encoding, we develop a digital adiabatic protocol for doping a half-filled Mott insulator through local-potential modulation. Matrix-product-state simulations demonstrate that moderate evolution times yield pronounced Luttinger-liquid signatures in a 196-site ring and antiphase stripe correlations on four-leg ladders up to $24\\times4$ sites, reaching excitation energy densities $\\lesssim 10^{-2}t$ (with hopping amplitude $t$). For a $24\\times24$ lattice at the classical simulation frontier, implementing this protocol requires $1693$ logical qubits and $7.4\\times10^6$ non-Clifford T gates, a gate count two to three orders of magnitude below fault-tolerant benchmarks for RSA-2048 factoring and FeMoco quantum chemistry. These results thus highlight the promise of fault-tolerant digital adiabatic evolution for probing strongly correlated quantum orders.",
+  "authors": [
+   "Dong Chen",
+   "Xin-Xin Yang",
+   "Yangsen Ye",
+   "Xiaopeng Li"
+  ],
+  "categories": [
+   "quant-ph",
+   "cond-mat.str-el"
+  ],
+  "comment": "8 pages, 5 figures (main text + End Matter); 19 pages, 3 figures, 7 tables (Supplemental Material )",
+  "first_author": "Dong Chen",
+  "pdf_url": "http://arxiv.org/pdf/2612.38802",
+  "primary_category": "quant-ph",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.38883": {
+  "abstract": "Ion implantation can drive unconventional phase transformations in wide-bandgap oxides, yet the atomic-scale mechanisms linking defect formation to polymorph stability remain poorly understood. In this work Ni implantation into beta-Ga2O3 produces an epitaxial cubic gamma-phase containing a dense network of {100} antiphase boundaries (APBs). Combining multi-zone-axis transmission electron microscopy, atomic-resolution HAADF-STEM, three-dimensional structural reconstruction and density functional theory (DFT), the atomic structure and energetic stabilization of these boundaries are determined. Ga vacancies preferentially order at APBs, whose local polyhedral topology closely resembles a characteristic layer of beta-Ga2O3. This structural correspondence provides a pathway for the gamma to beta phase transformation, with the APB geometry dictating the orientations of emerging beta nanocrystals at 700-800C. At 1100-1200C, Ni segregates into stable gamma-NiGa2O4 spinel relicts as the Ga2O3 layer recrystallizes into beta-Ga2O3. Furthermore, the calculated electronic bandgap associated with APBs closely matches the measured optical bandgap. Our results uncover APB-mediated transformation pathways in defect-spinel Ga2O3 and establish vacancy-rich APB networks as key structural motifs governing polymorph stability, strain evolution, and high-temperature phase selection, highlighting phase engineering as a promising route to tailoring the optical properties of ultrawide-bandgap oxides.",
+  "authors": [
+   "Ildiko Cora",
+   "Peter Vancso",
+   "Andras Kovacs",
+   "Marton Szendro",
+   "Zsolt Fogarassy",
+   "Augustinas Galeckas",
+   "Alexander Azarov",
+   "Andrej Kuznetsov",
+   "Bela Pecz"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Ildiko Cora",
+  "pdf_url": "http://arxiv.org/pdf/2612.38883",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39015": {
+  "abstract": "Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties. In our Fusion of Molecular Experts (FoME) framework, one LLM per property generates azobenzene-based photoswitches; experts are coupled through a preference-weighted fitness and iteratively fine-tuned on quantum-chemical feedback. This feedback comes from a pipeline built on the AIQM3 neural-network potential, which we benchmark against density functional theory and experimental data. Across six experiments, prompting alone yields valid, novel structures but no property shift. Iterative fine-tuning shifts property distributions with proprietary and open-weight models, raising the median activation barrier, which governs the storage lifetime, by 2.95 and 5.65 kcal/mol, respectively. With two experts, FoME raises the joint fitness of activation barrier and energy density under all tested preference vectors and produces diverse pools of novel candidates that can be coarsely steered towards a chosen region of the Pareto front. The loop also enriches subclasses whose barriers the pipeline overestimates, and gradually loses uniqueness. These results show how LLM-driven multi-objective design can be made to work with scarce data and expensive oracles, and identify the calibration coverage of the quantum-chemical oracle as its main limitation.",
+  "authors": [
+   "Marcel König",
+   "Franziska S. -C. Lissel",
+   "Kristian Kersting",
+   "Michael A. Kraus",
+   "Dominik L. Michels"
+  ],
+  "categories": [
+   "cs.LG",
+   "physics.chem-ph"
+  ],
+  "comment": "38 pages, 15 figures and 6 tables, including Extended Data and Supplementary Information",
+  "first_author": "Marcel König",
+  "pdf_url": "http://arxiv.org/pdf/2612.39015",
+  "primary_category": "cs.LG",
+  "published": "2026-12-23",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39074": {
+  "abstract": "Diffusion coefficients from density functional theory (DFT) depend exponentially on the exchange-correlation functional, yet this dependence is rarely followed into a predicted microstructure. We compute the Si impurity diffusivity in fcc Al with the five-frequency model and two functionals, PBE and PBEsol. Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in laser powder bed fused AlSi10Mg heated from 400 to 700 K. The two diffusivities differ by a factor of 27 at 500 K. Precipitation hardly notices: the functional moves the temperature at which the matrix has lost half of its excess Si by less than 5 K, whereas a threefold interface mobility or the absence of quenched-in vacancies moves it by about 20 K. Coarsening above 600 K reverses this order: with PBEsol, 45% more interface remains at 700 K than with PBE, or 22% when the thin-interface correction of the model is not enlarged by its calibration. One length explains both regimes: the thickness of matrix whose diffusion resistance equals that of the interface reaction. While it is much larger than the distances between the precipitates, the interface reaction screens the diffusivity. It follows from the model inputs before any simulation and shows where better diffusion data are worth their cost. The diffusion prefactors rest on an assumed attempt frequency, and the simulations are two-dimensional.",
+  "authors": [
+   "Seifallah Elfetni"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "12 pages, 5 figures, 1 table. Data: https://doi.org/10.5281/zenodo.25559695. Code: https://github.com/SFETNI/alsi-dft-phase-field",
+  "first_author": "Seifallah Elfetni",
+  "pdf_url": "http://arxiv.org/pdf/2612.39074",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39644": {
+  "abstract": "Reliable reference electrodes (REs) are essential for accurate electrochemical measurements in extreme environments, including space missions, polar regions, and cryogenic systems. The electrolyte in conventional aqueous reference electrodes typically freezes under these conditions, rendering them unusable. To address this gap, we report on the development and validation of a custom Ag/AgCl | 5.49 M LiCl reference electrode designed to operate between $-40^\\circ\\mathrm{C}$ (233 K) and $+80^\\circ\\mathrm{C}$ (353 K). This reference electrode demonstrated stable and reproducible performance during cyclic voltammetry of the ferrocyanide/ferricyanide ($\\mathrm{Fe(CN)_6^{3-/4-}}$) redox couple across the full temperature range. The reference potential of this RE was established through Nernstian calculations and measurements against the reversible hydrogen electrode (RHE), including liquid junction potential correction, and showed remarkable agreement between theoretical (0.155 V vs. standard hydrogen electrode, SHE) and experimental (0.152 V vs. SHE) values. The pH-dependent open circuit potential (OCP) measurements showed an ideal Nernstian response of $\\sim$60 mV/pH. This work introduces the Ag/AgCl | 5.49 M LiCl system as a new reference electrode standard for electrochemical applications in space missions to water worlds, including the Moon, Mars, Europa, Enceladus, and other ocean worlds, as well as in cryogenic systems and harsh terrestrial environments where conventional systems fail.",
+  "authors": [
+   "Vijay Vaiyadurai",
+   "Shrihari Sankarasubramanian"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Vijay Vaiyadurai",
+  "pdf_url": "http://arxiv.org/pdf/2612.39644",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
+  "topics": [
+   "Electrochemical Interfaces and Solvation",
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39718": {
+  "abstract": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the phonon dispersions of the zinc-blende parents ZnSe and ZnS. The $A_1$ modes are folded zone-boundary phonons in which only the anions move: the $X_z$ mode in CA and the $W$ mode in CH. Ab initio calculations with the HSE06 hybrid functional, performed for the ternary compounds and their parents in identical supercells, reproduce the measured $A_1$ frequencies to within 5~cm$^{-1}$ and show that each $A_1$ mode projects 100\\% onto its parent mode. The parent thus sets the order of the two lines and the approximate size of their separation. By interpolating masses, force constants, and Raman tensors separately between parent and ternary compound, we show that the folded modes owe their large Raman intensity mainly to the change in the atomic Raman tensors of the anions. Calculations for CuGaSe$_2$ and CuGaS$_2$, the gallium end members of the Cu(In,Ga)(Se,S)$_2$ absorber alloys, confirm this picture and predict larger CH--CA separations of 16 and 26~cm$^{-1}$. An interactive viewer lets the reader follow the spectra from parent to ternary compound and from indium to gallium. The analysis can be extended to other ordered ternary semiconductors derived from zinc-blende or wurtzite parents.",
+  "authors": [
+   "Jorge Serrano",
+   "Sandeep Kumar",
+   "Andrés Hidalgo",
+   "Ludger Wirtz"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "17 pages, 9 figures",
+  "first_author": "Jorge Serrano",
+  "pdf_url": "http://arxiv.org/pdf/2612.39718",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-23",
+  "tags": [
+   "ab-initio",
+   "chalcopyrite"
+  ],
+  "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+  "topics": [
+   "Sulfide Electrocatalysts"
+  ],
+  "updated": "2026-12-23"
+ },
+ "2612.39749": {
+  "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
+  "authors": [
+   "Shang Li",
+   "Muheng Li",
+   "Mohan Jiang",
+   "Dequan Wang",
+   "Wenlong Mou"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.AI"
+  ],
+  "comment": "42 pages, 4 figures, 22 tables. Code and data: https://github.com/LlIishang/femoco-rc",
+  "first_author": "Shang Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.39749",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-23",
+  "tags": [],
+  "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-23"
  }
 }

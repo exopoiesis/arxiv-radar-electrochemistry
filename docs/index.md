@@ -5,9 +5,9 @@ title: "Electrochemistry &amp; Mineral Surfaces arXiv Radar"
 
 # Electrochemistry &amp; Mineral Surfaces arXiv Radar
 
-_Updated 2026-12-23._
+_Updated 2026-12-24._
 
-**3762** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3773** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemistry, aqueous interfaces, ion transport, and prebiotic mineral catalysis.
 
@@ -16,6 +16,60 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38074.html">Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/reaction-networks-30d.html">reaction-networks</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
+<td>Barsha Bhattacharjee et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38074">2612.38074</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/corrosion-30d.html">corrosion</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Jack Yang</td>
+<td><a href="http://arxiv.org/abs/2612.38193">2612.38193</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38802.html">Digital Adiabatic Doping of the Fermi-Hubbard Model</a></div></td>
+<td>Dong Chen et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38802">2612.38802</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38883.html">From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
+<td>Ildiko Cora et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38883">2612.38883</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39015.html">Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
+<td>Marcel König et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39015">2612.39015</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39074.html">When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
+<td>Seifallah Elfetni</td>
+<td><a href="http://arxiv.org/abs/2612.39074">2612.39074</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39644.html">A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications</a></div></td>
+<td>Vijay Vaiyadurai et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39644">2612.39644</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39718.html">Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/chalcopyrite-30d.html">chalcopyrite</a></div></td>
+<td>Jorge Serrano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39718">2612.39718</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.39749.html">New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</a></div></td>
+<td>Shang Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39749">2612.39749</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.36047.html">pyKMC: A modular framework for adaptive kinetic Monte Carlo</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
@@ -63,6 +117,18 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="tag/adsorption-energy-30d.html">adsorption-energy</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
 <td>Christopher Lamb et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.37942.html">Voltage-Controlled Tunneling Electroresistance in Symmetric Sliding Ferroelectric Tunnel Junctions</a></div></td>
+<td>Kai Huang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.37942">2612.37942</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-22</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38060.html">Beyond the Grid: FK-eABF across Dimensions and Coordinates</a></div><div class="paper-tags"><a href="tag/solvation-thermodynamics-30d.html">solvation-thermodynamics</a></div></td>
+<td>Christopher Kang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.38060">2612.38060</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-21</td>
@@ -129,71 +195,5 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33682.html">Effective Medium Theory for Concentrated Electrolytes based on Clusters of Short-Range Molecular Associations</a></div><div class="paper-tags"><a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
 <td>Daniel M. Markiewitz et al.</td>
 <td><a href="http://arxiv.org/abs/2612.33682">2612.33682</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.33718.html">Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
-<td>Parmith Utsho et al.</td>
-<td><a href="http://arxiv.org/abs/2612.33718">2612.33718</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.31966.html">The Conveyor Belt Effect: Lipid Transfer between the Leaflets of Protocells through the Nucleation of Nanopores</a></div><div class="paper-tags"><a href="tag/origin-of-life-30d.html">origin-of-life</a></div></td>
-<td>Sahraoui Chaieb et al.</td>
-<td><a href="http://arxiv.org/abs/2612.31966">2612.31966</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29825.html">Bond-resolved lattice dynamics across the $α\rightarrowω\rightarrowβ$ structural transitions of zirconium probed by EXAFS</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a> · <a href="tag/mlip-30d.html">mlip</a></div></td>
-<td>J. E. F. S. Rodrigues et al.</td>
-<td><a href="http://arxiv.org/abs/2612.29825">2612.29825</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.29862.html">A machine-learned potential for charged defects in chalcogenide semiconductors</a></div><div class="paper-tags"><a href="tag/chalcogenides-30d.html">chalcogenides</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
-<td>Md Habibur Rahman et al.</td>
-<td><a href="http://arxiv.org/abs/2612.29862">2612.29862</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30060.html">Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/aimd-30d.html">aimd</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Cameron Brady et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30060">2612.30060</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30066.html">PhononAgent: Efficient and Autonomous Phonon Calculations via Fine-Tuning of Machine-Learned Force Fields</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
-<td>Shuang Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30066">2612.30066</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30303.html">Chlorine- and bromine-vacancy color centers in diamond</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/phase-stability-30d.html">phase-stability</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
-<td>Péter Udvarhelyi</td>
-<td><a href="http://arxiv.org/abs/2612.30303">2612.30303</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30432.html">Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Linus C. Erhard et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30432">2612.30432</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30459.html">Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding</a></div></td>
-<td>Laura Femmer et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30459">2612.30459</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.30477.html">Thickness-Dependent Oxidation of 1T-TaS2</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
-<td>Iaroslav Lutsyk et al.</td>
-<td><a href="http://arxiv.org/abs/2612.30477">2612.30477</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.31440.html">Comparing the Standards of Evidence for Recent Life Detection Claims</a></div></td>
-<td>Jacob Haqq-Misra</td>
-<td><a href="http://arxiv.org/abs/2612.31440">2612.31440</a></td>
 </tr>
 </tbody></table>

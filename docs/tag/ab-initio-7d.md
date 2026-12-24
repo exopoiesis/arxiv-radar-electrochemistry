@@ -16,6 +16,18 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="corrosion-7d.html">corrosion</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Jack Yang</td>
+<td><a href="http://arxiv.org/abs/2612.38193">2612.38193</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-23</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39718.html">Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$</a></div><div class="paper-tags"><a href="chalcopyrite-7d.html">chalcopyrite</a></div></td>
+<td>Jorge Serrano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.39718">2612.39718</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
 <td>Situo Zhang et al.</td>
@@ -74,17 +86,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28917.html">Nonreciprocal magnetotransport through unidimensional helical states in crystalline Bismuth Josephson junctions</a></div></td>
 <td>Matthieu Bard et al.</td>
 <td><a href="http://arxiv.org/abs/2612.28917">2612.28917</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.25688.html">Engineering ferromagnetism at (100) KTaO3/LaTiO3 heterointerfaces via termination control</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="dft-u-7d.html">dft-u</a></div></td>
-<td>Mostafa I. S. Marzouk</td>
-<td><a href="http://arxiv.org/abs/2612.25688">2612.25688</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.27486.html">A combined ab initio and crystal-field approach to high-throughput searches for stable rare-earth magnets</a></div></td>
-<td>Vladimir Antropov</td>
-<td><a href="http://arxiv.org/abs/2612.27486">2612.27486</a></td>
 </tr>
 </tbody></table>
