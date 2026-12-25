@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>vacancies — 7d</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">9 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <a href="vacancies-360d.html">360d</a> <a href="vacancies-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -68,17 +68,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31586.html">A symmetry-breaking defect in diamond as a stringent test for machine-learned potentials</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Xiaoya Chang et al.</td>
 <td><a href="http://arxiv.org/abs/2612.31586">2612.31586</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29459.html">Deep machine learning interatomic potential for vanadium oxide</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="dft-u-7d.html">dft-u</a> · <a href="mlip-7d.html">mlip</a></div></td>
-<td>Jemal Yimer Damte et al.</td>
-<td><a href="http://arxiv.org/abs/2612.29459">2612.29459</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29738.html">Imperfections by Design: The DMX Database of Defect Physics &amp; Chemistry in Monolayer 2D Materials</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
-<td>Addis Fuhr et al.</td>
-<td><a href="http://arxiv.org/abs/2612.29738">2612.29738</a></td>
 </tr>
 </tbody></table>

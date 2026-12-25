@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">861 papers</span>
+  <span class="paper-count">862 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40116.html">Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="reaction-networks-360d.html">reaction-networks</a></div></td>
+<td>Justin Provazza et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40116">2612.40116</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40237.html">Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a></div></td>
+<td>Ali Kumralbaş et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40237">2612.40237</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40956.html">DFT-level continuum solvation from small molecules to proteins with an equivariant neural network</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a></div></td>
+<td>Yue Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40956">2612.40956</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41092.html">Lattice-preserving polarization rotation in $β&#x27;&#x27;$-In$_2$Se$_3$ under electric field and interlayer sliding</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Rong-Hao Shi</td>
+<td><a href="http://arxiv.org/abs/2612.41092">2612.41092</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38074.html">Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study</a></div><div class="paper-tags"><a href="reaction-networks-360d.html">reaction-networks</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
@@ -5162,23 +5186,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24219.html">Increased Covalence and V-center mediated Dark Fenton-Like Reactions in V-doped TiO2: Mechanisms of Enhanced Charge-Transfer</a></div></td>
 <td>Manju Kumari et al.</td>
 <td><a href="http://arxiv.org/abs/2512.24219">2512.24219</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.21265.html">Adhesion Energy of Phosphorene on Different Pristine and Oxidized Metallic Substrates</a></div></td>
-<td>Matteo Vezzelli et al.</td>
-<td><a href="http://arxiv.org/abs/2512.21265">2512.21265</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23277.html">Observation of robust one-dimensional edge channels in a three-dimensional quantum spin Hall insulator</a></div></td>
-<td>Shuikang Yu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23277">2512.23277</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23553.html">Defect Formation in NaI Crystals: A Novel Pathway to Dark Matter Detection</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="vacancies-360d.html">vacancies</a></div></td>
-<td>G. Angloher et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23553">2512.23553</a></td>
 </tr>
 </tbody></table>

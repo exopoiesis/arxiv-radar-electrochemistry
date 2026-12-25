@@ -16,15 +16,15 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40237.html">Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
+<td>Ali Kumralbaş et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40237">2612.40237</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-22</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37047.html">What is the best density functional for adsorption? Assessment on CADS36</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
 <td>Giaan Kler-Young et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37047">2612.37047</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28720.html">Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
-<td>Noah J. Hourigan et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28720">2612.28720</a></td>
 </tr>
 </tbody></table>

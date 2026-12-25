@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mace — 7d</h1>
-  <span class="paper-count">6 papers</span>
+  <span class="paper-count">7 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40956.html">DFT-level continuum solvation from small molecules to proteins with an equivariant neural network</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
+<td>Yue Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40956">2612.40956</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41086.html">DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</a></div></td>
+<td>Neel Misciasci et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41086">2612.41086</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
@@ -44,11 +56,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29825.html">Bond-resolved lattice dynamics across the $α\rightarrowω\rightarrowβ$ structural transitions of zirconium probed by EXAFS</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a></div></td>
 <td>J. E. F. S. Rodrigues et al.</td>
 <td><a href="http://arxiv.org/abs/2612.29825">2612.29825</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-17</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.28723.html">Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Imogen Daisy Smith et al.</td>
-<td><a href="http://arxiv.org/abs/2612.28723">2612.28723</a></td>
 </tr>
 </tbody></table>

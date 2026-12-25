@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">484 papers</span>
+  <span class="paper-count">482 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2906,17 +2906,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00145.html">Machine-learned potential for amorphous Indium-Tin-Oxide alloys</a></div><div class="paper-tags"><a href="aimd-360d.html">aimd</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Shuaiyang Guo et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00145">2601.00145</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.10370.html">Kinetically accessible 1D magnetic chains of transition-metal chalcogenides and halides on van der Waals surfaces</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a></div></td>
-<td>Canbo Zong et al.</td>
-<td><a href="http://arxiv.org/abs/2507.10370">2507.10370</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23270.html">A First-Principles Investigation of Goldene for Enhanced Hydrogen Evolution Reaction</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a> · <a href="hydrogen-evolution-360d.html">hydrogen-evolution</a></div></td>
-<td>Ashutosh Krishna Amaram et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23270">2512.23270</a></td>
 </tr>
 </tbody></table>

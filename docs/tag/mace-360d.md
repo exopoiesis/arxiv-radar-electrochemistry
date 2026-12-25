@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>mace — 360d</h1>
-  <span class="paper-count">205 papers</span>
+  <span class="paper-count">206 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <strong>360d</strong> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40956.html">DFT-level continuum solvation from small molecules to proteins with an equivariant neural network</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
+<td>Yue Yang et al.</td>
+<td><a href="http://arxiv.org/abs/2612.40956">2612.40956</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41086.html">DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</a></div></td>
+<td>Neel Misciasci et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41086">2612.41086</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-21</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
@@ -1238,11 +1250,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2509.16257.html">The Quantum Method of Planes -- Local Pressure Definitions for Machine Learning Potentials</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>E. R. Smith</td>
 <td><a href="http://arxiv.org/abs/2509.16257">2509.16257</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.20230.html">Benchmarking Universal Machine Learning Interatomic Potentials on Elemental Systems</a></div></td>
-<td>Hossein Tahmasbi et al.</td>
-<td><a href="http://arxiv.org/abs/2512.20230">2512.20230</a></td>
 </tr>
 </tbody></table>

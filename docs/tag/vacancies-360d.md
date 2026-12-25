@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vacancies — 360d</h1>
-  <span class="paper-count">212 papers</span>
+  <span class="paper-count">211 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <strong>360d</strong> <a href="vacancies-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1280,11 +1280,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02068.html">Predictive Design of Defect States in Hexagonal Boron Nitride for Telecommunication-Band Quantum Emission</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
 <td>Kerem Anar et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02068">2601.02068</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23553.html">Defect Formation in NaI Crystals: A Novel Pathway to Dark Matter Detection</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>G. Angloher et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23553">2512.23553</a></td>
 </tr>
 </tbody></table>

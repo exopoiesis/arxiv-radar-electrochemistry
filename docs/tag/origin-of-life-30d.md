@@ -16,6 +16,12 @@ current_window: 30d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41023.html">Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks</a></div><div class="paper-tags"><a href="autocatalysis-30d.html">autocatalysis</a> · <a href="reaction-networks-30d.html">reaction-networks</a></div></td>
+<td>Deza Amistas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41023">2612.41023</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-19</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31966.html">The Conveyor Belt Effect: Lipid Transfer between the Leaflets of Protocells through the Nucleation of Nanopores</a></div></td>
 <td>Sahraoui Chaieb et al.</td>
@@ -26,11 +32,5 @@ current_window: 30d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.17295.html">The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections</a></div></td>
 <td>J. Stadler et al.</td>
 <td><a href="http://arxiv.org/abs/2612.17295">2612.17295</a></td>
-</tr>
-<tr class="paper">
-<td>2026-11-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2611.35030.html">A Discussion on the Chemical Origins of Life as We Don&#x27;t Know It</a></div></td>
-<td>Martin Rahm et al.</td>
-<td><a href="http://arxiv.org/abs/2611.35030">2611.35030</a></td>
 </tr>
 </tbody></table>

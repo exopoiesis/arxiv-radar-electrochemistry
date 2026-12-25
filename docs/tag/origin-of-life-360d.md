@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41023.html">Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks</a></div><div class="paper-tags"><a href="autocatalysis-360d.html">autocatalysis</a> · <a href="reaction-networks-360d.html">reaction-networks</a></div></td>
+<td>Deza Amistas et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41023">2612.41023</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-19</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.31966.html">The Conveyor Belt Effect: Lipid Transfer between the Leaflets of Protocells through the Nucleation of Nanopores</a></div></td>
 <td>Sahraoui Chaieb et al.</td>
@@ -410,11 +416,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.00323.html">Self-assembled versus biological pattern formation in geology</a></div></td>
 <td>Julyan H. E. Cartwright et al.</td>
 <td><a href="http://arxiv.org/abs/2601.00323">2601.00323</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-29</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.23460.html">False-vacuum decay and flaws in Frampton&#x27;s model of the origin of life</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Andrzej Czarnecki et al.</td>
-<td><a href="http://arxiv.org/abs/2512.23460">2512.23460</a></td>
 </tr>
 </tbody></table>
