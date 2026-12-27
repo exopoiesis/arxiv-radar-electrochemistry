@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>carbonate-silicate-cycle — 360d</h1>
-  <span class="paper-count">4 papers</span>
+  <span class="paper-count">3 papers</span>
   <nav class="window-nav"><a href="carbonate-silicate-cycle-7d.html">7d</a> <a href="carbonate-silicate-cycle-30d.html">30d</a> <a href="carbonate-silicate-cycle-90d.html">90d</a> <strong>360d</strong> <a href="carbonate-silicate-cycle-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -32,11 +32,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05480.html">Stellar control on atmospheric carbon chemistry, CO runaway, and organic synthesis on lifeless Earth-like planets</a></div><div class="paper-tags"><a href="origin-of-life-360d.html">origin-of-life</a></div></td>
 <td>Yoshiaki Endo et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05480">2601.05480</a></td>
-</tr>
-<tr class="paper">
-<td>2025-12-31</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.24538.html">Seafloor Weathering and Stochastic Outgassing Unlikely to Significantly Shorten the Future Lifespan of Earth&#x27;s Terrestrial Biosphere</a></div><div class="paper-tags"><a href="weathering-360d.html">weathering</a></div></td>
-<td>Livia Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2512.24538">2512.24538</a></td>
 </tr>
 </tbody></table>
