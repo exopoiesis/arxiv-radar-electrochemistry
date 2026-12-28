@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>density-functional-theory — 7d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">14 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -98,23 +98,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35400.html">Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
 <td>Adway Gupta et al.</td>
 <td><a href="http://arxiv.org/abs/2612.35400">2612.35400</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33248.html">A First-Principles Study of the Orientation induced Effective Carrier Mass Anisotropy in FAPbI$_3$</a></div></td>
-<td>Bram Makowski et al.</td>
-<td><a href="http://arxiv.org/abs/2612.33248">2612.33248</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33414.html">Human-AI design of a force-supervised 16-parameter reaction density functional</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
-<td>Longhan Shen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.33414">2612.33414</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33718.html">Optoelectronic and photovoltaic properties of lead-free Ca$_{3}$BiBr$_{3}$ halide perovskite under strain: a DFT and SCAPS-1D study</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Parmith Utsho et al.</td>
-<td><a href="http://arxiv.org/abs/2612.33718">2612.33718</a></td>
 </tr>
 </tbody></table>

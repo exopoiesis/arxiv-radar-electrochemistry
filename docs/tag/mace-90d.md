@@ -7,7 +7,7 @@ current_window: 90d
 
 <header class="tag-header">
   <h1>mace — 90d</h1>
-  <span class="paper-count">71 papers</span>
+  <span class="paper-count">70 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <a href="mace-30d.html">30d</a> <strong>90d</strong> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -434,11 +434,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.37638.html">Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model</a></div></td>
 <td>Van Bach Nguyen et al.</td>
 <td><a href="http://arxiv.org/abs/2609.37638">2609.37638</a></td>
-</tr>
-<tr class="paper">
-<td>2026-09-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2609.35099.html">E3J: An Efficient and Open-Source Backend for Euclidean Equivariant Operations on GPU and TPU</a></div><div class="paper-tags"><a href="mlip-90d.html">mlip</a></div></td>
-<td>Olivier Peltre et al.</td>
-<td><a href="http://arxiv.org/abs/2609.35099">2609.35099</a></td>
 </tr>
 </tbody></table>
