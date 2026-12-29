@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>ab-initio — 7d</h1>
-  <span class="paper-count">7 papers</span>
+  <span class="paper-count">8 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42576.html">Competing Pathways for Electric-Field-Driven Chirality Switching in NbOCl$_2$ at Finite Temperature</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="neb-7d.html">neb</a></div></td>
+<td>Zhengyu Tu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42576">2612.42576</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42846.html">Constant-Potential Machine Learning Force Field with Explicit Charging Response</a></div><div class="paper-tags"><a href="aimd-7d.html">aimd</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="electrochemical-interfaces-7d.html">electrochemical-interfaces</a> · <a href="explicit-solvation-7d.html">explicit-solvation</a> · <a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Tao Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42846">2612.42846</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42941.html">Heavy-Element-Induced Band Convergence and Lattice Softening for Enhanced Thermoelectric Performance in Polar TaRhX (X = Si, Ge, Sn) Half-Heusler Alloys</a></div><div class="paper-tags"><a href="aimd-7d.html">aimd</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="phase-stability-7d.html">phase-stability</a></div></td>
+<td>Suman Mahaka et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42941">2612.42941</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-24</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41577.html">Many-Electron Shadow Molecular Dynamics</a></div><div class="paper-tags"><a href="aimd-7d.html">aimd</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Vishikh Athavale et al.</td>
+<td><a href="http://arxiv.org/abs/2612.41577">2612.41577</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-23</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="corrosion-7d.html">corrosion</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
@@ -38,23 +62,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37390.html">$T_{\mathrm{c}}$ from real space: first-principles electron-phonon superconductivity in FHI-aims</a></div></td>
 <td>Connor L. Box et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37390">2612.37390</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34656.html">MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters</a></div><div class="paper-tags"><a href="active-learning-7d.html">active-learning</a> · <a href="aimd-7d.html">aimd</a> · <a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Vikas Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34656">2612.34656</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35383.html">Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure</a></div></td>
-<td>Qiuzaicheng Tian et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35383">2612.35383</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35400.html">Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
-<td>Adway Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35400">2612.35400</a></td>
 </tr>
 </tbody></table>

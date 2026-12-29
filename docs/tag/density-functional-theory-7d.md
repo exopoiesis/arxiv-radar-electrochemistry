@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>density-functional-theory — 7d</h1>
-  <span class="paper-count">14 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,36 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43823.html">Energy-conditioned generation of Pt surface structures with a crystal diffusion model</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
+<td>Kazuya Miyamoto et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43823">2612.43823</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-27</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43937.html">CAGE: Neural Density Functionals for Adsorption in Porous Materials</a></div></td>
+<td>Jacobus Dijkman et al.</td>
+<td><a href="http://arxiv.org/abs/2612.43937">2612.43937</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42638.html">Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr$_2$S$_2$O</a></div></td>
+<td>Nafise Rezaei et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42638">2612.42638</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42846.html">Constant-Potential Machine Learning Force Field with Explicit Charging Response</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a> · <a href="electrochemical-interfaces-7d.html">electrochemical-interfaces</a> · <a href="explicit-solvation-7d.html">explicit-solvation</a> · <a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Tao Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42846">2612.42846</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-25</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42068.html">Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures</a></div></td>
+<td>Franklin H. Cho et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42068">2612.42068</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40116.html">Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="reaction-networks-7d.html">reaction-networks</a></div></td>
@@ -80,23 +110,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="adsorption-energy-7d.html">adsorption-energy</a></div></td>
 <td>Christopher Lamb et al.</td>
 <td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Sukriti Manna et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34090">2612.34090</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35239.html">Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Antonio Rivas-Blanco et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35239">2612.35239</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35400.html">Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Adway Gupta et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35400">2612.35400</a></td>
 </tr>
 </tbody></table>

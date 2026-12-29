@@ -16,9 +16,9 @@ current_window: 7d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.33914.html">A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration</a></div></td>
-<td>Rohit Goswami</td>
-<td><a href="http://arxiv.org/abs/2612.33914">2612.33914</a></td>
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42576.html">Competing Pathways for Electric-Field-Driven Chirality Switching in NbOCl$_2$ at Finite Temperature</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Zhengyu Tu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42576">2612.42576</a></td>
 </tr>
 </tbody></table>

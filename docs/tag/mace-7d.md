@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>mace — 7d</h1>
-  <span class="paper-count">5 papers</span>
+  <span class="paper-count">4 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <a href="mace-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44665.html">Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model</a></div></td>
+<td>Igor Gabriel Ito Iwakiri et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44665">2612.44665</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-26</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42846.html">Constant-Potential Machine Learning Force Field with Explicit Charging Response</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="aimd-7d.html">aimd</a> · <a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="electrochemical-interfaces-7d.html">electrochemical-interfaces</a> · <a href="explicit-solvation-7d.html">explicit-solvation</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Tao Luo et al.</td>
+<td><a href="http://arxiv.org/abs/2612.42846">2612.42846</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.40956.html">DFT-level continuum solvation from small molecules to proteins with an equivariant neural network</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a></div></td>
@@ -26,23 +38,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41086.html">DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</a></div></td>
 <td>Neel Misciasci et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41086">2612.41086</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34090.html">Machine-Learned Polymorph Energetics and Phase Selection in Hafnia</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Sukriti Manna et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34090">2612.34090</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.34656.html">MACE-MPC: A Transferable Machine-Learning Interatomic Potential for Monolayer-Protected Metal Nanoclusters</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="active-learning-7d.html">active-learning</a> · <a href="aimd-7d.html">aimd</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Vikas Tiwari et al.</td>
-<td><a href="http://arxiv.org/abs/2612.34656">2612.34656</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.35239.html">Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
-<td>Antonio Rivas-Blanco et al.</td>
-<td><a href="http://arxiv.org/abs/2612.35239">2612.35239</a></td>
 </tr>
 </tbody></table>

@@ -4859,5 +4859,367 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-24"
+ },
+ "2612.41577": {
+  "abstract": "In ab initio molecular dynamics simulations for ground and excited states, energies and forces are obtained from electronic-structure calculations. For explicit many-electron Hamiltonians, these calculations involve costly iterative solutions of high-dimensional eigenvalue problems, which must be tightly converged at every time step to ensure stable, conservative dynamics. Here, we introduce a many-electron shadow molecular dynamics framework that circumvents this computational bottleneck by introducing an approximate shadow energy functional whose variational stationary solutions approximate the exact many-electron eigenstates. The stationary solutions are obtained from quasi-diagonal systems of linear equations, avoiding costly iterative eigensolvers and the associated convergence and stability problems. The shadow energy functional is constructed through a partial linearization around an approximate electronic eigenstate, which is propagated alongside the atoms within an extended-Lagrangian framework, where harmonic forces keep it near the exact eigensolution. We demonstrate the framework for excited-state dynamics, including nonadiabatic trajectory surface hopping, where it closely reproduces tightly converged conventional reference simulations.",
+  "authors": [
+   "Vishikh Athavale",
+   "Sergei Tretiak",
+   "Anders M. N. Niklasson"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "5 pages, 2 figures, plus 10 pages of supplementary material",
+  "first_author": "Vishikh Athavale",
+  "pdf_url": "http://arxiv.org/pdf/2612.41577",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-24",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics"
+  ],
+  "title": "Many-Electron Shadow Molecular Dynamics",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-24"
+ },
+ "2612.41828": {
+  "abstract": "We develop a random batch Ewald with prolates (RBEP) method for molecular dynamics (MD) simulations of charged systems. RBEP combines a prolate spheroidal wave function-based decomposition of the Coulomb kernel with random batch importance sampling in Fourier space. The decomposition yields a compactly supported short-range kernel and a smooth long-range kernel with a highly concentrated Fourier representation, while the sampling strategy further reduces the variance of the force estimator. The sampling distribution is chosen to capture the leading low-frequency force contributions in a charge-neutral periodic system. We prove that the force estimator is unbiased, derive bounds on its variance, and analyze the convergence of RBEP-based MD. We also propose a formula that predicts the force variance from the kernel spectrum and the charge fluctuations. RBEP achieves $O(N)$ computational complexity per time step without communication-intensive fast Fourier transforms. Numerical experiments on bulk water and concentrated electrolyte systems show that RBEP reduces the stochastic-force variance by approximately a factor of four relative to the standard random batch Ewald method at the same batch size. RBEP also captures the main structural properties of these systems. Performance tests on systems with more than one million atoms and on up to 2048 CPU cores demonstrate linear scaling with system size and good parallel scalability. These results show that RBEP is a promising approach to accurate and scalable MD simulations of systems with long-range interactions.",
+  "authors": [
+   "Jiuyang Liang",
+   "Junyu Lin",
+   "Zhenli Xu"
+  ],
+  "categories": [
+   "physics.comp-ph",
+   "math.NA"
+  ],
+  "comment": "26 pages, 6 figures, 1 table",
+  "first_author": "Jiuyang Liang",
+  "pdf_url": "http://arxiv.org/pdf/2612.41828",
+  "primary_category": "physics.comp-ph",
+  "published": "2026-12-25",
+  "tags": [
+   "electrolyte-structure",
+   "molecular-dynamics"
+  ],
+  "title": "Random Batch Ewald with Prolates for Molecular Dynamics Simulations of Charged Systems",
+  "topics": [
+   "Aqueous Chemistry and Solvation"
+  ],
+  "updated": "2026-12-25"
+ },
+ "2612.42068": {
+  "abstract": "Integrating molecular spins into spintronic and quantum devices often requires vertical architectures that place them between metal electrodes. However, metal proximity can alter or even quench molecular spins, and how this affects extended molecular films remains largely unexplored. Here, this issue is addressed by directly probing the spins of yttrium phthalocyanine double-decker (YPc$_2$) vertical heterostructures grown in ultra-high vacuum on a Cu(111) microstrip resonator. Surface-sensitive electron spin resonance reveals a complete quenching of the YPc$_2$ spins in films as thick as 15 monolayers ($\\approx$10 nm), far beyond the reach of interfacial hybridization. Conversely, five or more monolayers of diamagnetic zinc phthalocyanine (ZnPc) between Cu and YPc$_2$ preserve the spins of all YPc$_2$ layers. Similar effects occur upon deposition of a Cu top layer, as in the fabrication of a top electrode. Density functional theory and machine-learning force-field simulations reveal that Cu atoms diffusing from the metal into the film quench the radicals by charge transfer, a process that ZnPc hinders by raising the diffusion barrier. These findings indicate that preserving molecular spins, a prerequisite for their integration into functional spintronic and quantum devices, requires engineering interfaces that control not only the electronic coupling but also metal diffusion.",
+  "authors": [
+   "Franklin H. Cho",
+   "Kevin Lizárraga",
+   "Nguyen-Dan Chi",
+   "Soyoung Oh",
+   "Jinjoo Lee",
+   "Robert Ranecki",
+   "Caroline Hommel",
+   "Pierre Josse",
+   "We-hyo Soe",
+   "Lukas Spree",
+   "Christoph Wolf",
+   "Fabio Donati"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "24 pages, 5 figures; Supporting Information included (9 figures)",
+  "first_author": "Franklin H. Cho",
+  "pdf_url": "http://arxiv.org/pdf/2612.42068",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-25",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Suppressing Long-Range Metal-Induced Spin Quenching in Molecular Spin Heterostructures",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-25"
+ },
+ "2612.42576": {
+  "abstract": "Controlling structural handedness in chiral crystals is a fundamental challenge. Although an electric field can favor one enantiomer, how this preference leads to collective chirality switching at finite temperature remains unclear. Here, we investigate this process in NbOCl$_2$ by combining machine-learning molecular dynamics with nudged elastic band and finite-field first-principles calculations. We identify an energetically favored chain-by-chain pathway in which a reversed segment nucleates and grows along an individual Nb--O chain. Reversal then preferentially spreads to a neighboring chain, allowing the reversed region to expand without creating extra domain boundaries. An applied electric field lowers the barriers for both steps, while thermal fluctuations facilitate reversal. At the same fraction of reversed chains, the spatial organization can still vary from extended domains to dispersed regions. Finally, field-driven switching between the two enantiomers reversibly changes the sign of the zero-bias shift current, suggesting a route to electrical writing and optical readout of structural handedness.",
+  "authors": [
+   "Zhengyu Tu",
+   "Jiantao Wang",
+   "Hao Wang",
+   "Pengfei Guan",
+   "Yan Sun",
+   "Xing-Qiu Chen",
+   "Peitao Liu"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Zhengyu Tu",
+  "pdf_url": "http://arxiv.org/pdf/2612.42576",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-26",
+  "tags": [
+   "ab-initio",
+   "molecular-dynamics",
+   "neb"
+  ],
+  "title": "Competing Pathways for Electric-Field-Driven Chirality Switching in NbOCl$_2$ at Finite Temperature",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.42638": {
+  "abstract": "We predict a large chiral magnon splitting and zero-field exchange-driven thermal magnon spin transport in the insulating orthorhombic phase of the d-wave altermagnet CsCr$_2$S$_2$O. Using DFT$+U$, linear spin-wave theory and Boltzmann transport calculations, we trace both effects to ligand geometry. Linear Cr-O-Cr bridges mediate antiferromagnetic exchange, whereas bent Cr-S-Cr bridges mediate ferromagnetic exchange of nearly equal magnitude. This contrast splits magnons of opposite chirality without spin--orbit coupling. The chiral magnon splitting reaches about $30$~meV, roughly ten times that measured in MnTe and hematite. The exchange-driven magnon spin current is purely transverse (dissipative spin Nernst effect) for temperature gradients along either in-plane crystal axis and purely longitudinal (spin Seebeck effect) for gradients along their bisectors. At $100$~K, the maximum longitudinal coefficient is $1.8$~meV/K per layer for an assumed magnon lifetime of $10$~ps. Acoustic magnons contribute $99\\%$ of the net response, and momenta with local splittings below $10$~meV contribute $72\\%$. Increasing $U$ reduces the peak splitting but enhances spin transport through magnon softening at fixed lifetime.",
+  "authors": [
+   "Nafise Rezaei",
+   "Alireza Qaiumzadeh",
+   "Artem R. Oganov",
+   "Mojtaba Alaei"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Nafise Rezaei",
+  "pdf_url": "http://arxiv.org/pdf/2612.42638",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-26",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr$_2$S$_2$O",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.42846": {
+  "abstract": "At electrochemical interfaces, the electrode potential controls charge accumulation and solvent structure. A force field can predict energies and forces accurately at individual charge states yet miss their changes upon charging. Here we introduce CR-MACE, an equivariant machine learning force field that learns the charging response directly from density functional theory (DFT) energy and force differences between charge states at fixed geometry. Deriving the atomic forces and the Fermi level from the same energy function enforces thermodynamic consistency. For the Pt(111)/water interface, CR-MACE gives a fixed-geometry differential capacitance of 8.74 $μ$F cm$^{-2}$, compared with 8.30 $μ$F cm$^{-2}$ from DFT. Across 15,000 frames from three independent constant-potential ab initio molecular dynamics trajectories, CR-MACE predicts the excess electron number with a root-mean-square error of 0.037 $e$. Trained on a single cell size, CR-MACE reproduces the DFT surface charge density at four times the training area. Constant-potential simulations at up to nine times the training area suggest that the lateral cell size affects the potential dependence of the orientation and hydrogen bonding of interfacial water. CR-MACE provides a transferable and thermodynamically consistent force field for constant-potential simulations of electrochemical interfaces.",
+  "authors": [
+   "Tao Luo",
+   "Pengfei Ou"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "31 pages, 6 main figures, 17 supplementary figures. Supporting Information included",
+  "first_author": "Tao Luo",
+  "pdf_url": "http://arxiv.org/pdf/2612.42846",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-26",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "density-functional-theory",
+   "electrochemical-interfaces",
+   "explicit-solvation",
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Constant-Potential Machine Learning Force Field with Explicit Charging Response",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Electrochemical Interfaces and Solvation",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.42941": {
+  "abstract": "A comprehensive first principles investigation of the structural, electronic, phononic, and thermoelectric (TE) properties of cubic polar TaRhX (X = Si, Ge, Sn) half-Heusler compounds highlights the potential of heavy element substitution to enhance TE performance through valence-band convergence and lattice thermal conductivity suppression. The compounds exhibit indirect band gaps of 0.88, 1.08, and 1.07 eV, respectively. Heavy element substitution promotes the convergence of competing valence-band maxima through changes in Ta-Rh-X orbital hybridization, while lattice softening reduces the lattice thermal conductivity through decreased phonon group velocities and enhanced anharmonicity. Consequently, p-type TaRhSn achieves the highest predicted TE performance, with a peak ZT ~ 1.2 at 1200 K and a hole concentration of 2x1021 cm-3. Thermodynamic stability is supported by favorable formation energies and convex hull analysis, while mechanical, dynamical, and thermal stability are confirmed by elastic stability criteria, the absence of imaginary phonon branches, and ab initio molecular dynamics simulations. Non-analytical correction-induced LO-TO splitting further confirms the polar nature of these compounds, emphasizing the role of polar optical phonon scattering in carrier transport. Comparisons of the constant relaxation time approximation, deformation potential theory, and full-band relaxation-time calculations highlight the importance of accurately describing carrier-scattering mechanisms for reliable TE predictions. These findings identify TaRhSn as a promising candidate for high-temperature TE applications.",
+  "authors": [
+   "Suman Mahaka",
+   "Abhipsa Mohanty",
+   "Subrata Jana",
+   "Prasanjit Samal"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "19 pages, 12 figures",
+  "first_author": "Suman Mahaka",
+  "pdf_url": "http://arxiv.org/pdf/2612.42941",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-26",
+  "tags": [
+   "ab-initio",
+   "aimd",
+   "molecular-dynamics",
+   "phase-stability"
+  ],
+  "title": "Heavy-Element-Induced Band Convergence and Lattice Softening for Enhanced Thermoelectric Performance in Polar TaRhX (X = Si, Ge, Sn) Half-Heusler Alloys",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-26"
+ },
+ "2612.43823": {
+  "abstract": "Metal-surface configurations, including metastable ones, govern surface properties, but forward search of defective surfaces is costly. We applied MatterGen, a generative model built for perfect bulk crystals, to vacancies and adatoms on Pt surfaces with two small changes. We built two models conditioned on a single energy scalar. The first, generating a surface fragment with its cell, selected the (111), (100), or (110) facet according to the target. Although trained only on point-defect slabs, it generated a Pt(110) surface matching the $(1\\times3)$ missing-row reconstruction. It was found by screening, not targeted by the condition, and density functional theory found it more stable than the unreconstructed surface. The second diffuses only near-surface atoms on a fixed bulk, conditioned on the surface energy $γ$. After relaxation, it gave a higher near-target fraction than unconditional generation for the two highest of four targets. We report what this approach can and cannot yet do.",
+  "authors": [
+   "Kazuya Miyamoto",
+   "Ibuki Okuda",
+   "Izumi Takahara",
+   "Teruyasu Mizoguchi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "22 pages, 6 figures; supplementary data included (8 pages, 2 figures, 5 tables); submitted to Japanese Journal of Applied Physics",
+  "first_author": "Kazuya Miyamoto",
+  "pdf_url": "http://arxiv.org/pdf/2612.43823",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-27",
+  "tags": [
+   "density-functional-theory",
+   "vacancies"
+  ],
+  "title": "Energy-conditioned generation of Pt surface structures with a crystal diffusion model",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.43937": {
+  "abstract": "Classical density functional theory predicts the equilibrium structure and thermodynamics of confined fluids. Its accuracy depends on how well the excess free-energy functional can be approximated. Neural networks have been used to learn the derivative of this functional, the one-body direct correlation functional, from simulation data. We introduce CAGE, a multi-scale neural operator that extends this approach to nanoporous crystals. This setting poses two challenges: sheared unit cells distort the voxel stencils of standard grid convolutions, and sampling noise in grand canonical Monte Carlo (GCMC) densities can cause cDFT fixed-point iterations with the neural functional to diverge. To handle sheared cells, CAGE defines its convolution kernels as continuous functions of physical distance. To prevent the network from learning sampling noise, we train it on pairs of decorrelated estimates of the same density, using one as input and the other to compute the target. We evaluate CAGE on Lennard-Jones methane in hundreds of unseen metal-organic frameworks, from 110 to 500 K. In ablations at 300 K, our independent-noise direct-correlation loss enables consistent solver convergence for CAGE in strongly inhomogeneous pores, where plain squared-error training causes solves to diverge. Across temperatures, CAGE reduces the mean density error by a factor of 1.9 to 3.5 relative to PC-SAFT DFT, an established analytical approach. On full isotherms, it reduces errors in loading, excess chemical potential and isosteric heat by factors of 1.8 to 5.2 where the reference simulations are reliable.",
+  "authors": [
+   "Jacobus Dijkman",
+   "Youri Ran",
+   "Leontii Shtokolenko",
+   "David Dubbeldam",
+   "Bernd Ensing",
+   "Max Welling",
+   "Jan-Willem van de Meent"
+  ],
+  "categories": [
+   "cond-mat.soft",
+   "cs.LG"
+  ],
+  "comment": "47 pages, 10 figures, 15 tables; includes supplementary material",
+  "first_author": "Jacobus Dijkman",
+  "pdf_url": "http://arxiv.org/pdf/2612.43937",
+  "primary_category": "cond-mat.soft",
+  "published": "2026-12-27",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "CAGE: Neural Density Functionals for Adsorption in Porous Materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-27"
+ },
+ "2612.44565": {
+  "abstract": "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities. Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscale two-dimensional (2D) one-dimensional (1D) and zero-dimensional (0D) structures, as well as their combined geometries. Based on binary collision approximation (BCA), ASIM describes both nuclear and electronic stopping, and simultaneous collision is also explicitly included. Importantly, ASIM offers a high degree of flexibility with a modular design, allowing variable displacement thresholds and customized irradiation conditions. The predictive accuracy is demonstrated by systematic comparisons with available experimental results and molecular dynamics calculations for irradiation of silicon, free-standing/supported graphene, carbon nanotube and fullerene with various incident ions, showing excellent agreement. We expect the developed framework to provide an attractive and versatile platform for interpreting, optimizing and designing irradiation-driven defect engineering strategies in emerging nanoscale materials and devices.",
+  "authors": [
+   "Ke Xu",
+   "Wenjin Gao",
+   "Guang-Hong Lu",
+   "Miao Zhou"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": "The manuscript has 33 pages, 8 figures. The Supplementary Material has 6 pages, 4 figures",
+  "first_author": "Ke Xu",
+  "pdf_url": "http://arxiv.org/pdf/2612.44565",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-28",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44573": {
+  "abstract": "Recent years have witnessed a surge of research on the structure, property and performance engineering of two-dimensional (2D) materials by ion irradiation. Compared to the 3D counterparts, 2D systems exhibit drastically different and even counter-intuitive irradiation response, and an atomic insight into the ion bombardment and defect formation is essential. In this work, we develop a theoretical framework I2DM for simulating ion irradiation on two-dimensional (2D) materials using Monte Carlo (MC) algorithm. I2DM can generate incident ions with adjustable ion species, incident energy, ion fluence and incident angle. Based on binary collision approximation (BCA), the primary collisions, cascade collisions and defect recombination during irradiation process are explicitly described. As output, details on the defect type/yield and morphology of irradiated material are provided. We have performed systematic simulations on three typical 2D structures, including graphene, h-BN, and MoS2 under different ion irradiation conditions, and reveal that the obtained results are in excellent agreement with the available experimental measurements and molecular dynamics data. The developed framework is generally applicable and computationally efficient, highly valuable for understanding the fundamental mechanism of ion irradiation on 2D systems and designing/optimizing low-dimensional structures for nanoelectronics, spintronics, optics, energy storage and environmental protection.",
+  "authors": [
+   "Tianzhao Li",
+   "Wenjin Gao",
+   "Guoxiang Zhi",
+   "Shuwei Zhai",
+   "Jiahua Xu",
+   "Ling Zhang",
+   "Weijuan Hu",
+   "Biyu Song",
+   "Shuoke Xu",
+   "Miao Zhou"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.mes-hall"
+  ],
+  "comment": "16 pages. 8 figures",
+  "first_author": "Tianzhao Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.44573",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-28",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44635": {
+  "abstract": "Passive memory kernels are central to fractional relaxation, dielectric dispersion, viscoelasticity, electrochemical impedance, and anomalous transport. We study the Gauss-hypergeometric family $Φ_{a,b,c}$ and classify its complete-monotonicity and Stieltjes parameter ranges. For $0<a<1$, $1<b<2$, and $c>0$, $Φ_{a,b,c}$ is completely monotone exactly when $c\\ge p$, where $p=a-b+1$; for $p<0$ the Stieltjes condition is stricter and requires $c\\ge a$. When $p>0$, the family has a positive beta-mixture representation: its boundary $c=p$ is the Havriliak--Negami (HN) susceptibility after fractional subordination, its diagonal $c=a$ is a Prabhakar symbol, and its confluent limit is Tricomi's function $U(a,b,z)$. For $c>p$, the base spectrum reaches arbitrarily small relaxation rates and the base memory kernel has an algebraic tail, whereas at the HN boundary the base spectrum has a positive threshold and the kernel decays exponentially. After fractional subordination with $0<α<1$, the HN spectrum also reaches arbitrarily small rates, but its response has an integrable $t^{-1-α}$ tail, while the $c>p$ response has a non-integrable $t^{α(b-1)-1}$ tail. At fixed nondegenerate edge exponents, standard passive Prabhakar symbols have a symmetric logistic effective slope, whereas the Gauss family admits asymmetric transitions and, for $p<c<a$, a provably nonmonotone effective slope while remaining Stieltjes. We derive the spectral density explicitly, separating these geometric results from consequences of general Stieltjes and Bernstein theory.",
+  "authors": [
+   "Ivano Colombaro",
+   "Marc Tudela-Pi"
+  ],
+  "categories": [
+   "math-ph"
+  ],
+  "comment": "26 pages, 2 figures",
+  "first_author": "Ivano Colombaro",
+  "pdf_url": "http://arxiv.org/pdf/2612.44635",
+  "primary_category": "math-ph",
+  "published": "2026-12-28",
+  "tags": [],
+  "title": "A passive Gauss hypergeometric bridge between Havriliak-Negami and Tricomi relaxation",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44665": {
+  "abstract": "A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. Trained on 1,103 measurements of lithium electrolytes, the cascade and a single-stage baseline with the same losses reach the same point accuracy (R^2 0.61 vs. 0.62), and both rank unseen compositions of known families: at room temperature, the 10% ranked first hold five times the base rate of fast conductors (sigma >= 1e-3 S/cm). The mean of the five nearest known compositions ranks about as well. The cascade's advantage is in its intervals. On the rows that each model ranks first, its native 90% intervals are 2.5 decades wide, against 3.5 for the baseline's and 3.4 for a quantile forest's, at a coverage of at least 96% with every interval centred in the same way. A discovery loop built on these intervals recovers fast conductors at 2.1x the random-screening rate (95% CI 2.0-2.1x), and at 1.3x (1.1-1.5x) for chemical families absent from the starting labels. A single-stage surrogate drives the loop about as fast, so what the cascade adds is the interval that each candidate carries. The pretrained model can read a crystal structure where one is available: its MACE, ORB and descriptor inputs raise a single-stage model's R^2 from 0.48 to 0.55 on the 215 rows that have them (95% CI of the gain -0.02 to 0.19), and on unseen compositions no gain is measured yet. Within known families, simple models already choose well which candidate to test first. The cascade adds a narrower range on those candidates, and the pretrained model a way to use structures, whose value can grow as databases gain them.",
+  "authors": [
+   "Igor Gabriel Ito Iwakiri",
+   "Rafael Bessa Loureiro",
+   "Nuno M. Delgado",
+   "Erick Giovani Sperandio Nascimento",
+   "Idelfonso B. R. Nogueira"
+  ],
+  "categories": [
+   "cs.LG",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "29 pages, 7 figures, 1 table",
+  "first_author": "Igor Gabriel Ito Iwakiri",
+  "pdf_url": "http://arxiv.org/pdf/2612.44665",
+  "primary_category": "cs.LG",
+  "published": "2026-12-28",
+  "tags": [
+   "mace"
+  ],
+  "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+  "topics": [
+   "Ion Transport, Gradients, and Membranes",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-28"
  }
 }
