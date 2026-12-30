@@ -5221,5 +5221,170 @@
    "Machine-Learned Potentials for Sulfides and Minerals"
   ],
   "updated": "2026-12-28"
+ },
+ "2612.44689": {
+  "abstract": "The success of enhanced sampling depends critically on the choice of collective variables, which, for chemical and catalytic reactions, are commonly built on geometric descriptors that track bond breaking/formation and interactions with the active site. For heterogeneous catalysis, where reactivity is often governed by redistribution of the electron density between the surface and the adsorbates, changes in atomic partial charges can provide a physically motivated measure of reaction progress. Here, we introduce charge-based collective variables built from the predictions of a multitask MACE model, providing both the interatomic potential and the collective variable within a single differentiable framework. We test this approach on two catalytic systems. First, we investigate nitrogen dissociation on Fe(111), where the adsorbate charge drives reversible adsorption and dissociation while concentrating exploration near the reactive free-energy valley, thereby improving reweighting efficiency. We then examine ammonia decomposition on a bimetallic iron-cobalt surface, demonstrating that a charge-based collective variable can drive all three consecutive dehydrogenation steps across distinct local environments. These results demonstrate how learned electronic descriptors can guide the sampling of catalytic reactions without requiring prior specification of the active site.",
+  "authors": [
+   "Simone Perego",
+   "Jintu Zhang",
+   "Tingjun Hou",
+   "Michele Parrinello",
+   "Luigi Bonati"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Simone Perego",
+  "pdf_url": "http://arxiv.org/pdf/2612.44689",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-28",
+  "tags": [
+   "adsorption",
+   "mace",
+   "mlip"
+  ],
+  "title": "Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.44899": {
+  "abstract": "The structural, electronic, lattice dynamical, electron-phonon coupling and superconducting properties of thorium under applied pressure have been investigated within the framework of density functional perturbation theory. Spin-orbit coupling and electron-electron correlation effects, implemented through the DFT$+U$ approach, were included in the calculations of all relevant quantities. Although these effects are subtle, their inclusion generally improves the agreement with experimental structural properties when moderate correlation strengths in the range of $U=1-2$ eV are considered. The observed reduction in the superconducting critical temperature ($T_c$) with increasing pressure can be explained by a decrease in the density of states at the Fermi level ($N(E_F)$), as well as by a hardening of the phonon spectrum, which in turn leads to a reduction in the electron-phonon coupling parameter ($λ$). When electronic correlations are included, $λ$ and $T_c$ increase primarily due to enhanced electron-phonon matrix elements, which improves the agreement with the experimentally observed pressure dependence of $T_c$. These results suggest that subtle electron-electron correlation effects improve the quantitative description of the superconducting properties of thorium under pressure.",
+  "authors": [
+   "Alberto González-Manzano",
+   "Rolf Heid",
+   "Omar De la Peña-Seaman"
+  ],
+  "categories": [
+   "cond-mat.supr-con",
+   "cond-mat.str-el"
+  ],
+  "comment": null,
+  "first_author": "Alberto González-Manzano",
+  "pdf_url": "http://arxiv.org/pdf/2612.44899",
+  "primary_category": "cond-mat.supr-con",
+  "published": "2026-12-28",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Th under pressure: effects of electronic correlation on superconductivity",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-28"
+ },
+ "2612.45725": {
+  "abstract": "Electrolyte additives can strongly alter electrolyte decomposition and solid--electrolyte interphase (SEI) formation, yet their cross-reactions with solvent-derived intermediates remain difficult to resolve from predefined mechanisms. Here, we extend the template-free electrochemical reaction network (eCRN) framework to explicitly incorporate 1,3,2-dioxathiolane-2,2-dioxide (DTD) as a reactive electrolyte component and compare predicted gas chemistry with gas chromatography measurements. The large-scale eCRN reveals previously unreported DTD-mediated pathways for gas and potential SEI product formation. An ethyl radical derived from reduced Li-coordinated ethyl methyl carbonate (LiEMC) serves as a branching point between C$_2$H$_4$ and C$_2$H$_6$ formation. The low-barrier hydrogen-transfer branch to C$_2$H$_4$ provides a mechanistic rationale for its increasing experimental predominance with DTD concentration. The network further identifies dehydrogenative C--O coupling between reduced LiEMC and ring-opened DTD$^-$ as a mechanism for forming nonvolatile organosulfite adducts that may contribute to the SEI. This first eCRN study of electrolyte additive effects reveals how additive--solvent cross-reactions alter gas-forming chemistry and open new pathways for interphase formation.",
+  "authors": [
+   "Jihye Park",
+   "Handong Ling",
+   "Yinhe Wang",
+   "Daniel Hannah",
+   "Kang Xu",
+   "Kristin A. Persson"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph"
+  ],
+  "comment": null,
+  "first_author": "Jihye Park",
+  "pdf_url": "http://arxiv.org/pdf/2612.45725",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-29",
+  "tags": [
+   "reaction-networks"
+  ],
+  "title": "Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46237": {
+  "abstract": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials in tests of defect energetics, solid--solid phase transitions, melting points and lattice thermal conductivity. In a single-GPU benchmark, it achieves 4.3--19.5 times the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim and accommodates at least twice as many atoms. We use DPA4-OpenMD to screen scandium nitride alloys for low lattice thermal conductivity, identifying tantalum as the most effective of five proposed dopants. The fine-tuned model predicts lithium self-diffusion coefficients directly from room-temperature simulations of solid electrolytes, revealing microscopic migration pathways. The accuracy and computational efficiency of DPA4-OpenMD make it practical to predict how material properties vary with composition, temperature and pressure across diverse materials, and to identify the atomic processes that drive those changes.",
+  "authors": [
+   "Jing Wu",
+   "Yinan Wang",
+   "Xiaoyang Wang",
+   "Jiawei Huang",
+   "Shi Liu",
+   "Tiancheng Li",
+   "Han Wang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Jing Wu",
+  "pdf_url": "http://arxiv.org/pdf/2612.46237",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-29",
+  "tags": [
+   "density-functional-theory",
+   "mace",
+   "mlip",
+   "molecular-dynamics",
+   "phase-transitions"
+  ],
+  "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46287": {
+  "abstract": "Geometry optimization is a prerequisite for studying molecular properties, yet many quantum mechanical (QM) methods lack analytical energy gradients, and numerical gradients are expensive. We introduce GOAL---Geometry Optimization via Active Delta-Learning---which enables efficient geometry optimization for electronic-structure methods lacking analytical gradients. GOAL trains a machine learning (ML) correction to a low-cost baseline method to approximate an expensive QM target method, while physics-informed active learning minimizes the required number of target single-point calculations. In our benchmarks, GOAL closely reproduces analytical-gradient reference geometries while greatly reducing the number of single-point energy calculations at the target level compared with numerical differentiation. Stochastic sampling also lets GOAL explore nearby minima, e.g., finding lower-energy minima where the reference QM calculations with analytical gradients from the same starting geometries stop at saddle points. We demonstrate on systems with 29--58 atoms that GOAL enables DLPNO-CCSD(T)-level optimizations for applications of practical interest, e.g., pericyclic reaction energies, the Rolipram conformer energy gap, and hydrogen bonding and stacking in guanine--cytosine complexes. For the hydrogen-bonded protons, the calculated changes in $^1$H NMR chemical shifts upon pair formation differ by up to 0.60~ppm between GOAL and DFT geometries, highlighting the importance of the optimization level for properties sensitive to minute changes in the local environment.",
+  "authors": [
+   "Yi-Fan Hou",
+   "Jinming Hu",
+   "Pavlo O. Dral"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Yi-Fan Hou",
+  "pdf_url": "http://arxiv.org/pdf/2612.46287",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "active-learning",
+   "density-functional-theory"
+  ],
+  "title": "GOAL: Enabling Geometry Optimization for Methods Lacking Analytical Gradients via Active Delta-Learning",
+  "topics": [
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.46387": {
+  "abstract": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited. Herein, we presented a pyridine-ligated ruthenium-based catalyst that was minimalist and facilitated the complete conversion of methanol to carbon dioxide and three equivalents of molecular hydrogen. Density functional theory was employed to identify and analyze intermediates and corresponding transition states, pointing to a metal-ligand cooperative mechanism. Furthermore, natural bond orbital analysis demonstrated that the planar-to-nonplanar distortion of the cis-bipyridyl-Ru framework upon substrate binding was originated from underlying stereoelectronic donor-acceptor interactions that activated the catalyst-substrate complex relative to the bare catalyst. This activation was further corroborated by intrinsic bond orbital analysis, which captured the continuous orbital reorganization and localized electron flow along the reaction coordinate. The activated Ru(0)-bipyridine catalyst was shown to generate molecular hydrogen directly as well as through water-mediation. H2 release from the intermediate Ru-dihydride complex was energetically demanding as it was located at the lowest-energy minimum on the reaction profile. This theoretical work showed that low-valent ruthenium center with a modular bipyridyl framework can deliver catalytic activity on par with structurally complex pincer systems, highlighting their potential as effective catalysts for hydrogen production.",
+  "authors": [
+   "Jyotsna Rapolu",
+   "Roopshree Banchode",
+   "Shampa Raghunathan"
+  ],
+  "categories": [
+   "physics.chem-ph"
+  ],
+  "comment": "11 pages, 7 figures, 1 table",
+  "first_author": "Jyotsna Rapolu",
+  "pdf_url": "http://arxiv.org/pdf/2612.46387",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-29"
  }
 }

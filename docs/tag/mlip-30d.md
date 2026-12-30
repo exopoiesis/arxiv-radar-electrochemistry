@@ -7,7 +7,7 @@ current_window: 30d
 
 <header class="tag-header">
   <h1>mlip — 30d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">15 papers</span>
   <nav class="window-nav"><a href="mlip-7d.html">7d</a> <strong>30d</strong> <a href="mlip-90d.html">90d</a> <a href="mlip-360d.html">360d</a> <a href="mlip-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,18 @@ current_window: 30d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="density-functional-theory-30d.html">density-functional-theory</a> · <a href="mace-30d.html">mace</a> · <a href="molecular-dynamics-30d.html">molecular-dynamics</a> · <a href="phase-transitions-30d.html">phase-transitions</a></div></td>
+<td>Jing Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46237">2612.46237</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44689.html">Charge-Based Collective Variables for Enhanced Sampling of Reactive Processes</a></div><div class="paper-tags"><a href="adsorption-30d.html">adsorption</a> · <a href="mace-30d.html">mace</a></div></td>
+<td>Simone Perego et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44689">2612.44689</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-18</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.29825.html">Bond-resolved lattice dynamics across the $α\rightarrowω\rightarrowβ$ structural transitions of zirconium probed by EXAFS</a></div><div class="paper-tags"><a href="mace-30d.html">mace</a></div></td>

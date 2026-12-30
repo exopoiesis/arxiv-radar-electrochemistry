@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>density-functional-theory — 360d</h1>
-  <span class="paper-count">866 papers</span>
+  <span class="paper-count">870 papers</span>
   <nav class="window-nav"><a href="density-functional-theory-7d.html">7d</a> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <strong>360d</strong> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
+<td>Jing Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46237">2612.46237</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46287.html">GOAL: Enabling Geometry Optimization for Methods Lacking Analytical Gradients via Active Delta-Learning</a></div><div class="paper-tags"><a href="active-learning-360d.html">active-learning</a></div></td>
+<td>Yi-Fan Hou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46287">2612.46287</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46387.html">Methanol to dihydrogen conversion catalyzed by [Ru(2,2&#x27;-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex</a></div></td>
+<td>Jyotsna Rapolu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46387">2612.46387</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44899.html">Th under pressure: effects of electronic correlation on superconductivity</a></div></td>
+<td>Alberto González-Manzano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44899">2612.44899</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43823.html">Energy-conditioned generation of Pt surface structures with a crystal diffusion model</a></div><div class="paper-tags"><a href="vacancies-360d.html">vacancies</a></div></td>

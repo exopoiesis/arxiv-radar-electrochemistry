@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>density-functional-theory — 7d</h1>
-  <span class="paper-count">16 papers</span>
+  <span class="paper-count">17 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,30 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
+<td>Jing Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46237">2612.46237</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46287.html">GOAL: Enabling Geometry Optimization for Methods Lacking Analytical Gradients via Active Delta-Learning</a></div><div class="paper-tags"><a href="active-learning-7d.html">active-learning</a></div></td>
+<td>Yi-Fan Hou et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46287">2612.46287</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46387.html">Methanol to dihydrogen conversion catalyzed by [Ru(2,2&#x27;-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex</a></div></td>
+<td>Jyotsna Rapolu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46387">2612.46387</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-28</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44899.html">Th under pressure: effects of electronic correlation on superconductivity</a></div></td>
+<td>Alberto González-Manzano et al.</td>
+<td><a href="http://arxiv.org/abs/2612.44899">2612.44899</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-27</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.43823.html">Energy-conditioned generation of Pt surface structures with a crystal diffusion model</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
@@ -92,23 +116,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39074.html">When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
 <td>Seifallah Elfetni</td>
 <td><a href="http://arxiv.org/abs/2612.39074">2612.39074</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37047.html">What is the best density functional for adsorption? Assessment on CADS36</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a></div></td>
-<td>Giaan Kler-Young et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37047">2612.37047</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37106.html">CatPaw: an agentic system for computational catalysis through graph engineering</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a></div></td>
-<td>Situo Zhang et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37106">2612.37106</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37572.html">Probing CO Adsorption on $Rh_{1}Co_{3}-ZSM-5$ Hydroformylation Catalysts using Quantum-Classical Computation</a></div><div class="paper-tags"><a href="adsorption-energy-7d.html">adsorption-energy</a></div></td>
-<td>Christopher Lamb et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37572">2612.37572</a></td>
 </tr>
 </tbody></table>

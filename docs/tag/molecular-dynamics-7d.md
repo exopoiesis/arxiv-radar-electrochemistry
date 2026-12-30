@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 7d</h1>
-  <span class="paper-count">13 papers</span>
+  <span class="paper-count">11 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <a href="molecular-dynamics-360d.html">360d</a> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="density-functional-theory-7d.html">density-functional-theory</a> · <a href="mace-7d.html">mace</a> · <a href="mlip-7d.html">mlip</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
+<td>Jing Wu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.46237">2612.46237</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-28</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.44565.html">ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials</a></div></td>
@@ -74,23 +80,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="ab-initio-7d.html">ab-initio</a> · <a href="corrosion-7d.html">corrosion</a></div></td>
 <td>Jack Yang</td>
 <td><a href="http://arxiv.org/abs/2612.38193">2612.38193</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36047.html">pyKMC: A modular framework for adaptive kinetic Monte Carlo</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Hugo Moison et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36047">2612.36047</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.36583.html">Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study</a></div><div class="paper-tags"><a href="surface-defects-7d.html">surface-defects</a> · <a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Luis Martín-Encinar et al.</td>
-<td><a href="http://arxiv.org/abs/2612.36583">2612.36583</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.37359.html">An isogeometric boundary element-finite element coupling for carbon nanotube-based electromechanical switches</a></div></td>
-<td>Gourav Yadav et al.</td>
-<td><a href="http://arxiv.org/abs/2612.37359">2612.37359</a></td>
 </tr>
 </tbody></table>
