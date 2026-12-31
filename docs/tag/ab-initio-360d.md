@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">484 papers</span>
+  <span class="paper-count">485 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,12 @@ current_window: 360d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47270.html">Physics-informed learning of molecular mechanics force fields from first principles</a></div></td>
+<td>Berkay Günes et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47270">2612.47270</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-26</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.42576.html">Competing Pathways for Electric-Field-Driven Chirality Switching in NbOCl$_2$ at Finite Temperature</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="neb-360d.html">neb</a></div></td>

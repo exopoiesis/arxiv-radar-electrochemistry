@@ -7,7 +7,7 @@ current_window: 7d
 
 <header class="tag-header">
   <h1>density-functional-theory — 7d</h1>
-  <span class="paper-count">17 papers</span>
+  <span class="paper-count">16 papers</span>
   <nav class="window-nav"><strong>7d</strong> <a href="density-functional-theory-30d.html">30d</a> <a href="density-functional-theory-90d.html">90d</a> <a href="density-functional-theory-360d.html">360d</a> <a href="density-functional-theory-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -15,6 +15,24 @@ current_window: 7d
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48140.html">Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces</a></div><div class="paper-tags"><a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
+<td>Arash Hassani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48140">2612.48140</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48191.html">Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery</a></div><div class="paper-tags"><a href="adsorption-7d.html">adsorption</a> · <a href="mlip-7d.html">mlip</a> · <a href="neb-7d.html">neb</a></div></td>
+<td>Wentao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48191">2612.48191</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48838.html">ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure</a></div></td>
+<td>Ruixiang Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48838">2612.48838</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="mace-7d.html">mace</a> · <a href="mlip-7d.html">mlip</a> · <a href="molecular-dynamics-7d.html">molecular-dynamics</a> · <a href="phase-transitions-7d.html">phase-transitions</a></div></td>
@@ -92,29 +110,5 @@ current_window: 7d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41092.html">Lattice-preserving polarization rotation in $β&#x27;&#x27;$-In$_2$Se$_3$ under electric field and interlayer sliding</a></div><div class="paper-tags"><a href="molecular-dynamics-7d.html">molecular-dynamics</a></div></td>
 <td>Rong-Hao Shi</td>
 <td><a href="http://arxiv.org/abs/2612.41092">2612.41092</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38074.html">Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study</a></div><div class="paper-tags"><a href="reaction-networks-7d.html">reaction-networks</a> · <a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Barsha Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38074">2612.38074</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.38883.html">From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Ildiko Cora et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38883">2612.38883</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39015.html">Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design</a></div></td>
-<td>Marcel König et al.</td>
-<td><a href="http://arxiv.org/abs/2612.39015">2612.39015</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.39074.html">When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation</a></div><div class="paper-tags"><a href="vacancies-7d.html">vacancies</a></div></td>
-<td>Seifallah Elfetni</td>
-<td><a href="http://arxiv.org/abs/2612.39074">2612.39074</a></td>
 </tr>
 </tbody></table>

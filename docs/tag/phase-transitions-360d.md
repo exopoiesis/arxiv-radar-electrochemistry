@@ -16,6 +16,12 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48708.html">RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes</a></div></td>
+<td>Shubham Farswan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48708">2612.48708</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="mace-360d.html">mace</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Jing Wu et al.</td>
@@ -332,11 +338,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02770.html">Anisotropic Kinetics of Ion-Irradiation-Induced Phase Transition in Gallium Oxide</a></div><div class="paper-tags"><a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
 <td>Taiqiao Liu et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02770">2601.02770</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.14890.html">Probing the band structure of the strongly correlated antiferromagnet NiPS3 across its phase transition</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="dft-u-360d.html">dft-u</a></div></td>
-<td>Benjamin Pestka et al.</td>
-<td><a href="http://arxiv.org/abs/2507.14890">2507.14890</a></td>
 </tr>
 </tbody></table>

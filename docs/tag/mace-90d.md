@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47636.html">Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics</a></div><div class="paper-tags"><a href="molecular-dynamics-90d.html">molecular-dynamics</a></div></td>
+<td>Chih-Lun Hsu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47636">2612.47636</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="density-functional-theory-90d.html">density-functional-theory</a> · <a href="mlip-90d.html">mlip</a> · <a href="molecular-dynamics-90d.html">molecular-dynamics</a> · <a href="phase-transitions-90d.html">phase-transitions</a></div></td>
 <td>Jing Wu et al.</td>
@@ -446,11 +452,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.03167.html">Geometry-Aligned Semantic Matching for Cross-Modal Planar Image Registration</a></div></td>
 <td>Zhiwei Wang et al.</td>
 <td><a href="http://arxiv.org/abs/2610.03167">2610.03167</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01036.html">Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models</a></div></td>
-<td>Lei Fu et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01036">2610.01036</a></td>
 </tr>
 </tbody></table>

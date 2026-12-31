@@ -5,9 +5,9 @@ title: "Electrochemistry &amp; Mineral Surfaces arXiv Radar"
 
 # Electrochemistry &amp; Mineral Surfaces arXiv Radar
 
-_Updated 2026-12-30._
+_Updated 2026-12-31._
 
-**3799** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
+**3807** relevant papers across **26** months. Pre-curated tag pages with 5 time windows (7d / 30d / 90d / 360d / all). Browse the **tag list →** in the right sidebar.
 
 Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemistry, aqueous interfaces, ion transport, and prebiotic mineral catalysis.
 
@@ -16,6 +16,42 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <table class="papers">
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47636.html">Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Chih-Lun Hsu et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47636">2612.47636</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48140.html">Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
+<td>Arash Hassani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48140">2612.48140</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48191.html">Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery</a></div><div class="paper-tags"><a href="tag/adsorption-30d.html">adsorption</a> · <a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/mlip-30d.html">mlip</a> · <a href="tag/neb-30d.html">neb</a></div></td>
+<td>Wentao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48191">2612.48191</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48234.html">Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco</a></div></td>
+<td>Michael Streif et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48234">2612.48234</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48708.html">RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes</a></div><div class="paper-tags"><a href="tag/phase-transitions-30d.html">phase-transitions</a></div></td>
+<td>Shubham Farswan et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48708">2612.48708</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.48838.html">ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
+<td>Ruixiang Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48838">2612.48838</a></td>
+</tr>
 <tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.45725.html">Additive-Solvent Cross-Reactivity Alters Gas Evolution and Interphase Formation as Revealed by Electrochemical Reaction Networks</a></div><div class="paper-tags"><a href="tag/reaction-networks-30d.html">reaction-networks</a></div></td>
@@ -39,6 +75,18 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.46387.html">Methanol to dihydrogen conversion catalyzed by [Ru(2,2&#x27;-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a></div></td>
 <td>Jyotsna Rapolu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.46387">2612.46387</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47270.html">Physics-informed learning of molecular mechanics force fields from first principles</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a></div></td>
+<td>Berkay Günes et al.</td>
+<td><a href="http://arxiv.org/abs/2612.47270">2612.47270</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.47356.html">Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model</a></div><div class="paper-tags"><a href="tag/autocatalysis-30d.html">autocatalysis</a></div></td>
+<td>José F. Fontanari</td>
+<td><a href="http://arxiv.org/abs/2612.47356">2612.47356</a></td>
 </tr>
 <tr class="paper">
 <td>2026-12-28</td>
@@ -147,53 +195,5 @@ Curated arXiv papers on electrochemistry, sulfide / mineral surfaces, geochemist
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41007.html">Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco</a></div></td>
 <td>Hao Wu et al.</td>
 <td><a href="http://arxiv.org/abs/2612.41007">2612.41007</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41023.html">Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks</a></div><div class="paper-tags"><a href="tag/autocatalysis-30d.html">autocatalysis</a> · <a href="tag/origin-of-life-30d.html">origin-of-life</a> · <a href="tag/reaction-networks-30d.html">reaction-networks</a></div></td>
-<td>Deza Amistas et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41023">2612.41023</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41086.html">DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</a></div><div class="paper-tags"><a href="tag/mace-30d.html">mace</a></div></td>
-<td>Neel Misciasci et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41086">2612.41086</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41092.html">Lattice-preserving polarization rotation in $β&#x27;&#x27;$-In$_2$Se$_3$ under electric field and interlayer sliding</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Rong-Hao Shi</td>
-<td><a href="http://arxiv.org/abs/2612.41092">2612.41092</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-24</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.41577.html">Many-Electron Shadow Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/aimd-30d.html">aimd</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Vishikh Athavale et al.</td>
-<td><a href="http://arxiv.org/abs/2612.41577">2612.41577</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38074.html">Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/reaction-networks-30d.html">reaction-networks</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
-<td>Barsha Bhattacharjee et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38074">2612.38074</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38193.html">Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \emph{Ab initio} Molecular Dynamics</a></div><div class="paper-tags"><a href="tag/ab-initio-30d.html">ab-initio</a> · <a href="tag/corrosion-30d.html">corrosion</a> · <a href="tag/molecular-dynamics-30d.html">molecular-dynamics</a></div></td>
-<td>Jack Yang</td>
-<td><a href="http://arxiv.org/abs/2612.38193">2612.38193</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38802.html">Digital Adiabatic Doping of the Fermi-Hubbard Model</a></div></td>
-<td>Dong Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38802">2612.38802</a></td>
-</tr>
-<tr class="paper">
-<td>2026-12-23</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="abstracts/2612.38883.html">From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3</a></div><div class="paper-tags"><a href="tag/density-functional-theory-30d.html">density-functional-theory</a> · <a href="tag/vacancies-30d.html">vacancies</a></div></td>
-<td>Ildiko Cora et al.</td>
-<td><a href="http://arxiv.org/abs/2612.38883">2612.38883</a></td>
 </tr>
 </tbody></table>

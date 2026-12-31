@@ -5386,5 +5386,224 @@
    "Atomistic Modeling of Sulfides and Minerals"
   ],
   "updated": "2026-12-29"
+ },
+ "2612.47270": {
+  "abstract": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
+  "authors": [
+   "Berkay Günes",
+   "Leif Seute",
+   "Jigyasa Nigam",
+   "Frauke Gräter"
+  ],
+  "categories": [
+   "physics.chem-ph",
+   "cs.LG",
+   "physics.comp-ph"
+  ],
+  "comment": null,
+  "first_author": "Berkay Günes",
+  "pdf_url": "http://arxiv.org/pdf/2612.47270",
+  "primary_category": "physics.chem-ph",
+  "published": "2026-12-29",
+  "tags": [
+   "ab-initio"
+  ],
+  "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+  "topics": [
+   "Aqueous Chemistry and Solvation",
+   "Electrochemical Interfaces and Solvation"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47356": {
+  "abstract": "In some ant species, bursts of activity are highly synchronized across the colony, although isolated workers exhibit no comparable rhythmic behavior. We revisit an autocatalytic model of this phenomenon in which active ants stimulate inactive ants to become active, while individuals that have ceased being active undergo a fixed rest period during which they cannot be reactivated. Combining an exact linear stability analysis with a nonlinear analysis of the periodic solutions, we uncover a rich phase diagram exhibiting both continuous and discontinuous transitions between stationary and rhythmic activity. The continuous and discontinuous transition lines meet tangentially at a generalized Hopf (Bautin) point, which marks the emergence of a region of coexistence and hysteresis. Within this region, colonies subject to identical individual behavioral rules can exhibit markedly different collective activity patterns depending on their previous history. In the absence of spontaneous activation, the model reduces to the susceptible-infectious-recovered-susceptible (SIRS) epidemic model with a fixed immunity period. We show that even arbitrarily weak spontaneous activation can qualitatively change the phase diagram, providing a mechanism for discontinuous transitions and coexistence between stationary endemic prevalence and recurrent epidemic outbreaks.",
+  "authors": [
+   "José F. Fontanari"
+  ],
+  "categories": [
+   "q-bio.PE",
+   "nlin.AO",
+   "nlin.CD",
+   "physics.bio-ph"
+  ],
+  "comment": null,
+  "first_author": "José F. Fontanari",
+  "pdf_url": "http://arxiv.org/pdf/2612.47356",
+  "primary_category": "q-bio.PE",
+  "published": "2026-12-29",
+  "tags": [
+   "autocatalysis"
+  ],
+  "title": "Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model",
+  "topics": [
+   "Redox and Autocatalytic Electrochemical Networks"
+  ],
+  "updated": "2026-12-29"
+ },
+ "2612.47636": {
+  "abstract": "The antiferroelectric (AFE) hysteresis of PbZrO$_3$ is sensitive to epitaxial strain, but its structural origin remains unclear. Using electric-field-induced molecular dynamics with a machine-learning potential (MACE-Field) that predicts structure-dependent Born effective charges, we investigated the hysteresis behavior and structural evolution of c-oriented PbZrO$_3$ under biaxial strain from -3% to +3% at 400 K. Tensile strain strengthens the in-plane antiparallel Pb displacements, increasing the AFE-to-ferroelectric (FE) switching field, whereas compressive strain enhances Pb off-centering along the field, producing square FE hysteresis loops. At -1% strain, where both antipolar and polar orders are suppressed, a nonpolar tilted phase emerges, exhibiting a double hysteresis loop despite having an atomic structure distinct from that of the AFE phase with spontaneous Pb displacement. These results reveal that the strain-induced hysteresis evolution is governed by the competition between in-plane antipolar order and out-of-plane polarization, providing an atomistic basis for strain engineering of PbZrO$_3$.",
+  "authors": [
+   "Chih-Lun Hsu",
+   "Ryotaro Sahashi",
+   "Po-Yen Chen",
+   "Yinan Wang",
+   "Teruyasu Mizoguchi"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": "34 pages, 4 figures, 1 table; includes Supplementary Information (10 figures, 1 table)",
+  "first_author": "Chih-Lun Hsu",
+  "pdf_url": "http://arxiv.org/pdf/2612.47636",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-30",
+  "tags": [
+   "mace",
+   "molecular-dynamics"
+  ],
+  "title": "Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics",
+  "topics": [
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48140": {
+  "abstract": "Lateral junctions between graphene (Gr) and hexagonal boron nitride (h-BN) are candidates for nanoscale thermal diodes. Earlier simulations attributed thermal rectification mainly to low-frequency out-of-plane phonons. How much in-plane phonons contribute remains unclear. We resolve the interface conductance by frequency and polarization using nonequilibrium molecular dynamics with a machine-learned potential trained on density functional theory data. At room temperature, classical simulations overestimate the heat capacity of high-frequency phonons. We account for this by reweighting the conductance spectra with Bose-Einstein occupations. At a mean bath temperature of 300 K and the largest temperature difference studied, the quantum-corrected interface conductance is 23-73% higher for heat flow from h-BN to Gr than for the reverse direction. The corresponding classical range is 21-40%. The quantum correction strengthens rectification in the zigzag interfaces and weakens it in the armchair interfaces. In-plane phonons supply about half of the quantum-corrected excess over the full spectrum, although their spectral overlap below 30 THz changes little on reversal. Out-of-plane phonons contribute to the excess almost exclusively below 10 THz. In a separate defect series, removing 40% of the carbon atoms in one interfacial row of a zigzag C-N junction reduces interface rectification from about 60% to 23%. Replacing the same fraction with boron keeps rectification near the pristine value. Reversing heat flow changes the out-of-plane overlap by nearly the same amount in both cases. Spectral overlap alone therefore misses the in-plane contribution and cannot predict how strongly an interface rectifies. Our results give guidelines for thermal diode design based on h-BN-Gr interfaces.",
+  "authors": [
+   "Arash Hassani",
+   "Hossein Vahid",
+   "Ismaeil Abdolhosseini Sarsari",
+   "Alireza Qaiumzadeh",
+   "Tapio Ala-Nissila"
+  ],
+  "categories": [
+   "cond-mat.mes-hall",
+   "cond-mat.mtrl-sci"
+  ],
+  "comment": null,
+  "first_author": "Arash Hassani",
+  "pdf_url": "http://arxiv.org/pdf/2612.48140",
+  "primary_category": "cond-mat.mes-hall",
+  "published": "2026-12-30",
+  "tags": [
+   "density-functional-theory",
+   "mlip",
+   "molecular-dynamics"
+  ],
+  "title": "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48191": {
+  "abstract": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes so online forces resolve metallic geometry-energy decoupling, lowering validation median barrier error from 0.335 to 0.106 eV across passes and to 0.050 eV after single-step refinement. By pairing 3D saddle physics with ~100 ms throughput, CatPass-Unified expands the accuracy-speed Pareto frontier, achieving 0.070 eV four-domain out-of-distribution median error (44.0% lower MAE and 69.7% lower MedAE than the best direct predictor), 0.125 eV zero-shot error on external DFT pathways, and 609-fold screening speedup over historical CI-NEB production. Across 64 panels, multi-site CatPass-Unified recovers 90.2% of lowest-barrier catalysts at a 20% budget, orders multistep networks (Spearman rho = 0.926-0.980), reproduces selected literature DFT rankings, ranks Ni55Co10Fe35 first among tested oxygen-evolution alloys, and retrieves all three leading methane-cracking catalysts in the Top 50 of 783 candidates (rho = +0.850 across nine tested catalysts).",
+  "authors": [
+   "Wentao Li",
+   "Honghao Chen",
+   "Jiangjie Qiu",
+   "Zemeng Wang",
+   "Yijun Li",
+   "Leyi Zhao",
+   "Xiaonan Wang"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cs.AI"
+  ],
+  "comment": "60 pages",
+  "first_author": "Wentao Li",
+  "pdf_url": "http://arxiv.org/pdf/2612.48191",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-30",
+  "tags": [
+   "adsorption",
+   "density-functional-theory",
+   "mlip",
+   "neb"
+  ],
+  "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals",
+   "Machine-Learned Potentials for Sulfides and Minerals"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48234": {
+  "abstract": "Fault-tolerant quantum resource estimates for molecules are almost always reported for small active-space models. However, the dynamic correlation outside them matters for chemistry, and a scheme that recovers it is worth using only if it costs less than encoding the full space. That full-space cost has not been computed beyond a few hundred orbitals, because the standard construction of the double-factorized Hamiltonian needs the dense four-index integral tensor. Here we combine a matrix-free pivoted Cholesky decomposition of the atomic-orbital integrals with an eigendecomposition of the Gram matrix of the Cholesky vectors, which is much smaller than the supermatrix and recovers its eigenvectors, into a pipeline that never forms a four-index object. The Cholesky factors also provide an alternative first factorization with a lower one-norm. With this method we cost the complete orbital spaces of P450 Compound I up to cc-pVQZ, the FeMoco model up to def2-TZVP and a model series that grows P450 from its 43-atom model into a more realistic protein surrounding. To our knowledge these are the first computed estimates for complete Gaussian orbital spaces of transition-metal complexes at this size. We find that the complete space of P450 costs three orders of magnitude more than its largest published active space, which sets the budget that a scheme recovering the dynamic correlation outside the active space has to stay below. We also compare the Gaussian-orbital estimates for P450 in the three basis sets with estimates for a first-quantized plane-wave algorithm. Matched on the Hartree-Fock total energy and on the Hartree-Fock spin gaps of Compound I, the plane-wave cost approaches the Gaussian cost as the basis set grows, at far fewer logical qubits.",
+  "authors": [
+   "Michael Streif",
+   "Gian-Luca R. Anselmetti",
+   "Matthias Degroote",
+   "Nikolaj Moll",
+   "Raffaele Santagati",
+   "Markus R. Hermann",
+   "Christofer S. Tautermann"
+  ],
+  "categories": [
+   "quant-ph"
+  ],
+  "comment": null,
+  "first_author": "Michael Streif",
+  "pdf_url": "http://arxiv.org/pdf/2612.48234",
+  "primary_category": "quant-ph",
+  "published": "2026-12-30",
+  "tags": [],
+  "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco",
+  "topics": [
+   "Origin of Life and Prebiotic Mineral Catalysis"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48708": {
+  "abstract": "Raman spectroscopy is an inelastic light-scattering technique that probes low-energy excitations, most prominently vibrations, in systems ranging from molecules and biological tissue to minerals and quantum materials. The frequencies (Raman shifts), linewidths, and intensities of these excitations, together with broad scattering continua, encode their energies, lifetimes, and couplings to other degrees of freedom. Tracking them as a function of external parameters, such as temperature, reveals how the excitations interact and how the system evolves across structural, electronic, and other phase transitions. Extracting this information quantitatively requires correcting for instrumental effects and modelling the intrinsic Raman response with physically motivated lineshapes. Here, we introduce RamanSuite, an open-source, GUI-based MATLAB application and library that combines spectral pre-processing, instrumental corrections, constrained multipeak fitting with uncertainty estimation, and analysis of temperature-dependent phonon lineshapes in a single workflow. It supports Lorentzian, Voigt, Fano, and damped-harmonic-oscillator lineshapes with configurable backgrounds, tracks modes across multiple spectra, and extracts peak positions, linewidths, and spectral weights as functions of temperature or another external variable. These trends can then be analysed with built-in phenomenological and critical-scaling models or with user-defined ones. RamanSuite thus provides a reproducible and extensible framework for quantitative Raman spectroscopy, from calibrated spectra to physically interpretable parameters.",
+  "authors": [
+   "Shubham Farswan",
+   "Kaushik Sen"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "cond-mat.str-el",
+   "physics.data-an"
+  ],
+  "comment": "10 pages, 6 figures",
+  "first_author": "Shubham Farswan",
+  "pdf_url": "http://arxiv.org/pdf/2612.48708",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-30",
+  "tags": [
+   "phase-transitions"
+  ],
+  "title": "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+  "topics": [
+   "Sulfidation, Phase Stability, and Corrosion"
+  ],
+  "updated": "2026-12-30"
+ },
+ "2612.48838": {
+  "abstract": "An electrode charges by filling its bands, so its charge hardly changes while the chemical potential crosses a gap. Constant-potential machine-learning models lack such a gap or calculate electronic states at every step. In ICTC-VoltH, band-filling equilibration (BFE) fills two learned bands on every atom. For TiO$_2$ under water it predicted a charging plateau that density-functional theory (DFT) then confirmed and that persisted in dynamics at 300 K. Seven frameworks trained on the same films missed it. The same equations reproduced the linear charging of gapless Bi$_2$Te$_3$. At up to three times the training charge, BFE predicted the chemical potential of WSe$_2$ with a mean absolute error of 11 meV, against 209 meV for a quadratic model. Trained without applied fields, BFE predicted the electronic dielectric constant of water to 1.4% on average. A single BFE charge distribution governs how energy, forces and Hamiltonian respond to charging, so the Hamiltonian network of intrinsic irreducible Cartesian tensor carriers (ICTC) learns from neutral structures only. Diagonalized offline, its Hamiltonians trace charging hysteresis to a shift of the whole gap that DFT confirmed.",
+  "authors": [
+   "Ruixiang Lin",
+   "Bojun Xiao",
+   "Guang-Jie Xia"
+  ],
+  "categories": [
+   "cond-mat.mtrl-sci",
+   "physics.chem-ph",
+   "physics.comp-ph"
+  ],
+  "comment": "47 pages, 12 figures, including Supplementary Information",
+  "first_author": "Ruixiang Lin",
+  "pdf_url": "http://arxiv.org/pdf/2612.48838",
+  "primary_category": "cond-mat.mtrl-sci",
+  "published": "2026-12-30",
+  "tags": [
+   "density-functional-theory"
+  ],
+  "title": "ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure",
+  "topics": [
+   "Atomistic Modeling of Sulfides and Minerals"
+  ],
+  "updated": "2026-12-30"
  }
 }

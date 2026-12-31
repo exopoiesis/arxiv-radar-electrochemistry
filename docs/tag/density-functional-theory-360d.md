@@ -16,6 +16,24 @@ current_window: 360d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48140.html">Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces</a></div><div class="paper-tags"><a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
+<td>Arash Hassani et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48140">2612.48140</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48191.html">Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="mlip-360d.html">mlip</a> · <a href="neb-360d.html">neb</a></div></td>
+<td>Wentao Li et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48191">2612.48191</a></td>
+</tr>
+<tr class="paper">
+<td>2026-12-30</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.48838.html">ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure</a></div></td>
+<td>Ruixiang Lin et al.</td>
+<td><a href="http://arxiv.org/abs/2612.48838">2612.48838</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-29</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.46237.html">Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential</a></div><div class="paper-tags"><a href="mace-360d.html">mace</a> · <a href="mlip-360d.html">mlip</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
 <td>Jing Wu et al.</td>
@@ -5216,23 +5234,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02431.html">Molecular Adsorption of H2O on TiO2 and TiO2:Y Surfaces</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="adsorption-energy-360d.html">adsorption-energy</a></div></td>
 <td>Dilshod Nematov et al.</td>
 <td><a href="http://arxiv.org/abs/2601.02431">2601.02431</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2507.14890.html">Probing the band structure of the strongly correlated antiferromagnet NiPS3 across its phase transition</a></div><div class="paper-tags"><a href="dft-u-360d.html">dft-u</a> · <a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Benjamin Pestka et al.</td>
-<td><a href="http://arxiv.org/abs/2507.14890">2507.14890</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2512.05841.html">Time-Temperature-Transformation (TTT) Diagrams to rationalize the nucleation and quenchability of metastable $α$-Li$_3$PS$_4$</a></div></td>
-<td>Akira Miura et al.</td>
-<td><a href="http://arxiv.org/abs/2512.05841">2512.05841</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01650.html">Probing the dynamics and configurations of single molecule junctions via Seebeck coefficient spectroscopy</a></div><div class="paper-tags"><a href="electrochemical-interfaces-360d.html">electrochemical-interfaces</a></div></td>
-<td>Juan Hurtado-Gallego et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01650">2601.01650</a></td>
 </tr>
 </tbody></table>

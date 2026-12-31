@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>electrochemical-interfaces — 360d</h1>
-  <span class="paper-count">26 papers</span>
+  <span class="paper-count">25 papers</span>
   <nav class="window-nav"><a href="electrochemical-interfaces-7d.html">7d</a> <a href="electrochemical-interfaces-30d.html">30d</a> <a href="electrochemical-interfaces-90d.html">90d</a> <strong>360d</strong> <a href="electrochemical-interfaces-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -164,11 +164,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2602.04171.html">A universal waveguide mass--energy relation for lossy one-dimensional waves in nature</a></div></td>
 <td>Huayang Cai et al.</td>
 <td><a href="http://arxiv.org/abs/2602.04171">2602.04171</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.01650.html">Probing the dynamics and configurations of single molecule junctions via Seebeck coefficient spectroscopy</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Juan Hurtado-Gallego et al.</td>
-<td><a href="http://arxiv.org/abs/2601.01650">2601.01650</a></td>
 </tr>
 </tbody></table>

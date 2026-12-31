@@ -16,6 +16,12 @@ current_window: 90d
 <thead><tr><th>Date</th><th>Title</th><th>Authors</th><th>arXiv</th></tr></thead>
 <tbody>
 <tr class="paper">
+<td>2026-12-29</td>
+<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.47356.html">Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model</a></div></td>
+<td>José F. Fontanari</td>
+<td><a href="http://arxiv.org/abs/2612.47356">2612.47356</a></td>
+</tr>
+<tr class="paper">
 <td>2026-12-24</td>
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2612.41023.html">Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks</a></div><div class="paper-tags"><a href="origin-of-life-90d.html">origin-of-life</a> · <a href="reaction-networks-90d.html">reaction-networks</a></div></td>
 <td>Deza Amistas et al.</td>
@@ -86,11 +92,5 @@ current_window: 90d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.13523.html">How Fluctuations Control Chiral Symmetry Breaking in Reacting Mixtures of Chiral Molecules</a></div><div class="paper-tags"><a href="origin-of-life-90d.html">origin-of-life</a></div></td>
 <td>Leonardo Silva-Dias et al.</td>
 <td><a href="http://arxiv.org/abs/2610.13523">2610.13523</a></td>
-</tr>
-<tr class="paper">
-<td>2026-10-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2610.01636.html">Autocatalysis and Boundary Stability in Chemical Reaction Systems</a></div><div class="paper-tags"><a href="reaction-networks-90d.html">reaction-networks</a></div></td>
-<td>Matthew D. Johnston et al.</td>
-<td><a href="http://arxiv.org/abs/2610.01636">2610.01636</a></td>
 </tr>
 </tbody></table>
