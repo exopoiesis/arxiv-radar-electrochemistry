@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>mace — all</h1>
-  <span class="paper-count">300 papers</span>
+  <span class="paper-count">297 papers</span>
   <nav class="window-nav"><a href="mace-7d.html">7d</a> <a href="mace-30d.html">30d</a> <a href="mace-90d.html">90d</a> <a href="mace-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1796,23 +1796,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2405.00290.html">How Graph Neural Network Interatomic Potentials Extrapolate: Role of the Message-Passing Algorithm</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
 <td>Sungwoo Kang</td>
 <td><a href="http://arxiv.org/abs/2405.00290">2405.00290</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15351.html">Accelerating CALPHAD-based Phase Diagram Predictions in Complex Alloys Using Universal Machine Learning Potentials: Opportunities and Challenges</a></div><div class="paper-tags"><a href="chgnet-all.html">chgnet</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="m3gnet-all.html">m3gnet</a> · <a href="phase-stability-all.html">phase-stability</a></div></td>
-<td>Siya Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15351">2411.15351</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00321.html">MACE: Leveraging Audio for Evaluating Audio Captioning Systems</a></div></td>
-<td>Satvik Dixit et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00321">2411.00321</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00436.html">Modelling Silica using MACE-MP-0 Machine Learnt Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Jamal Abdul Nasir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00436">2411.00436</a></td>
 </tr>
 </tbody></table>

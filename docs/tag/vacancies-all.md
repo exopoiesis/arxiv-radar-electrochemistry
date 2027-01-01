@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>vacancies — all</h1>
-  <span class="paper-count">383 papers</span>
+  <span class="paper-count">376 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <a href="vacancies-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2270,47 +2270,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.03999.html">Unveiling the origin of diffusion suppression of hydrogen isotopes at the α-Al2O3(0001)/α-Cr2O3(0001) interfaces</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
 <td>Yuji Kunisada et al.</td>
 <td><a href="http://arxiv.org/abs/2412.03999">2412.03999</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16811.html">Study of helium diffusion in yttria: A multiscale approach based on the density functional theory and kinetic Monte Carlo, with transmission electron microscopy and thermo-desorption spectroscopy</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="neb-all.html">neb</a></div></td>
-<td>Vinicius Oliveira Cavalcanti et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16811">2411.16811</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-20</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.13480.html">New insight into quantifying vacancy distribution in self-ion irradiated tungsten: a combined experimental and computational study</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Zhiwei Hu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.13480">2411.13480</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.14362.html">Scattering of CO from Vacant-MoSe$_2$ with O Adsorbates: Is CO$_2$ Formed?</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="adsorption-all.html">adsorption</a> · <a href="aimd-all.html">aimd</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Raúl Bombín et al.</td>
-<td><a href="http://arxiv.org/abs/2409.14362">2409.14362</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09392.html">How orbitals and oxidation states determine apparent topographies in scanning tunneling microscopy: the case of fluorine on silver surfaces</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Adrián Gómez Pueyo et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09392">2411.09392</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08021.html">Vacancy-induced pseudo-gap formation in antiferromagnetic Cr$_{0.86}$ZnSb</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Michael Parzer et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08021">2406.08021</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07614.html">Two-dimensional room temperature ferromagnetic semiconductors</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Jia-Wen Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07614">2411.07614</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01672.html">Atomistic modeling of diffusion processes at Al(Si)/Si(111) interphase boundaries obtained by vapor deposition</a></div><div class="paper-tags"><a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Yang Li et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01672">2411.01672</a></td>
 </tr>
 </tbody></table>

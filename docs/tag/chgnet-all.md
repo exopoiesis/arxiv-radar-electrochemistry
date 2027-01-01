@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chgnet — all</h1>
-  <span class="paper-count">45 papers</span>
+  <span class="paper-count">44 papers</span>
   <nav class="window-nav"><a href="chgnet-7d.html">7d</a> <a href="chgnet-30d.html">30d</a> <a href="chgnet-90d.html">90d</a> <a href="chgnet-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -278,11 +278,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.21088.html">Hydrogen Diffusion in Magnesium Using Machine Learning Potentials: a comparative study</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="active-learning-all.html">active-learning</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="mace-all.html">mace</a> · <a href="mlip-all.html">mlip</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="neb-all.html">neb</a> · <a href="proton-diffusion-all.html">proton-diffusion</a></div></td>
 <td>Andrea Angeletti et al.</td>
 <td><a href="http://arxiv.org/abs/2407.21088">2407.21088</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15351.html">Accelerating CALPHAD-based Phase Diagram Predictions in Complex Alloys Using Universal Machine Learning Potentials: Opportunities and Challenges</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="m3gnet-all.html">m3gnet</a> · <a href="mace-all.html">mace</a> · <a href="phase-stability-all.html">phase-stability</a></div></td>
-<td>Siya Zhu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15351">2411.15351</a></td>
 </tr>
 </tbody></table>

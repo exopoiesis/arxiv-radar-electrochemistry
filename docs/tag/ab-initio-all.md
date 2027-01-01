@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>ab-initio — all</h1>
-  <span class="paper-count">922 papers</span>
+  <span class="paper-count">904 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <a href="ab-initio-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -5438,113 +5438,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01652.html">Teaching oxidation states to neural networks</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="dft-u-all.html">dft-u</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Cristiano Malica et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01652">2412.01652</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.05092.html">Accurate and convergent energetics of color centers by wavefunction theory</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Zsolt Benedek et al.</td>
-<td><a href="http://arxiv.org/abs/2406.05092">2406.05092</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="active-learning-all.html">active-learning</a> · <a href="adsorption-all.html">adsorption</a> · <a href="co2-adsorption-all.html">co2-adsorption</a> · <a href="constant-potential-all.html">constant-potential</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
-<td>Letian Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2407.03763.html">Segregation at prior austenite grain boundaries: the competition between boron and hydrogen</a></div></td>
-<td>Guillaume Hachet et al.</td>
-<td><a href="http://arxiv.org/abs/2407.03763">2407.03763</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.12566.html">Accurate and efficient localized basis sets for two-dimensional materials</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Daniel Bennett et al.</td>
-<td><a href="http://arxiv.org/abs/2411.12566">2411.12566</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14732.html">Constant-Potential Machine Learning Molecular Dynamics Simulations Reveal Potential-Regulated Cu Cluster Formation on MoS$_{2}$</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="aimd-all.html">aimd</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Jingwen Zhou et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14732">2411.14732</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-22</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.15344.html">Identification of large polarons and exciton polarons in rutile and anatase polymorphs of titanium dioxide</a></div></td>
-<td>Zhenbang Dai et al.</td>
-<td><a href="http://arxiv.org/abs/2411.15344">2411.15344</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06088.html">Existence of dual topological phases in Sn-based ternary chalcogenides</a></div><div class="paper-tags"><a href="chalcogenides-all.html">chalcogenides</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Ramesh Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06088">2411.06088</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08192.html">Accurate Electron-phonon Interactions from Advanced Density Functional Theory</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Yanyong Wang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08192">2411.08192</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10911.html">Constructing accurate machine-learned potentials and performing highly efficient atomistic simulations to predict structural and thermal properties</a></div><div class="paper-tags"><a href="aimd-all.html">aimd</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Junlan Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10911">2411.10911</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.14362.html">Scattering of CO from Vacant-MoSe$_2$ with O Adsorbates: Is CO$_2$ Formed?</a></div><div class="paper-tags"><a href="adsorption-all.html">adsorption</a> · <a href="aimd-all.html">aimd</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="vacancies-all.html">vacancies</a></div></td>
-<td>Raúl Bombín et al.</td>
-<td><a href="http://arxiv.org/abs/2409.14362">2409.14362</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09370.html">Vibrational excitation cross sections for non-equilibrium nitric oxide-containing plasma</a></div><div class="paper-tags"><a href="aimd-all.html">aimd</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>V Laporta et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09370">2411.09370</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08811.html">K-edge XANES of octahedral aluminum compounds: similarities and differences via the analysis of excitonic properties</a></div></td>
-<td>Newman Amoyaw et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08811">2411.08811</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.08946.html">The rich structural, electronic and bonding landscape of 1$T$-type TaTe$_2$ single-layers</a></div></td>
-<td>Jose Angel Silva-Guillén et al.</td>
-<td><a href="http://arxiv.org/abs/2411.08946">2411.08946</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06668.html">Ab initio investigation of layered TMGeTe3 alloys for phase-change applications</a></div><div class="paper-tags"><a href="chalcogenides-all.html">chalcogenides</a></div></td>
-<td>Yihui Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06668">2411.06668</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-08</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.05520.html">Shear Deformation of Nonmodulated Ni$_2$MnGa Martensite: An Ab Initio Study</a></div></td>
-<td>Martin Heczko et al.</td>
-<td><a href="http://arxiv.org/abs/2411.05520">2411.05520</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.03128.html">The Rotational and Spin-Rotational Level Structure of para-H$_{2}^+$ from High-Resolution MQDT-Assisted Rydberg-State Spectroscopy</a></div></td>
-<td>I. Doran et al.</td>
-<td><a href="http://arxiv.org/abs/2411.03128">2411.03128</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-03</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01680.html">Molecular Transport</a></div></td>
-<td>María Camarasa-Gómez et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01680">2411.01680</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00720.html">Machine Learning Potentials for Heterogeneous Catalysis</a></div><div class="paper-tags"><a href="aimd-all.html">aimd</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Amir Omranpour et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00720">2411.00720</a></td>
 </tr>
 </tbody></table>

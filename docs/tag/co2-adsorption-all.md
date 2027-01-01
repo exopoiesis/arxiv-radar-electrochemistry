@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>co2-adsorption — all</h1>
-  <span class="paper-count">11 papers</span>
+  <span class="paper-count">10 papers</span>
   <nav class="window-nav"><a href="co2-adsorption-7d.html">7d</a> <a href="co2-adsorption-30d.html">30d</a> <a href="co2-adsorption-90d.html">90d</a> <a href="co2-adsorption-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -74,11 +74,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2502.07251.html">CO2 adsorption mechanisms in hydrated silica nanopores: Insights from grand canonical Monte Carlo to classical and ab initio molecular dynamics</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="adsorption-all.html">adsorption</a> · <a href="aimd-all.html">aimd</a> · <a href="grotthuss-all.html">grotthuss</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Jihong Shi et al.</td>
 <td><a href="http://arxiv.org/abs/2502.07251">2502.07251</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-25</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.16330.html">A constant potential reactor framework for electrochemical reaction simulations</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="active-learning-all.html">active-learning</a> · <a href="adsorption-all.html">adsorption</a> · <a href="constant-potential-all.html">constant-potential</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="hydrogen-evolution-all.html">hydrogen-evolution</a></div></td>
-<td>Letian Chen et al.</td>
-<td><a href="http://arxiv.org/abs/2411.16330">2411.16330</a></td>
 </tr>
 </tbody></table>

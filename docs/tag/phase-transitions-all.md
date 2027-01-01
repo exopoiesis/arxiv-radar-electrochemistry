@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>phase-transitions — all</h1>
-  <span class="paper-count">134 papers</span>
+  <span class="paper-count">129 papers</span>
   <nav class="window-nav"><a href="phase-transitions-7d.html">7d</a> <a href="phase-transitions-30d.html">30d</a> <a href="phase-transitions-90d.html">90d</a> <a href="phase-transitions-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -788,35 +788,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.00940.html">Control of sphalerite-chalcopyrite phase transition in CdSnAs2 for n-type thermoelectrics with high power factor</a></div><div class="paper-tags"><a href="chalcopyrite-all.html">chalcopyrite</a></div></td>
 <td>Shoki Kishida et al.</td>
 <td><a href="http://arxiv.org/abs/2412.00940">2412.00940</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18119.html">Half-metallic to ferromagnetic phase transition in CrSH monolayer using DFT+U and BO-MD calculations</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="dft-u-all.html">dft-u</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
-<td>Akkarach Sukserm et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18119">2411.18119</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06088.html">Existence of dual topological phases in Sn-based ternary chalcogenides</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="chalcogenides-all.html">chalcogenides</a></div></td>
-<td>Ramesh Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06088">2411.06088</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2406.08021.html">Vacancy-induced pseudo-gap formation in antiferromagnetic Cr$_{0.86}$ZnSb</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="vacancies-all.html">vacancies</a></div></td>
-<td>Michael Parzer et al.</td>
-<td><a href="http://arxiv.org/abs/2406.08021">2406.08021</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-12</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.07960.html">Predicting Ti-Al Binary Phase Diagram with an Artificial Neural Network Potential</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="mlip-all.html">mlip</a></div></td>
-<td>Micah Nichols et al.</td>
-<td><a href="http://arxiv.org/abs/2411.07960">2411.07960</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-01</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.00436.html">Modelling Silica using MACE-MP-0 Machine Learnt Interatomic Potentials</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="mace-all.html">mace</a></div></td>
-<td>Jamal Abdul Nasir et al.</td>
-<td><a href="http://arxiv.org/abs/2411.00436">2411.00436</a></td>
 </tr>
 </tbody></table>

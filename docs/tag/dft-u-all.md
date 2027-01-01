@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>dft-u — all</h1>
-  <span class="paper-count">97 papers</span>
+  <span class="paper-count">92 papers</span>
   <nav class="window-nav"><a href="dft-u-7d.html">7d</a> <a href="dft-u-30d.html">30d</a> <a href="dft-u-90d.html">90d</a> <a href="dft-u-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -566,35 +566,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.01652.html">Teaching oxidation states to neural networks</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Cristiano Malica et al.</td>
 <td><a href="http://arxiv.org/abs/2412.01652">2412.01652</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18119.html">Half-metallic to ferromagnetic phase transition in CrSH monolayer using DFT+U and BO-MD calculations</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Akkarach Sukserm et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18119">2411.18119</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-27</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18518.html">Spin liquid properties of the kagome material Cu$_3$(HOTP)$_2$</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>F. L. Pratt et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18518">2411.18518</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.23053.html">Magnetic Order and Strain in Hexagonal Manganese Pnictide CaMn$_2$Bi$_2$</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Rodrigo Humberto Aguilera-del-Toro et al.</td>
-<td><a href="http://arxiv.org/abs/2410.23053">2410.23053</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10790.html">Effect of Hubbard U corrections on the electronic and magnetic properties of 2D materials: A high-throughput study</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Sahar Pakdel et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10790">2411.10790</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-13</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2408.08391.html">Flat-plane based double-counting free and parameter free many-body DFT+U</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Andrew C. Burgess et al.</td>
-<td><a href="http://arxiv.org/abs/2408.08391">2408.08391</a></td>
 </tr>
 </tbody></table>

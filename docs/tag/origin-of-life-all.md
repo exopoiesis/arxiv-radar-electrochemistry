@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>origin-of-life — all</h1>
-  <span class="paper-count">134 papers</span>
+  <span class="paper-count">129 papers</span>
   <nav class="window-nav"><a href="origin-of-life-7d.html">7d</a> <a href="origin-of-life-30d.html">30d</a> <a href="origin-of-life-90d.html">90d</a> <a href="origin-of-life-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -788,35 +788,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.13836.html">Fool&#x27;s gold: ligand-receptor interactions and the origins of life</a></div><div class="paper-tags"><a href="autocatalysis-all.html">autocatalysis</a> · <a href="pyrite-all.html">pyrite</a> · <a href="surface-science-all.html">surface-science</a></div></td>
 <td>Betony Adams et al.</td>
 <td><a href="http://arxiv.org/abs/2412.13836">2412.13836</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-28</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.18934.html">Potential for life to exist and be detected on Earth-like planets orbiting white dwarfs</a></div></td>
-<td>Caldon T. Whyte et al.</td>
-<td><a href="http://arxiv.org/abs/2411.18934">2411.18934</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-18</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.11578.html">The plausibility of origins scenarios requiring two impactors</a></div></td>
-<td>Richard J Anslow et al.</td>
-<td><a href="http://arxiv.org/abs/2411.11578">2411.11578</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-14</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.09369.html">Low-Energy Cosmic Rays and Associated MeV Gamma-Ray Emissions in the Protoplanetary System</a></div></td>
-<td>Xulei Sun et al.</td>
-<td><a href="http://arxiv.org/abs/2411.09369">2411.09369</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-09</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2409.01884.html">Creation of an Fe$_3$P Schreibersite Density Functional Tight Binding Model for Astrobiological Simulations</a></div></td>
-<td>Riccardo Dettori et al.</td>
-<td><a href="http://arxiv.org/abs/2409.01884">2409.01884</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.04272.html">Thermodynamics of prebiotic synthesis</a></div></td>
-<td>Michael Grayson</td>
-<td><a href="http://arxiv.org/abs/2411.04272">2411.04272</a></td>
 </tr>
 </tbody></table>

@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>surface-defects — all</h1>
-  <span class="paper-count">20 papers</span>
+  <span class="paper-count">19 papers</span>
   <nav class="window-nav"><a href="surface-defects-7d.html">7d</a> <a href="surface-defects-30d.html">30d</a> <a href="surface-defects-90d.html">90d</a> <a href="surface-defects-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -128,11 +128,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.17626.html">Water cavitation results from the kinetic competition of bulk, surface and surface-defect nucleation events</a></div><div class="paper-tags"><a href="microkinetics-all.html">microkinetics</a> · <a href="molecular-dynamics-all.html">molecular-dynamics</a></div></td>
 <td>Philip Loche et al.</td>
 <td><a href="http://arxiv.org/abs/2410.17626">2410.17626</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-04</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.02204.html">Defects in graphite engineered by ion implantation for the self-assembly of gold nanoparticles</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Yumeng Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2411.02204">2411.02204</a></td>
 </tr>
 </tbody></table>

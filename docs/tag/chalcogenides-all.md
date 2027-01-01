@@ -7,7 +7,7 @@ current_window: all
 
 <header class="tag-header">
   <h1>chalcogenides — all</h1>
-  <span class="paper-count">115 papers</span>
+  <span class="paper-count">108 papers</span>
   <nav class="window-nav"><a href="chalcogenides-7d.html">7d</a> <a href="chalcogenides-30d.html">30d</a> <a href="chalcogenides-90d.html">90d</a> <a href="chalcogenides-360d.html">360d</a> <strong>all</strong></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -662,47 +662,5 @@ current_window: all
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2412.02157.html">Sublayers Editing of Covalent MAX Phase for Nanolaminated Early Transition Metal Compounds</a></div></td>
 <td>Ziqian Li et al.</td>
 <td><a href="http://arxiv.org/abs/2412.02157">2412.02157</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14045.html">Suppression of Intrinsic Hall Effect through Competing Berry Curvature in Cr$_{1+δ}$Te$_2$</a></div><div class="paper-tags"><a href="density-functional-theory-all.html">density-functional-theory</a></div></td>
-<td>Prasanta Chowdhury et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14045">2411.14045</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-21</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.14060.html">Tunable Nanostructuring for van der Waals Materials</a></div></td>
-<td>Gleb Tselikov et al.</td>
-<td><a href="http://arxiv.org/abs/2411.14060">2411.14060</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-19</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06088.html">Existence of dual topological phases in Sn-based ternary chalcogenides</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a> · <a href="phase-transitions-all.html">phase-transitions</a></div></td>
-<td>Ramesh Kumar et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06088">2411.06088</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-16</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.10738.html">Structural origins of ultra-low glass-like thermal conductivity in AgGaGe3Se8</a></div></td>
-<td>Peter Skjøtt Thorup et al.</td>
-<td><a href="http://arxiv.org/abs/2411.10738">2411.10738</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-11</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.06668.html">Ab initio investigation of layered TMGeTe3 alloys for phase-change applications</a></div><div class="paper-tags"><a href="ab-initio-all.html">ab-initio</a></div></td>
-<td>Yihui Jiang et al.</td>
-<td><a href="http://arxiv.org/abs/2411.06668">2411.06668</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2410.21735.html">Single-domain imaging in topological insulator Bi2Te3 thin films</a></div></td>
-<td>David H. Yi et al.</td>
-<td><a href="http://arxiv.org/abs/2410.21735">2410.21735</a></td>
-</tr>
-<tr class="paper">
-<td>2024-11-02</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2411.01149.html">Pressure-induced anomalous enhancement in superconducting critical temperature of transition-metal chalcogenide Ta$_2$PdS$_6$ and Ta$_2$PdSe$_6$</a></div></td>
-<td>Ryo Matsumoto et al.</td>
-<td><a href="http://arxiv.org/abs/2411.01149">2411.01149</a></td>
 </tr>
 </tbody></table>
