@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>vacancies — 360d</h1>
-  <span class="paper-count">212 papers</span>
+  <span class="paper-count">211 papers</span>
   <nav class="window-nav"><a href="vacancies-7d.html">7d</a> <a href="vacancies-30d.html">30d</a> <a href="vacancies-90d.html">90d</a> <strong>360d</strong> <a href="vacancies-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -1280,11 +1280,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05712.html">Unraveling the effects of anionic vacancies and temperature on mechanical properties of NbC and NbN: Insights from Quantum Mechanical Study</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a> · <a href="neb-360d.html">neb</a></div></td>
 <td>P. W. Muchiri et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05712">2601.05712</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-05</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02068.html">Predictive Design of Defect States in Hexagonal Boron Nitride for Telecommunication-Band Quantum Emission</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Kerem Anar et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02068">2601.02068</a></td>
 </tr>
 </tbody></table>
