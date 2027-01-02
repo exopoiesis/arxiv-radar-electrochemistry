@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>ab-initio — 360d</h1>
-  <span class="paper-count">480 papers</span>
+  <span class="paper-count">478 papers</span>
   <nav class="window-nav"><a href="ab-initio-7d.html">7d</a> <a href="ab-initio-30d.html">30d</a> <a href="ab-initio-90d.html">90d</a> <strong>360d</strong> <a href="ab-initio-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -2882,17 +2882,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.04418.html">Oxygen in diamond: thermal stability of ST1 spin centres and creation of oxygen-pair complexes</a></div></td>
 <td>Paul Neugebauer et al.</td>
 <td><a href="http://arxiv.org/abs/2601.04418">2601.04418</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02959.html">Charge Density Wave Order and Superconductivity in Janus MoXH Monolayers</a></div><div class="paper-tags"><a href="chalcogenides-360d.html">chalcogenides</a></div></td>
-<td>Jakkapat Seeyangnok et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02959">2601.02959</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03151.html">Novel fast Li-ion conductors for solid-state electrolytes from first-principles</a></div><div class="paper-tags"><a href="density-functional-theory-360d.html">density-functional-theory</a> · <a href="molecular-dynamics-360d.html">molecular-dynamics</a></div></td>
-<td>Tushar Singh Thakur et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03151">2601.03151</a></td>
 </tr>
 </tbody></table>

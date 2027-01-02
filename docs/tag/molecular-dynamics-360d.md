@@ -7,7 +7,7 @@ current_window: 360d
 
 <header class="tag-header">
   <h1>molecular-dynamics — 360d</h1>
-  <span class="paper-count">582 papers</span>
+  <span class="paper-count">577 papers</span>
   <nav class="window-nav"><a href="molecular-dynamics-7d.html">7d</a> <a href="molecular-dynamics-30d.html">30d</a> <a href="molecular-dynamics-90d.html">90d</a> <strong>360d</strong> <a href="molecular-dynamics-all.html">all</a></nav>
   <a class="back-link" href="../">← all tags</a>
 </header>
@@ -3476,35 +3476,5 @@ current_window: 360d
 <td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.05003.html">Stable Machine Learning Potentials for Liquid Metals via Dataset Engineering</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="aimd-360d.html">aimd</a></div></td>
 <td>Alex Tai et al.</td>
 <td><a href="http://arxiv.org/abs/2601.05003">2601.05003</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02770.html">Anisotropic Kinetics of Ion-Irradiation-Induced Phase Transition in Gallium Oxide</a></div><div class="paper-tags"><a href="phase-transitions-360d.html">phase-transitions</a></div></td>
-<td>Taiqiao Liu et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02770">2601.02770</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02794.html">Transformation Journey of Zr-based MOFs: Study on Mechanics and Hydrogen Storage under Doping Regulation</a></div><div class="paper-tags"><a href="adsorption-360d.html">adsorption</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Yanhuai Ding et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02794">2601.02794</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.02869.html">Interplay of Structure and Dynamics in Solid Polymer Electrolytes: a Molecular Dynamics Study of LiPF6/polypropylene carbonate</a></div><div class="paper-tags"><a href="ion-transport-360d.html">ion-transport</a></div></td>
-<td>Amaury Coste et al.</td>
-<td><a href="http://arxiv.org/abs/2601.02869">2601.02869</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03151.html">Novel fast Li-ion conductors for solid-state electrolytes from first-principles</a></div><div class="paper-tags"><a href="ab-initio-360d.html">ab-initio</a> · <a href="density-functional-theory-360d.html">density-functional-theory</a></div></td>
-<td>Tushar Singh Thakur et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03151">2601.03151</a></td>
-</tr>
-<tr class="paper">
-<td>2026-01-06</td>
-<td><div class="paper-title"><a class="abstract-popup paper-title-link" href="../abstracts/2601.03171.html">Eco-WakeLoc: An Energy-Neutral and Cooperative UWB Real-Time Locating System</a></div><div class="paper-tags"><a href="aimd-360d.html">aimd</a></div></td>
-<td>Silvano Cortesi et al.</td>
-<td><a href="http://arxiv.org/abs/2601.03171">2601.03171</a></td>
 </tr>
 </tbody></table>
